@@ -1,0 +1,59 @@
+# THE EXECUTIVE BRAIN — Master Contents
+
+**Subtitle:** An Evidence-Based Encyclopedia of Cognitive Development  
+**Audience:** A student or general reader beginning with no assumed neuroscience background.  
+**Method:** Explain the science, teach the skill, practise it, measure it, and show how to apply it in daily life.
+
+This is the master chapter map. Update status as each chapter is drafted, checked, and edited. The chapter sequence may be refined when needed, but completed content must not be duplicated.
+
+## Part I — Foundations: What the Brain Can and Cannot Do
+
+1. **How to Use This Book** — learning method, safety, terminology, and realistic expectations.
+2. **The Brain as a System** — neurons, networks, brain regions, prefrontal cortex, and why “switching on” one region is an oversimplification.
+3. **Executive Functions** — working memory, inhibitory control, cognitive flexibility, planning, monitoring, and goal-directed behaviour.
+4. **Attention** — selective, sustained, and divided attention; distraction; mind-wandering; attentional control.
+5. **Learning, Memory, and Neuroplasticity** — encoding, retrieval, spacing, interleaving, feedback, consolidation, and limits of transfer.
+6. **Measuring Cognitive Performance** — what tests measure, practice effects, baselines, variability, and why self-ratings are not clinical tests.
+
+## Part II — The Foundations That Support Thinking
+
+7. **Sleep and Cognitive Performance** — sleep need, regularity, circadian timing, learning, and safe sleep habits.
+8. **Physical Activity and Brain Health** — aerobic movement, strength training, sedentary time, progression, and adaptations.
+9. **Stress, Recovery, and Mental Workload** — acute and chronic stress, arousal, recovery, and when to seek help.
+10. **Nutrition, Hydration, and Stimulants** — balanced eating, hydration, caffeine literacy, supplement claims, and evidence limits.
+11. **Environment, Habits, and Self-Regulation** — friction, cues, implementation intentions, distraction design, and sustainable routines.
+
+## Part III — The Five Training Domains
+
+12. **Mathematics for Mental Agility** — number sense, arithmetic, estimation, fractions, percentages, algebra, patterns, and multi-step problems.
+13. **Logic and Critical Thinking** — claims, evidence, inference, deduction, induction, probability, fallacies, and argument evaluation.
+14. **Working-Memory Practice** — verbal and visuospatial tasks, mental manipulation, chunking, rehearsal, and transfer limits.
+15. **Attention Practice** — focused reading, mindfulness, single-tasking, attentional recovery, and distraction resistance.
+16. **Emotional Control and Decision-Making** — emotion naming, pausing, reappraisal, problem-solving, values, and responses under pressure.
+17. **Cognitive Flexibility and Metacognition** — shifting perspectives, testing assumptions, calibration, error analysis, and learning how to learn.
+
+## Part IV — The Complete Eight-Week Programme
+
+18. **Before You Begin** — readiness, baseline assessment, equipment, time budget, accessibility, and adjustment rules.
+19. **Week 1: Build the Baseline** — introductory mathematics, logic, memory, attention, and emotional-control exercises.
+20. **Week 2: Establish Consistency** — slightly longer tasks, reliable routines, and early review.
+21. **Week 3: Strengthen Attention** — sustained work, distraction management, and more demanding recall.
+22. **Week 4: Build Reliable Foundations** — mixed practice, a midpoint assessment, and adjustments.
+23. **Week 5: Increase Reasoning Demand** — unfamiliar problems, argument analysis, and multi-step mental work.
+24. **Week 6: Integrate the Skills** — combined tasks, flexible thinking, and emotional regulation under manageable challenge.
+25. **Week 7: Apply Skills to Real Work** — study, planning, decisions, and authentic problem-solving.
+26. **Week 8: Consolidate and Assess** — final assessment, comparison with baseline, reflection, and next steps.
+27. **Daily Lesson Sheets and Complete Answer Keys** — every day specified with instructions, worked examples, scoring, and solutions.
+
+## Part V — Reference and Continued Practice
+
+28. **Troubleshooting** — missed days, boredom, fatigue, plateaus, anxiety, low motivation, and adapting difficulty.
+29. **Case Studies** — realistic student scenarios showing how to apply the methods without overclaiming results.
+30. **The Post-Programme Maintenance Plan** — sustainable weekly practice after week eight.
+31. **Glossary** — clear definitions of every important term.
+32. **Appendices** — worksheets, score sheets, planning templates, safety checklist, and exercise index.
+33. **Scientific References and Evidence Notes** — complete verified bibliography and evidence qualifications.
+
+## Chapter status
+
+The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
