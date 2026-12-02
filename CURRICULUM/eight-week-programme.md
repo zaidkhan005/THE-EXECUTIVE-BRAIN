@@ -1,0 +1,64 @@
+# Eight-Week Cognitive Skills Curriculum
+
+This file is the programme index and design specification. The complete day-by-day lessons, exercises, worked solutions, scoring rules, and adaptations will be written in the relevant curriculum chapters and worksheets. Update links here as those files are created.
+
+## Training domains
+
+Every training day should address all five requested domains, while varying emphasis and allowing recovery:
+
+1. **Mathematics:** arithmetic fluency, estimation, number relationships, fractions, percentages, algebra, patterns, and unfamiliar multi-step problems.
+2. **Logic:** identifying premises and conclusions, deduction, induction, counterexamples, conditional reasoning, probability, argument analysis, and fallacies.
+3. **Working memory:** holding and manipulating verbal, numerical, and visuospatial information. Do not imply that game scores prove a general increase in working-memory capacity.
+4. **Attention:** focused reading, mindful attention-return practice, single-tasking, and planned distraction management.
+5. **Emotional control:** emotion identification, pause-and-plan routines, cognitive reappraisal, implementation intentions, and reflection.
+
+## Progression principles
+
+- Start with baseline measures and low-to-moderate difficulty.
+- Increase only one or two demands at a time: duration, number of steps, complexity, or reduced support.
+- Include spaced review and mixed practice.
+- Use authentic academic tasks so practice is not limited to games.
+- Keep sleep and recovery protected.
+- Provide easier and harder variants, and an alternative for learners with relevant accessibility needs.
+- Do not use speed as the only measure of success; include accuracy, explanation, and transfer to real tasks.
+- The weekly assessment should guide adjustment, not label a person.
+
+## Eight-week overview
+
+| Week | Main emphasis | Expected progression |
+|---|---|---|
+| 1 | Establish baseline and learn the methods | Short, supported exercises; learn scoring and reflection |
+| 2 | Consistency and basic control | Slightly longer work periods; simple multi-step tasks |
+| 3 | Sustained attention and recall | More independent recall; structured distraction control |
+| 4 | Consolidation and midpoint review | Mixed exercises; midpoint assessment; individual adjustments |
+| 5 | More complex reasoning | Unfamiliar problems; multiple conditions and alternative explanations |
+| 6 | Integration | Combine memory, reasoning, attention, and emotional regulation |
+| 7 | Real-world application | Apply methods to demanding study and everyday decisions |
+| 8 | Consolidation and final assessment | Repeat comparable baseline measures; interpret results cautiously |
+
+## Daily lesson template
+
+Every daily lesson must contain:
+
+- Day and week number; learning objectives.
+- Estimated total time and materials.
+- Mathematics exercise: exact questions, worked example, steps, difficulty variants, scoring, and solutions.
+- Logic exercise: scenario or argument, exact questions, reasoning method, rubric, and answer explanation.
+- Working-memory exercise: stimuli or sequences, exact procedure, scoring, variants, and discussion of limitations.
+- Attention exercise: precise practice instructions and a way to record completion.
+- Emotional-control exercise: realistic situation, protocol, reflection prompt, and safety/adaptation note.
+- Short review and a clear stopping point.
+- Complete answer key for objective questions.
+- A note explaining what the exercise can and cannot demonstrate.
+
+## Assessment schedule
+
+- **Before Week 1:** baseline assessment and personal study-context log.
+- **End of each week:** short knowledge check, domain-specific practice review, and adherence/recovery check.
+- **End of Week 4:** midpoint assessment and programme adjustment.
+- **End of Week 8:** final assessment using comparable tasks, accuracy and reasoning measures, and practical reflection.
+- **After Week 8:** maintenance schedule with sustainable frequency and recovery.
+
+## Links to detailed lessons
+
+Daily lessons should be added as files under `CURRICULUM/weeks/` or in the relevant chapter files. Each link should be added here as soon as its file exists.
