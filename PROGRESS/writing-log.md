@@ -12,11 +12,12 @@
 - [x] Eight-week programme framework established.
 - [x] Scientific reference verification policy established.
 - [x] First substantive manuscript chapter drafted.
+- [x] Three learning-science references added with bibliographic and evidence notes.
 - [ ] Remaining manuscript chapters written.
 - [ ] Complete day-by-day exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final assessments completed.
 - [ ] Glossary and appendices completed.
-- [ ] References fully verified and integrated throughout.
+- [ ] Full bibliography and claim-to-source checks completed.
 - [ ] Scientific fact-check and consistency review completed.
 - [ ] Final consolidated edition prepared.
 
@@ -43,6 +44,7 @@
 | 2026-12-02 | Project scaffold and front matter | Initial repository setup | Repository structure and reader guide established. |
 | 2026-12-02 | `BOOK/manuscript/01-how-to-use-this-book.md` | [9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff) | Substantive Chapter 1 drafted; covers learning cycle, five domains, retrieval, spacing, progress, adaptation, safety, and orientation assignment. |
 | 2026-12-02 | `BOOK/CONTENTS.md` | [8d7f228a28a240370f0ee81692c8f49cac3e6c4f](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/8d7f228a28a240370f0ee81692c8f49cac3e6c4f) | Chapter 1 linked and status updated. |
+| 2026-12-02 | `RESEARCH/references.md` | [494e6598cfbbca2f01972df8337f24e106ac628e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/494e6598cfbbca2f01972df8337f24e106ac628e) | Added verified records and evidence notes for retrieval practice and distributed practice. |
 
 ## Next writing target
 
