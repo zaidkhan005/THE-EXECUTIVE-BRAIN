@@ -11,11 +11,12 @@
 - [x] Master contents established.
 - [x] Eight-week programme framework established.
 - [x] Scientific reference verification policy established.
-- [ ] Full manuscript chapters written.
+- [x] First substantive manuscript chapter drafted.
+- [ ] Remaining manuscript chapters written.
 - [ ] Complete day-by-day exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final assessments completed.
 - [ ] Glossary and appendices completed.
-- [ ] References fully verified.
+- [ ] References fully verified and integrated throughout.
 - [ ] Scientific fact-check and consistency review completed.
 - [ ] Final consolidated edition prepared.
 
@@ -24,7 +25,7 @@
 | Chapter | Title | Draft status | Fact-check | Editorial status |
 |---|---|---|---|---|
 | Front matter | Title, reader guide, how to use the book | Drafted | Pending | Pending |
-| 1 | How to Use This Book | Not started | Pending | Pending |
+| 1 | How to Use This Book | Drafted | Pending | Pending |
 | 2 | The Brain as a System | Not started | Pending | Pending |
 | 3 | Executive Functions | Not started | Pending | Pending |
 | 4 | Attention | Not started | Pending | Pending |
@@ -39,7 +40,13 @@
 
 | Date | Files added or updated | Commit | Notes |
 |---|---|---|---|
-| 2026-12-02 | Project scaffold and front matter | Initial repository setup | Daily manuscript writing starts after this scaffold. |
+| 2026-12-02 | Project scaffold and front matter | Initial repository setup | Repository structure and reader guide established. |
+| 2026-12-02 | `BOOK/manuscript/01-how-to-use-this-book.md` | [9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff) | Substantive Chapter 1 drafted; covers learning cycle, five domains, retrieval, spacing, progress, adaptation, safety, and orientation assignment. |
+| 2026-12-02 | `BOOK/CONTENTS.md` | [8d7f228a28a240370f0ee81692c8f49cac3e6c4f](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/8d7f228a28a240370f0ee81692c8f49cac3e6c4f) | Chapter 1 linked and status updated. |
+
+## Next writing target
+
+**Part I, Chapter 2 — The Brain as a System.** Begin with cells and communication, then explain networks, major brain systems, the prefrontal cortex and its subdivisions at an appropriate introductory level, interactions with other regions, task-dependent activity, and the limits of reverse inference and simplistic “activation” claims. Explain what brain imaging can and cannot tell us. Use verified primary and review sources. Do not repeat Chapter 1's general reader instructions.
 
 ## Rules for every scheduled writing session
 
@@ -50,4 +57,4 @@
 5. Record verified references and unresolved fact-check items.
 6. Commit only after reading the current versions and confirming no newer work would be overwritten.
 7. Report the commit SHA and links only after GitHub confirms the write.
-8. If a repository write cannot be completed, state that clearly and retain the complete draft in the task result for recovery.
+8. If a repository write cannot be completed, state that clearly and retain the complete draft in the task result.
