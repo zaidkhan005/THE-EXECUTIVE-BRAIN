@@ -8,7 +8,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 
 ## Part I — Foundations: What the Brain Can and Cannot Do
 
-1. **How to Use This Book** — learning method, safety, terminology, and realistic expectations.
+1. **[How to Use This Book](manuscript/01-how-to-use-this-book.md)** — learning cycle, five practice domains, retrieval and spacing, progress tracking, difficulty adjustment, accessibility, safety, and orientation assignment. **Status: Drafted; fact-check and edit pending.**
 2. **The Brain as a System** — neurons, networks, brain regions, prefrontal cortex, and why “switching on” one region is an oversimplification.
 3. **Executive Functions** — working memory, inhibitory control, cognitive flexibility, planning, monitoring, and goal-directed behaviour.
 4. **Attention** — selective, sustained, and divided attention; distraction; mind-wandering; attentional control.
