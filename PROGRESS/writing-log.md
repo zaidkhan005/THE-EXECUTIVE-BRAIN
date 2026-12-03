@@ -13,7 +13,7 @@
 - [x] Scientific reference verification policy established.
 - [x] First substantive manuscript chapter drafted.
 - [x] Three learning-science references added with bibliographic and evidence notes.
-- [ ] Remaining manuscript chapters written.
+- [x] Chapter 2 substantive draft written.\n- [ ] Remaining manuscript chapters written.
 - [ ] Complete day-by-day exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final assessments completed.
 - [ ] Glossary and appendices completed.
@@ -27,7 +27,7 @@
 |---|---|---|---|---|
 | Front matter | Title, reader guide, how to use the book | Drafted | Pending | Pending |
 | 1 | How to Use This Book | Drafted | Pending | Pending |
-| 2 | The Brain as a System | Not started | Pending | Pending |
+| 2 | The Brain as a System | Drafted | Pending | Pending |
 | 3 | Executive Functions | Not started | Pending | Pending |
 | 4 | Attention | Not started | Pending | Pending |
 | 5 | Learning, Memory, and Neuroplasticity | Not started | Pending | Pending |
@@ -44,11 +44,11 @@
 | 2026-12-02 | Project scaffold and front matter | Initial repository setup | Repository structure and reader guide established. |
 | 2026-12-02 | `BOOK/manuscript/01-how-to-use-this-book.md` | [9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff) | Substantive Chapter 1 drafted; covers learning cycle, five domains, retrieval, spacing, progress, adaptation, safety, and orientation assignment. |
 | 2026-12-02 | `BOOK/CONTENTS.md` | [8d7f228a28a240370f0ee81692c8f49cac3e6c4f](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/8d7f228a28a240370f0ee81692c8f49cac3e6c4f) | Chapter 1 linked and status updated. |
-| 2026-12-02 | `RESEARCH/references.md` | [494e6598cfbbca2f01972df8337f24e106ac628e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/494e6598cfbbca2f01972df8337f24e106ac628e) | Added verified records and evidence notes for retrieval practice and distributed practice. |
+| 2026-12-02 | `RESEARCH/references.md` | [494e6598cfbbca2f01972df8337f24e106ac628e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/494e6598cfbbca2f01972df8337f24e106ac628e) | Added verified records and evidence notes for retrieval practice and distributed practice. |\n| 2026-12-03 | `BOOK/manuscript/02-the-brain-as-a-system.md` | [f1242646427625e0c9c0829e065f4259441be3be](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/f1242646427625e0c9c0829e065f4259441be3be) | Drafted Sections 2.1–2.15, network mapping exercise, chapter review and answer key. |\n| 2026-12-03 | `RESEARCH/references.md` | [79972e797a64da396c98ee59877d8c1f1d8cb0ff](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/79972e797a64da396c98ee59877d8c1f1d8cb0ff) | Added verified Miller–Cohen and Menon–D\'Esposito neuroscience references and evidence notes. |\n| 2026-12-03 | `BOOK/CONTENTS.md` | [a54a821fb72ef87b8578ffe46cd11f4ba17dc544](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/a54a821fb72ef87b8578ffe46cd11f4ba17dc544) | Linked Chapter 2 and marked its draft status. |
 
 ## Next writing target
 
-**Part I, Chapter 2 — The Brain as a System.** Begin with cells and communication, then explain networks, major brain systems, the prefrontal cortex and its subdivisions at an appropriate introductory level, interactions with other regions, task-dependent activity, and the limits of reverse inference and simplistic “activation” claims. Explain what brain imaging can and cannot tell us. Use verified primary and review sources. Do not repeat Chapter 1's general reader instructions.
+**Part I, Chapter 3 — Executive Functions.** Define executive functions; explain working memory/updating, inhibitory control, cognitive flexibility/shifting, planning, monitoring, goal maintenance, and the unity/diversity debate. Distinguish laboratory task performance from everyday executive behaviour; explain hot and cool contexts, developmental and individual variability without diagnosing the reader. Include concrete student examples, a practical self-observation exercise, scoring rubric, common errors, adaptations, review questions and complete answers. Use verified reviews and primary research.
 
 ## Rules for every scheduled writing session
 
