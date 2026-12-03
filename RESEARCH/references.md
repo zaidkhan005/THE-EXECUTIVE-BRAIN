@@ -64,3 +64,38 @@ Prioritise systematic reviews and meta-analyses for broad conclusions, while usi
 - Add current reviews and primary research for foundational neuroscience, executive functions, attention, working memory, emotion regulation, physical activity, sleep, and the other topics as their chapters are drafted.
 - Recheck important health recommendations against current authoritative guidance when those chapters are written.
 - During final fact-checking, verify that each in-text citation points to a claim actually supported by the cited source.
+
+
+### Foundational neuroscience and prefrontal networks
+
+**4. Miller, E. K., & Cohen, J. D. (2001).** An integrative theory of prefrontal cortex function. *Annual Review of Neuroscience, 24*, 167–202. https://doi.org/10.1146/annurev.neuro.24.1.167
+
+- **Source type:** Integrative review and theoretical synthesis.
+- **Claim used in Chapter 2:** Prefrontal representations of goals and rules may bias processing in other brain systems, supporting context-appropriate cognitive control.
+- **Scope:** Integrates neurophysiological, neurobiological, neuroimaging, and computational research.
+- **Limitations:** This is an influential theoretical framework, not a complete or final account of all PFC functions. Models have developed as network methods and evidence have advanced.
+- **Evidence classification:** Foundational theory supported by multiple lines of research; specific mechanisms and network organisation remain active research topics.
+- **Verified:** 2026-12-03. Annual Reviews and PubMed records checked.
+
+**5. Menon, V., & D'Esposito, M. (2022).** The role of PFC networks in cognitive control and executive function. *Neuropsychopharmacology, 47*(1), 90–103. https://doi.org/10.1038/s41386-021-01152-w
+
+- **Source type:** Review of systems neuroscience and large-scale brain network research.
+- **Claim used in Chapter 2:** Cognitive control depends on dynamic and flexible organisation of prefrontal networks and their interactions with wider brain systems.
+- **Scope:** Reviews six key PFC networks and research on their organisation and coordination.
+- **Limitations:** Network models continue to develop; the review does not imply that each network maps one-to-one onto a single mental ability.
+- **Evidence classification:** Well-supported that executive control involves distributed, interacting networks; precise functional contributions and models continue to be refined.
+- **Verified:** 2026-12-03. PubMed record (PMID 34408276), full-text PMC record, and DOI metadata checked.
+
+## Chapter-to-reference map
+
+| Chapter | References currently used |
+|---|---|
+| 1 — How to Use This Book | 1–3 |
+| 2 — The Brain as a System | 4–5 |
+| 3 onward | To be added as claims are researched and verified |
+
+## Outstanding evidence work
+
+- Add current reviews and primary research for executive functions, attention, working memory, emotion regulation, physical activity, sleep, and the other topics as their chapters are drafted.
+- Recheck important health recommendations against current authoritative guidance when those chapters are written.
+- During final fact-checking, verify that each in-text citation points to a claim actually supported by the cited source.
