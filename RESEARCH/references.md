@@ -99,3 +99,47 @@ Prioritise systematic reviews and meta-analyses for broad conclusions, while usi
 - Add current reviews and primary research for executive functions, attention, working memory, emotion regulation, physical activity, sleep, and the other topics as their chapters are drafted.
 - Recheck important health recommendations against current authoritative guidance when those chapters are written.
 - During final fact-checking, verify that each in-text citation points to a claim actually supported by the cited source.
+
+
+### Executive functions
+
+**6. Diamond, A. (2013).** Executive functions. *Annual Review of Psychology, 64*, 135–168. https://doi.org/10.1146/annurev-psych-113011-143750
+
+- **Source type:** Comprehensive review.
+- **Claims used in Chapter 3:** Introduces inhibition, working memory, and cognitive flexibility as core executive functions; discusses developmental patterns, representative measures, and relationships with health and other cognitive constructs.
+- **Scope:** Review of research on executive functions across development and multiple task families.
+- **Limitations:** A review synthesises a broad and evolving field; definitions and task classifications vary. It does not imply that one intervention reliably improves every executive function or produces broad far transfer.
+- **Evidence classification:** Foundational synthesis; individual claims should be interpreted in their specific research context.
+- **Verified:** 2026-12-04. Annual Reviews and PubMed bibliographic records checked.
+
+**7. Miyake, A., Friedman, N. P., Emerson, M. J., Witzki, A. H., Howerter, A., & Wager, T. D. (2000).** The unity and diversity of executive functions and their contributions to complex “frontal lobe” tasks: A latent variable analysis. *Cognitive Psychology, 41*(1), 49–100. https://doi.org/10.1006/cogp.1999.0734
+
+- **Source type:** Primary individual-differences and latent-variable research.
+- **Claims used in Chapter 3:** Provides influential evidence that shifting, updating, and inhibition have both shared and distinguishable components.
+- **Population/context:** 137 college students completed a set of experimental executive-function tasks and complex tasks commonly associated with frontal-lobe functioning.
+- **Limitations:** The sample and task battery do not represent every age group, culture, everyday context, or possible model of executive functioning. Latent-variable findings depend on the measures and model.
+- **Evidence classification:** Foundational empirical evidence for unity and diversity; interpreted alongside later work.
+- **Verified:** 2026-12-04. PubMed record (PMID 10945922) and publisher DOI metadata checked.
+
+**8. Friedman, N. P., & Miyake, A. (2017).** Unity and diversity of executive functions: Individual differences as a window on cognitive structure. *Cortex, 86*, 186–204. https://doi.org/10.1016/j.cortex.2016.04.023
+
+- **Source type:** Review.
+- **Claims used in Chapter 3:** Reviews evidence that commonly studied executive functions are correlated yet separable, and discusses implications for interpreting individual differences and neuropsychological measures.
+- **Scope:** Behavioural and genetic evidence concerning the structure of executive functions.
+- **Limitations:** The review focuses substantially on individual-differences research; it does not turn laboratory task scores into direct diagnoses of everyday functioning.
+- **Evidence classification:** Well-supported synthesis of the unity/diversity framework, with ongoing debate about constructs and measurement.
+- **Verified:** 2026-12-04. PubMed/PMC record (PMID 27251123; PMCID PMC5104682) and DOI metadata checked.
+
+## Chapter-to-reference map
+
+| Chapter | References currently used |
+|---|---|
+| 1 — How to Use This Book | 1–3 |
+| 2 — The Brain as a System | 4–5 |
+| 3 — Executive Functions | 6–8 |
+
+## Outstanding evidence work
+
+- Add current reviews and primary research for attention, working memory, emotion regulation, physical activity, sleep, and the other topics as their chapters are drafted.
+- Recheck important health recommendations against current authoritative guidance when those chapters are written.
+- During final fact-checking, verify that each in-text citation points to a claim actually supported by the cited source.
