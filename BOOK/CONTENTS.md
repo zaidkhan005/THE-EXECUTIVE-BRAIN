@@ -10,7 +10,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 
 1. **[How to Use This Book](manuscript/01-how-to-use-this-book.md)** — learning cycle, five practice domains, retrieval and spacing, progress tracking, difficulty adjustment, accessibility, safety, and orientation assignment. **Status: Drafted; fact-check and edit pending.**
 2. **[The Brain as a System](manuscript/02-the-brain-as-a-system.md)** — neurons, synapses, circuits, networks, PFC subdivisions, interacting brain systems, neuroimaging, reverse inference, plasticity, and a network-mapping exercise. **Status: Drafted; fact-check and edit pending.**
-3. **Executive Functions** — working memory, inhibitory control, cognitive flexibility, planning, monitoring, and goal-directed behaviour.
+3. **[Executive Functions](manuscript/03-executive-functions.md)** — working memory and updating, inhibitory control, cognitive flexibility, planning, monitoring, unity and diversity, context, transfer limits, and a practical observation exercise. **Status: Drafted; fact-check and edit pending.**
 4. **Attention** — selective, sustained, and divided attention; distraction; mind-wandering; attentional control.
 5. **Learning, Memory, and Neuroplasticity** — encoding, retrieval, spacing, interleaving, feedback, consolidation, and limits of transfer.
 6. **Measuring Cognitive Performance** — what tests measure, practice effects, baselines, variability, and why self-ratings are not clinical tests.
