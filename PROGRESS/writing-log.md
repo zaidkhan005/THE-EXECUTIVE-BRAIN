@@ -28,7 +28,7 @@
 | Front matter | Title, reader guide, how to use the book | Drafted | Pending | Pending |
 | 1 | How to Use This Book | Drafted | Pending | Pending |
 | 2 | The Brain as a System | Drafted | Pending | Pending |
-| 3 | Executive Functions | Not started | Pending | Pending |
+| 3 | Executive Functions | Drafted | Pending | Pending |
 | 4 | Attention | Not started | Pending | Pending |
 | 5 | Learning, Memory, and Neuroplasticity | Not started | Pending | Pending |
 | 6 | Measuring Cognitive Performance | Not started | Pending | Pending |
@@ -60,3 +60,11 @@
 6. Commit only after reading the current versions and confirming no newer work would be overwritten.
 7. Report the commit SHA and links only after GitHub confirms the write.
 8. If a repository write cannot be completed, state that clearly and retain the complete draft in the task result.
+
+
+| 2026-12-04 | `BOOK/manuscript/03-executive-functions.md` | [9880a5618e1def49ccabcf5d3d5400b3736ccb00](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9880a5618e1def49ccabcf5d3d5400b3736ccb00) | Drafted Sections 3.1–3.16, worked examples, observation exercise, case analysis, review questions, full answer key, and glossary. |
+| 2026-12-04 | `RESEARCH/references.md` | [b535fff28838c85ce18f62c80fd5b7045a3ecac5](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/b535fff28838c85ce18f62c80fd5b7045a3ecac5) | Added verified Diamond (2013), Miyake et al. (2000), and Friedman & Miyake (2017) records with evidence notes. |
+
+## Next writing target
+
+**Part I, Chapter 4 — Attention.** Explain selective, sustained, and divided attention; orienting and executive attention; mind-wandering; distraction and interference; attentional capture; task-switching costs; and the limits of multitasking. Distinguish attention from motivation and working memory. Include student examples, practical exercises with exact instructions and scoring, adaptations, review questions, and complete answers. Verify current foundational reviews and empirical research.
