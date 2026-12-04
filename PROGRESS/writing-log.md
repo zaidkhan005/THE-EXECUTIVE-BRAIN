@@ -13,7 +13,9 @@
 - [x] Scientific reference verification policy established.
 - [x] First substantive manuscript chapter drafted.
 - [x] Three learning-science references added with bibliographic and evidence notes.
-- [x] Chapter 2 substantive draft written.\n- [ ] Remaining manuscript chapters written.
+- [x] Chapter 2 substantive draft written.
+- [x] Chapter 3 substantive draft written; references 6–8 added.
+- [ ] Remaining manuscript chapters written.
 - [ ] Complete day-by-day exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final assessments completed.
 - [ ] Glossary and appendices completed.
