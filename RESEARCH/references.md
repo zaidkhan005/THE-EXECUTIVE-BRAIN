@@ -143,3 +143,69 @@ Prioritise systematic reviews and meta-analyses for broad conclusions, while usi
 - Add current reviews and primary research for attention, working memory, emotion regulation, physical activity, sleep, and the other topics as their chapters are drafted.
 - Recheck important health recommendations against current authoritative guidance when those chapters are written.
 - During final fact-checking, verify that each in-text citation points to a claim actually supported by the cited source.
+
+
+### Attention
+
+**9. Petersen, S. E., & Posner, M. I. (2012).** The attention system of the human brain: 20 years after. *Annual Review of Neuroscience, 35*, 73–89. https://doi.org/10.1146/annurev-neuro-062111-150525
+
+- **Source type:** Systems-neuroscience review.
+- **Claims used in Chapter 4:** Reviews alerting, orienting, and executive attention frameworks and distributed, interacting neural systems.
+- **Limitations:** The framework is an organising model, not a claim that three independent modules perform all attention. Published in 2012; supplement with later work where appropriate.
+- **Evidence classification:** Foundational review; broad network account is well-supported, while details continue to develop.
+- **Verified:** 2026-12-05. PubMed PMID 22524787, PMC, and Annual Reviews DOI record checked.
+
+**10. Chun, M. M., Golomb, J. D., & Turk-Browne, N. B. (2011).** A taxonomy of external and internal attention. *Annual Review of Psychology, 62*, 73–101. https://doi.org/10.1146/annurev.psych.093008.100427
+
+- **Source type:** Conceptual and empirical review.
+- **Claims used:** Distinguishes attention to external sensory information from attention to internally generated information such as task rules and working-memory contents.
+- **Limitations:** A taxonomy for organising a broad field; internal and external attention are not sharply isolated.
+- **Evidence classification:** Useful integrative framework.
+- **Verified:** 2026-12-05. PubMed PMID 19575619 and Annual Reviews DOI record checked.
+
+**11. Esterman, M., & Rothlein, D. (2019).** Models of sustained attention. *Current Opinion in Psychology, 29*, 174–180. https://doi.org/10.1016/j.copsyc.2019.03.005
+
+- **Source type:** Review.
+- **Claims used:** Sustained attention fluctuates and is influenced by arousal, mind-wandering, effort, resource allocation, and task demands.
+- **Limitations:** Reviews competing and complementary models; no single account explains every lapse.
+- **Evidence classification:** Well-supported that attention fluctuates; mechanisms remain under study.
+- **Verified:** 2026-12-05. PubMed PMID 30986621 and journal DOI metadata checked.
+
+**12. Langner, R., & Eickhoff, S. B. (2013).** Sustaining attention to simple tasks: A meta-analytic review of the neural mechanisms of vigilant attention. *Psychological Bulletin, 139*(4), 870–900. https://doi.org/10.1037/a0030694
+
+- **Source type:** Neuroimaging meta-analysis and review.
+- **Claims used:** Vigilant attention is multicomponent and associated with distributed neural systems; performance can decline with time on task.
+- **Limitations:** Neuroimaging activation does not establish that a region uniquely performs vigilance; laboratory tasks are narrower than everyday study.
+- **Evidence classification:** Strong synthesis for distributed neural involvement in laboratory vigilance; transfer must be considered separately.
+- **Verified:** 2026-12-05. PubMed PMID 23163491, PMC, and DOI metadata checked.
+
+**13. Randall, J. G., Oswald, F. L., & Beier, M. E. (2014).** Mind-wandering, cognition, and performance: A theory-driven meta-analysis of attention regulation. *Psychological Bulletin, 140*(6), 1411–1431. https://doi.org/10.1037/a0037428
+
+- **Source type:** Meta-analysis.
+- **Claims used:** Mind-wandering is generally associated with lower performance in many studied task contexts; associations vary with resources, task demands, and thought type.
+- **Limitations:** Associations do not establish a single causal direction; self-report and probe methods have limitations.
+- **Evidence classification:** Well-supported association in studied tasks; context and measurement matter.
+- **Verified:** 2026-12-05. PubMed PMID 25089941 and APA DOI metadata checked.
+
+**14. Thomson, D. R., Besner, D., & Smilek, D. (2015).** A resource-control account of sustained attention: Evidence from mind-wandering and vigilance paradigms. *Perspectives on Psychological Science, 10*(1), 82–96. https://doi.org/10.1177/1745691614556681
+
+- **Source type:** Theoretical review.
+- **Claims used:** Reviews resource-allocation and control-failure accounts of sustained-attention lapses and argues neither alone explains all findings.
+- **Limitations:** Theoretical synthesis, not an intervention trial; mechanisms remain debated.
+- **Evidence classification:** Useful integrative account; details remain open to refinement.
+- **Verified:** 2026-12-05. PubMed PMID 25910383 and DOI metadata checked.
+
+## Chapter-to-reference map
+
+| Chapter | References currently used |
+|---|---|
+| 1 — How to Use This Book | 1–3 |
+| 2 — The Brain as a System | 4–5 |
+| 3 — Executive Functions | 6–8 |
+| 4 — Attention | 9–14 |
+
+## Outstanding evidence work
+
+- Add current reviews and primary research for learning and memory, cognitive assessment, sleep, physical activity, stress, nutrition, and later chapters.
+- Recheck health recommendations against authoritative guidance.
+- During final fact-checking, verify every in-text citation against the claim it supports.
