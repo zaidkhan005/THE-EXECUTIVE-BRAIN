@@ -209,3 +209,60 @@ Prioritise systematic reviews and meta-analyses for broad conclusions, while usi
 - Add current reviews and primary research for learning and memory, cognitive assessment, sleep, physical activity, stress, nutrition, and later chapters.
 - Recheck health recommendations against authoritative guidance.
 - During final fact-checking, verify every in-text citation against the claim it supports.
+
+
+### Learning, memory, retrieval, and sleep
+
+**15. Roediger, H. L., III, & Butler, A. C. (2011).** The critical role of retrieval practice in long-term retention. *Trends in Cognitive Sciences, 15*(1), 20–27. https://doi.org/10.1016/j.tics.2010.09.003
+
+- **Source type:** Review.
+- **Claims used in Chapter 5:** Retrieval practice can enhance long-term retention; feedback can further improve learning, and retrieval can support flexible access to knowledge.
+- **Scope:** Reviews experimental research on retrieval practice and long-term retention.
+- **Limitations:** Effects depend on learning conditions, materials, feedback, and assessment. A review does not imply that every quiz or testing format is equally useful.
+- **Evidence classification:** Well-supported for retrieval practice in many studied learning contexts.
+- **Verified:** 2026-12-06. PubMed PMID 20951630 and DOI metadata checked.
+
+**16. Carpenter, S. K., Pan, S. C., & Butler, A. C. (2022).** The science of effective learning with spacing and retrieval practice. *Nature Reviews Psychology, 1*, 496–511. https://doi.org/10.1038/s44159-022-00089-1
+
+- **Source type:** Review.
+- **Claims used in Chapter 5:** Synthesises evidence on spacing and retrieval practice, their application to educational settings, and metacognitive factors that affect learners' use of these strategies.
+- **Scope:** Learning across domains and lifespan, with attention to practical educational implications.
+- **Limitations:** No single schedule is optimal for every learner, material, or retention interval; implementation and outcome measures matter.
+- **Evidence classification:** Well-supported synthesis of two robust learning principles, with context-dependent effects.
+- **Verified:** 2026-12-06. Nature DOI/publisher record checked.
+
+**17. Rasch, B., & Born, J. (2013).** About sleep's role in memory. *Physiological Reviews, 93*(2), 681–766. https://doi.org/10.1152/physrev.00032.2012
+
+- **Source type:** Comprehensive physiological review.
+- **Claims used in Chapter 5:** Sleep supports memory retention and consolidation; sleep-related memory processing involves multiple physiological and neural mechanisms.
+- **Scope:** Reviews human and animal research on sleep and memory.
+- **Limitations:** Mechanisms differ across memory types and experimental paradigms; findings do not mean sleep guarantees retention or compensates for ineffective learning.
+- **Evidence classification:** Well-supported that sleep contributes to memory processing; specific mechanisms and their relative contributions remain under study.
+- **Verified:** 2026-12-06. PubMed PMID 23589831, PMC3768102, and DOI metadata checked.
+
+**18. Inostroza, M., & Born, J. (2013).** Sleep for preserving and transforming episodic memory. *Annual Review of Neuroscience, 36*, 79–102. https://doi.org/10.1146/annurev-neuro-062012-170429
+
+- **Source type:** Review.
+- **Claims used in Chapter 5:** Sleep supports preservation and transformation of episodic memory, including active systems-consolidation processes.
+- **Scope:** Reviews mechanisms and evidence concerning sleep and episodic memory.
+- **Limitations:** Does not establish that every memory benefits identically or that sleep alone determines later recall.
+- **Evidence classification:** Well-supported contribution of sleep to episodic-memory processing; details vary by task and stage.
+- **Verified:** 2026-12-06. PubMed PMID 23642099 and DOI metadata checked.
+
+**19. Soderstrom, N. C., Kerr, T. K., & Bjork, R. A. (2016).** The critical importance of retrieval—and spacing—for learning. *Psychological Science, 27*(2), 223–230. https://doi.org/10.1177/0956797615617778
+
+- **Source type:** Primary experimental research (two experiments).
+- **Claims used in Chapter 5:** Retrieval and restudy effects interact with spacing; under some controlled conditions both repeated testing and repeated study improved long-term learning.
+- **Scope:** Experiments comparing repeated retrieval and restudy under different spacing conditions.
+- **Limitations:** Specific materials and experimental conditions; not a universal prescription for all learning tasks.
+- **Evidence classification:** Supports a nuanced account: retrieval is powerful, but study and spacing conditions influence comparative outcomes.
+- **Verified:** 2026-12-06. PubMed PMID 26674128 and publisher DOI record checked.
+
+**20. Karpicke, J. D., & Bauernschmidt, A. (2011).** Spaced retrieval: Absolute spacing enhances learning regardless of relative spacing. *Journal of Experimental Psychology: Learning, Memory, and Cognition, 37*(5), 1250–1257. https://doi.org/10.1037/a0023436
+
+- **Source type:** Primary experimental research.
+- **Claims used in Chapter 5:** Spacing repeated retrieval attempts over longer absolute intervals improved later retention in the studied paired-associate task; the findings caution against assuming that expanding intervals are always superior.
+- **Scope:** Repeated retrieval of paired associates under different schedules.
+- **Limitations:** Laboratory paired-associate learning does not prescribe an exact schedule for every subject or classroom.
+- **Evidence classification:** Supports spacing; optimal schedules remain dependent on task and retention goal.
+- **Verified:** 2026-12-06. PubMed PMID 21574747 and DOI metadata checked.
