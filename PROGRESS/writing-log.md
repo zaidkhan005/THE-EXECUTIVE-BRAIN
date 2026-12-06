@@ -15,6 +15,8 @@
 - [x] Three learning-science references added with bibliographic and evidence notes.
 - [x] Chapter 2 substantive draft written.
 - [x] Chapter 3 substantive draft written; references 6–8 added.
+- [x] Chapter 4 substantive draft recorded; attention references 9–14 added.
+- [x] Chapter 5 substantive draft written; learning, memory, and sleep references 15–20 added.
 - [ ] Remaining manuscript chapters written.
 - [ ] Complete day-by-day exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final assessments completed.
@@ -31,8 +33,8 @@
 | 1 | How to Use This Book | Drafted | Pending | Pending |
 | 2 | The Brain as a System | Drafted | Pending | Pending |
 | 3 | Executive Functions | Drafted | Pending | Pending |
-| 4 | Attention | Not started | Pending | Pending |
-| 5 | Learning, Memory, and Neuroplasticity | Not started | Pending | Pending |
+| 4 | Attention | Drafted | Pending | Pending |
+| 5 | Learning, Memory, and Neuroplasticity | Drafted | Pending | Pending |
 | 6 | Measuring Cognitive Performance | Not started | Pending | Pending |
 | 7–11 | Health, recovery, stress, nutrition, and habits | Not started | Pending | Pending |
 | 12–17 | Mathematics, logic, working memory, attention, emotion, metacognition | Not started | Pending | Pending |
@@ -55,4 +57,9 @@
 
 ## Next writing target
 
-**Part I, Chapter 5 — Learning, Memory, and Neuroplasticity.** Explain encoding, consolidation, retrieval, recognition versus recall, spacing, interleaving, feedback, sleep-related consolidation, forgetting, desirable difficulty, and transfer. Distinguish memory systems and learning strategies. Include worked student examples, self-contained practice exercises, scoring, adaptations, review questions, and complete answer keys. Avoid implying that all memory improvement is working-memory improvement or that synaptic plasticity guarantees broad cognitive enhancement.
+**Part I, Chapter 6 — Measuring Cognitive Performance.** Explain constructs, operational definitions, reliability, validity, norms, measurement error, practice effects, state influences, baseline design, repeated testing, and interpretation limits. Build a self-contained, non-clinical baseline battery and scoring sheets for the eight-week programme. Distinguish educational self-monitoring from diagnosis; never present homemade scores as clinical assessments.
+
+
+| 2026-12-06 | `BOOK/manuscript/05-learning-memory-neuroplasticity.md` | [511235361e12841ff26349886c640023b751cf4e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/511235361e12841ff26349886c640023b751cf4e) | Drafted Sections 5.1–5.20: learning versus performance, memory processes and systems, forgetting, retrieval, spacing, interleaving, feedback, desirable difficulty, sleep, plasticity, transfer, metacognition, three exercises, review and answer key. |
+| 2026-12-06 | `RESEARCH/references.md` | 06784b561f1bb48faca6bd5ef0212c83f49d54a6 | Added verified references 15–20 on retrieval practice, spacing, sleep, and memory consolidation. |
+| 2026-12-06 | `BOOK/CONTENTS.md` | 6571ab27507327035bd5d3cbc99ade76fe867b4e | Linked Chapter 5 and marked its draft status. |
