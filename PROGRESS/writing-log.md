@@ -6,23 +6,17 @@
 
 ## Current state
 
-- [x] Repository initialized.
-- [x] Reader guide and front matter created.
-- [x] Master contents established.
-- [x] Eight-week programme framework established.
-- [x] Scientific reference verification policy established.
-- [x] First substantive manuscript chapter drafted.
-- [x] Three learning-science references added with bibliographic and evidence notes.
-- [x] Chapter 2 substantive draft written.
-- [x] Chapter 3 substantive draft written; references 6–8 added.
-- [x] Chapter 4 substantive draft recorded; attention references 9–14 added.
-- [x] Chapter 5 substantive draft written; learning, memory, and sleep references 15–20 added.
-- [ ] Remaining manuscript chapters written.
-- [ ] Complete day-by-day exercises and answer keys written.
-- [ ] Diagnostic, weekly, midpoint, and final assessments completed.
+- [x] Repository initialized; reader guide, contents, and programme framework established.
+- [x] Chapters 1–6 drafted as substantive educational manuscript files.
+- [x] Scientific reference verification policy and references 1–23 recorded.
+- [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
+- [ ] Chapters 1–6 independently fact-checked and edited.
+- [ ] Chapters 7–33 written.
+- [ ] Complete day-by-day eight-week exercises and answer keys written.
+- [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
 - [ ] Full bibliography and claim-to-source checks completed.
-- [ ] Scientific fact-check and consistency review completed.
+- [ ] Scientific fact-check, accessibility review, and consistency review completed.
 - [ ] Final consolidated edition prepared.
 
 ## Chapter ledger
@@ -35,10 +29,10 @@
 | 3 | Executive Functions | Drafted | Pending | Pending |
 | 4 | Attention | Drafted | Pending | Pending |
 | 5 | Learning, Memory, and Neuroplasticity | Drafted | Pending | Pending |
-| 6 | Measuring Cognitive Performance | Not started | Pending | Pending |
-| 7–11 | Health, recovery, stress, nutrition, and habits | Not started | Pending | Pending |
+| 6 | Measuring Cognitive Performance | Drafted | Pending | Pending |
+| 7–11 | Sleep, physical activity, stress, nutrition, habits | Not started | Pending | Pending |
 | 12–17 | Mathematics, logic, working memory, attention, emotion, metacognition | Not started | Pending | Pending |
-| 18–27 | Eight-week programme and daily lesson sheets | Not started | Pending | Pending |
+| 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
 ## Installment log
@@ -46,20 +40,34 @@
 | Date | Files added or updated | Commit | Notes |
 |---|---|---|---|
 | 2026-12-02 | Project scaffold and front matter | Initial repository setup | Repository structure and reader guide established. |
-| 2026-12-02 | `BOOK/manuscript/01-how-to-use-this-book.md` | [9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff) | Substantive Chapter 1 drafted; covers learning cycle, five domains, retrieval, spacing, progress, adaptation, safety, and orientation assignment. |
+| 2026-12-02 | `BOOK/manuscript/01-how-to-use-this-book.md` | [9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9fb4e8e6b2a7eb9ba4fb106758d3c5304c1226ff) | Substantive Chapter 1 drafted. |
 | 2026-12-02 | `BOOK/CONTENTS.md` | [8d7f228a28a240370f0ee81692c8f49cac3e6c4f](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/8d7f228a28a240370f0ee81692c8f49cac3e6c4f) | Chapter 1 linked and status updated. |
-| 2026-12-02 | `RESEARCH/references.md` | [494e6598cfbbca2f01972df8337f24e106ac628e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/494e6598cfbbca2f01972df8337f24e106ac628e) | Added verified records and evidence notes for retrieval practice and distributed practice. |\n| 2026-12-03 | `BOOK/manuscript/02-the-brain-as-a-system.md` | [f1242646427625e0c9c0829e065f4259441be3be](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/f1242646427625e0c9c0829e065f4259441be3be) | Drafted Sections 2.1–2.15, network mapping exercise, chapter review and answer key. |\n| 2026-12-03 | `RESEARCH/references.md` | [79972e797a64da396c98ee59877d8c1f1d8cb0ff](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/79972e797a64da396c98ee59877d8c1f1d8cb0ff) | Added verified Miller–Cohen and Menon–D\'Esposito neuroscience references and evidence notes. |\n| 2026-12-03 | `BOOK/CONTENTS.md` | [a54a821fb72ef87b8578ffe46cd11f4ba17dc544](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/a54a821fb72ef87b8578ffe46cd11f4ba17dc544) | Linked Chapter 2 and marked its draft status. |
-
-
-
-| 2026-12-05 | BOOK/manuscript/04-attention.md | f333a7beeb808826f6a74d2129e0b95ca7030248 | Drafted Sections 4.1–4.18: attention systems, selective/sustained/divided attention, vigilance, switching costs, distraction, mind-wandering, study protocol, two exercises, review answers, glossary. |
-| 2026-12-05 | RESEARCH/references.md | d402cd3075d7a782b3089ed9fcefcd6c581aac13 | Added verified attention references 9–14 with source types, scope, limitations, evidence labels, and verification notes. |
+| 2026-12-02 | `RESEARCH/references.md` | [494e6598cfbbca2f01972df8337f24e106ac628e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/494e6598cfbbca2f01972df8337f24e106ac628e) | Added learning-science references. |
+| 2026-12-03 | `BOOK/manuscript/02-the-brain-as-a-system.md` | [f1242646427625e0c9c0829e065f4259441be3be](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/f1242646427625e0c9c0829e065f4259441be3be) | Drafted Chapter 2, network mapping exercise, review, and answer key. |
+| 2026-12-03 | `RESEARCH/references.md` | [79972e797a64da396c98ee59877d8c1f1d8cb0ff](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/79972e797a64da396c98ee59877d8c1f1d8cb0ff) | Added neuroscience references. |
+| 2026-12-03 | `BOOK/CONTENTS.md` | [a54a821fb72ef87b8578ffe46cd11f4ba17dc544](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/a54a821fb72ef87b8578ffe46cd11f4ba17dc544) | Linked Chapter 2. |
+| 2026-12-04 | `BOOK/manuscript/03-executive-functions.md` | [9880a5618e1def49ccabcf5d3d5400b3736ccb00](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9880a5618e1def49ccabcf5d3d5400b3736ccb00) | Drafted Chapter 3 and practical observation exercise. |
+| 2026-12-04 | `RESEARCH/references.md` | References 6–8 | Added executive-function review and primary research. |
+| 2026-12-05 | `BOOK/manuscript/04-attention.md` | [f333a7beeb808826f6a74d2129e0b95ca7030248](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/f333a7beeb808826f6a74d2129e0b95ca7030248) | Drafted Chapter 4, attention systems, practical exercises, review answers, and glossary. |
+| 2026-12-05 | `RESEARCH/references.md` | [d402cd3075d7a782b3089ed9fcefcd6c581aac13](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/d402cd3075d7a782b3089ed9fcefcd6c581aac13) | Added attention references 9–14. |
+| 2026-12-06 | `BOOK/manuscript/05-learning-memory-neuroplasticity.md` | [511235361e12841ff26349886c640023b751cf4e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/511235361e12841ff26349886c640023b751cf4e) | Drafted Chapter 5, memory systems, retrieval, spacing, sleep, plasticity, exercises, and answer key. |
+| 2026-12-06 | `RESEARCH/references.md` | [06784b561f1bb48faca6bd5ef0212c83f49d54a6](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/06784b561f1bb48faca6bd5ef0212c83f49d54a6) | Added learning, memory, and sleep references 15–20. |
+| 2026-12-06 | `BOOK/CONTENTS.md` | [6571ab27507327035bd5d3cbc99ade76fe867b4e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/6571ab27507327035bd5d3cbc99ade76fe867b4e) | Linked Chapter 5. |
+| 2026-12-07 | `BOOK/manuscript/06-measuring-cognitive-performance.md` | [e015b9dfa31e555a46b51bf7613916e03ce23b87](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/e015b9dfa31e555a46b51bf7613916e03ce23b87) | Drafted Sections 6.1–6.18, psychometric concepts, five-domain educational baseline battery, progress record, interpretation limits, safety, review questions, and complete exercise answers. |
+| 2026-12-07 | `RESEARCH/references.md` | [4a7bc7b2ab148683575c70afdd703a7ac09484f6](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/4a7bc7b2ab148683575c70afdd703a7ac09484f6) | Added professional testing standards and verified reliability/practice-effect meta-analyses, references 21–23. |
+| 2026-12-07 | `BOOK/CONTENTS.md` | [ab4b5909b115841f36a5a7bf5094d6cdea298700](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/ab4b5909b115841f36a5a7bf5094d6cdea298700) | Linked Chapter 6 and recorded its scope/status. |
 
 ## Next writing target
 
-**Part I, Chapter 6 — Measuring Cognitive Performance.** Explain constructs, operational definitions, reliability, validity, norms, measurement error, practice effects, state influences, baseline design, repeated testing, and interpretation limits. Build a self-contained, non-clinical baseline battery and scoring sheets for the eight-week programme. Distinguish educational self-monitoring from diagnosis; never present homemade scores as clinical assessments.
+**Part II, Chapter 7 — Sleep and Cognitive Performance.** Cover sleep regulation and homeostatic pressure, circadian timing, sleep stages and architecture, effects on attention and learning, memory consolidation, adolescent/adult sleep needs with carefully sourced age-specific guidance, naps, caffeine and timing, common sleep misconceptions, practical sleep routines, shift in schedule, when to seek professional help, and a safe sleep diary exercise. Do not prescribe sleep restriction or imply that one exact routine suits everyone.
 
+## Rules for every scheduled writing session
 
-| 2026-12-06 | `BOOK/manuscript/05-learning-memory-neuroplasticity.md` | [511235361e12841ff26349886c640023b751cf4e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/511235361e12841ff26349886c640023b751cf4e) | Drafted Sections 5.1–5.20: learning versus performance, memory processes and systems, forgetting, retrieval, spacing, interleaving, feedback, desirable difficulty, sleep, plasticity, transfer, metacognition, three exercises, review and answer key. |
-| 2026-12-06 | `RESEARCH/references.md` | 06784b561f1bb48faca6bd5ef0212c83f49d54a6 | Added verified references 15–20 on retrieval practice, spacing, sleep, and memory consolidation. |
-| 2026-12-06 | `BOOK/CONTENTS.md` | 6571ab27507327035bd5d3cbc99ade76fe867b4e | Linked Chapter 5 and marked its draft status. |
+1. Read this log, the README, and the master contents before drafting.
+2. Continue from the first incomplete subsection; do not repeat completed chapters.
+3. Write the full installment into the appropriate repository Markdown file.
+4. Update this log and the master contents after every installment.
+5. Verify references and record evidence limitations.
+6. Fetch current file contents and blob SHAs before editing existing files.
+7. Commit sequentially to `main`; report a commit SHA only after GitHub confirms it.
+8. If repository access fails, preserve the complete draft in the run result and report the exact blocker.
