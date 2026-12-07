@@ -4,7 +4,7 @@
 **Audience:** A student or general reader beginning with no assumed neuroscience background.  
 **Method:** Explain the science, teach the skill, practise it, measure it, and show how to apply it in daily life.
 
-This is the master chapter map. Update status as each chapter is drafted, checked, and edited. The chapter sequence may be refined when needed, but completed content must not be duplicated.
+This is the master chapter map. Update status as each chapter is drafted, checked, and edited. A drafted chapter is not yet fact-checked or publication-ready.
 
 ## Part I — Foundations: What the Brain Can and Cannot Do
 
@@ -13,7 +13,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 3. **[Executive Functions](manuscript/03-executive-functions.md)** — working memory and updating, inhibitory control, cognitive flexibility, planning, monitoring, unity and diversity, context, transfer limits, and a practical observation exercise. **Status: Drafted; fact-check and edit pending.**
 4. **[Attention](manuscript/04-attention.md)** — alerting, orienting, selective and sustained attention, vigilance, divided attention, switching costs, distraction, mind-wandering, and practical study exercises. **Status: Drafted; fact-check and edit pending.**
 5. **[Learning, Memory, and Neuroplasticity](manuscript/05-learning-memory-neuroplasticity.md)** — encoding, consolidation, memory systems, forgetting, retrieval practice, spacing, interleaving, feedback, sleep, neuroplasticity, transfer, exercises, and answer keys. **Status: Drafted; fact-check and edit pending.**
-6. **Measuring Cognitive Performance** — what tests measure, practice effects, baselines, variability, and why self-ratings are not clinical tests.
+6. **[Measuring Cognitive Performance](manuscript/06-measuring-cognitive-performance.md)** — constructs, operational definitions, reliability, validity, measurement error, practice effects, state influences, speed–accuracy trade-offs, a non-clinical baseline battery across five domains, progress record, interpretation limits, safety, and complete answer keys. **Status: Drafted; fact-check and edit pending.**
 
 ## Part II — The Foundations That Support Thinking
 
@@ -40,8 +40,8 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 21. **Week 3: Strengthen Attention** — sustained work, distraction management, and more demanding recall.
 22. **Week 4: Build Reliable Foundations** — mixed practice, a midpoint assessment, and adjustments.
 23. **Week 5: Increase Reasoning Demand** — unfamiliar problems, argument analysis, and multi-step mental work.
-24. **Week 6: Integrate the Skills** — combined tasks, flexible thinking, and emotional regulation under manageable challenge.
-25. **Week 7: Apply Skills to Real Work** — study, planning, decisions, and authentic problem-solving.
+24. **Week 6: Integrate the Skills** — combine memory, reasoning, attention, and emotional regulation.
+25. **Week 7: Apply Skills to Real Work** — apply methods to study, planning, decisions, and authentic problems.
 26. **Week 8: Consolidate and Assess** — final assessment, comparison with baseline, reflection, and next steps.
 27. **Daily Lesson Sheets and Complete Answer Keys** — every day specified with instructions, worked examples, scoring, and solutions.
 
