@@ -45,3 +45,52 @@
 - Add current reviews and primary research for sleep, physical activity, stress, nutrition, emotional regulation, mathematics and reasoning training, and the remaining chapters.
 - Recheck health recommendations against current authoritative guidance.
 - During final fact-checking, verify every in-text citation against the claim it supports and check all reference metadata.
+
+
+### Sleep and cognitive performance
+
+**24. Lowe, C. J., Safati, A., & Hall, P. A. (2017).** The neurocognitive consequences of sleep restriction: A meta-analytic review. *Neuroscience & Biobehavioral Reviews, 80*, 586–604. https://doi.org/10.1016/j.neubiorev.2017.07.010
+
+- **Source type:** Meta-analytic review.
+- **Claims used in Chapter 7:** Experimental sleep restriction was associated with poorer waking neurocognitive performance overall, including executive functioning, sustained attention, and long-term memory.
+- **Scope:** 61 studies representing 71 populations; effects varied with age, time of day, cumulative restriction, and other moderators.
+- **Limitations:** Evidence was insufficient for clear conclusions in some individual domains; results do not imply identical effects for every person or task.
+- **Evidence classification:** Well-supported group-level evidence that short-term sleep restriction can impair cognition; domain-specific magnitude varies.
+- **Verified:** 2026-12-08. PubMed PMID 28757454 and publisher DOI metadata checked.
+
+**25. Crowley, R., Alderman, E., Javadi, A.-H., & Tamminen, J. (2024).** A systematic and meta-analytic review of the impact of sleep restriction on memory formation. *Neuroscience & Biobehavioral Reviews, 167*, 105929. https://doi.org/10.1016/j.neubiorev.2024.105929
+
+- **Source type:** Systematic review and meta-analysis.
+- **Claims used in Chapter 7:** Experimental sleep restriction was associated with a small negative effect on memory formation in the included studies; the authors discuss complementary roles of slow-wave and REM sleep.
+- **Scope:** 125 effect sizes from 39 reports involving 1,234 participants; restriction conditions generally provided 3–6.5 hours compared with 7–11 hours in comparison conditions.
+- **Limitations:** Experimental protocols and memory tasks vary; group-level findings cannot predict an individual's exact response. The authors' proposed sequential account is an explanatory framework, not a complete settled mechanism.
+- **Evidence classification:** Well-supported evidence of a modest average adverse effect under the studied restriction conditions; mechanistic details remain under investigation.
+- **Verified:** 2026-12-08. PubMed PMID 39427809 and DOI record checked.
+
+**26. Watson, N. F., Badr, M. S., Belenky, G., et al. (2015).** Recommended amount of sleep for a healthy adult: A joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. *Sleep, 38*(6), 843–844. https://doi.org/10.5665/sleep.4716
+
+- **Source type:** Professional consensus statement.
+- **Claims used in Chapter 7:** Adults aged 18–60 should regularly obtain at least 7 hours of sleep to promote health.
+- **Scope:** Consensus recommendation based on systematic evidence review and expert process for healthy adults.
+- **Limitations:** A population recommendation, not a personalised prescription; individual need and clinical circumstances vary.
+- **Evidence classification:** Authoritative professional guidance.
+- **Verified:** 2026-12-08. PubMed Central full text and AASM consensus statement checked.
+
+**27. Paruthi, S., Brooks, L. J., D'Ambrosio, C., et al. (2016).** Recommended amount of sleep for pediatric populations: A consensus statement of the American Academy of Sleep Medicine. *Journal of Clinical Sleep Medicine, 12*(6), 785–786. https://doi.org/10.5664/jcsm.5866
+
+- **Source type:** Professional consensus statement.
+- **Claims used in Chapter 7:** Children aged 6–12 are recommended 9–12 hours; teenagers aged 13–18 are recommended 8–10 hours per 24 hours on a regular basis.
+- **Scope:** Consensus recommendations for pediatric age groups.
+- **Limitations:** Recommendations are population ranges and do not replace assessment of an individual child's sleep difficulties or health needs.
+- **Evidence classification:** Authoritative professional guidance.
+- **Verified:** 2026-12-08. PubMed Central full text and AASM consensus record checked.
+
+**28. Centers for Disease Control and Prevention. (2024, May 15).** About Sleep. https://www.cdc.gov/sleep/about/
+
+- **Source type:** Public-health guidance.
+- **Claims used in Chapter 7:** Age-specific sleep-duration guidance, practical sleep-habit suggestions, common sleep-disorder warning signs, and elements of a sleep diary.
+- **Scope:** General public-health information for children, adolescents, and adults.
+- **Limitations:** General educational guidance; not a diagnostic instrument or a substitute for individual medical care.
+- **Evidence classification:** Authoritative public-health guidance.
+- **Verified:** 2026-12-08. CDC page and its cited consensus sources checked.
+
