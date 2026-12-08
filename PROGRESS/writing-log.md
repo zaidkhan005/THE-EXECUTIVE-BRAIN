@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–6 drafted as substantive educational manuscript files.
-- [x] Scientific reference verification policy and references 1–23 recorded.
+- [x] Chapters 1–7 drafted as substantive educational manuscript files.
+- [x] Scientific reference verification policy and references 1–28 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [ ] Chapters 7–33 written.
+- [ ] Chapters 8–33 written.
 - [ ] Complete day-by-day eight-week exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -30,7 +30,8 @@
 | 4 | Attention | Drafted | Pending | Pending |
 | 5 | Learning, Memory, and Neuroplasticity | Drafted | Pending | Pending |
 | 6 | Measuring Cognitive Performance | Drafted | Pending | Pending |
-| 7–11 | Sleep, physical activity, stress, nutrition, habits | Not started | Pending | Pending |
+| 7 | Sleep and Cognitive Performance | Drafted | Pending | Pending |
+| 8–11 | Physical activity, stress, nutrition, habits | Not started | Pending | Pending |
 | 12–17 | Mathematics, logic, working memory, attention, emotion, metacognition | Not started | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
@@ -56,10 +57,13 @@
 | 2026-12-07 | `BOOK/manuscript/06-measuring-cognitive-performance.md` | [e015b9dfa31e555a46b51bf7613916e03ce23b87](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/e015b9dfa31e555a46b51bf7613916e03ce23b87) | Drafted Sections 6.1–6.18, psychometric concepts, five-domain educational baseline battery, progress record, interpretation limits, safety, review questions, and complete exercise answers. |
 | 2026-12-07 | `RESEARCH/references.md` | [4a7bc7b2ab148683575c70afdd703a7ac09484f6](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/4a7bc7b2ab148683575c70afdd703a7ac09484f6) | Added professional testing standards and verified reliability/practice-effect meta-analyses, references 21–23. |
 | 2026-12-07 | `BOOK/CONTENTS.md` | [ab4b5909b115841f36a5a7bf5094d6cdea298700](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/ab4b5909b115841f36a5a7bf5094d6cdea298700) | Linked Chapter 6 and recorded its scope/status. |
+| 2026-12-08 | `BOOK/manuscript/07-sleep-and-cognitive-performance.md` | [9e27502ddd8a5023e87fe21c78501bbf93827b34](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9e27502ddd8a5023e87fe21c78501bbf93827b34) | Drafted Chapter 7 Sections 7.1–7.20, sleep physiology, cognition, age-specific guidance, naps, caffeine, environment, disorders, diary exercise, worked example, review answers, and glossary. |
+| 2026-12-08 | `RESEARCH/references.md` | [420551e16c2cff9736bad22c276ddde3afb9e9df](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/420551e16c2cff9736bad22c276ddde3afb9e9df) | Added verified sleep references 24–28, including consensus guidance and meta-analyses. |
+| 2026-12-08 | `BOOK/CONTENTS.md` | [91671272d83a7c9040f62501eba5b7377e9a8ff9](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/91671272d83a7c9040f62501eba5b7377e9a8ff9) | Linked Chapter 7 and updated scope/status. |
 
 ## Next writing target
 
-**Part II, Chapter 7 — Sleep and Cognitive Performance.** Cover sleep regulation and homeostatic pressure, circadian timing, sleep stages and architecture, effects on attention and learning, memory consolidation, adolescent/adult sleep needs with carefully sourced age-specific guidance, naps, caffeine and timing, common sleep misconceptions, practical sleep routines, shift in schedule, when to seek professional help, and a safe sleep diary exercise. Do not prescribe sleep restriction or imply that one exact routine suits everyone.
+**Part II, Chapter 8 — Physical Activity and Brain Health.** Cover aerobic activity, resistance exercise, sedentary behaviour, acute versus long-term effects on cognition, age-appropriate public-health guidance, safe progression, accessibility and adaptations, realistic student routines, evidence limits for claims about BDNF or executive-function gains, and a practical activity log. Avoid extreme prescriptions or promising that exercise selectively activates a brain region.
 
 ## Rules for every scheduled writing session
 
