@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–7 drafted as substantive educational manuscript files.
+- [x] Chapters 1–8 drafted as substantive educational manuscript files.
 - [x] Scientific reference verification policy and references 1–28 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [ ] Chapters 8–33 written.
+- [ ] Chapters 9–33 written.
 - [ ] Complete day-by-day eight-week exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -31,7 +31,8 @@
 | 5 | Learning, Memory, and Neuroplasticity | Drafted | Pending | Pending |
 | 6 | Measuring Cognitive Performance | Drafted | Pending | Pending |
 | 7 | Sleep and Cognitive Performance | Drafted | Pending | Pending |
-| 8–11 | Physical activity, stress, nutrition, habits | Not started | Pending | Pending |
+| 8 | Physical Activity and Brain Health | Drafted | Pending | Pending |
+| 9–11 | Stress, nutrition, habits | Not started | Pending | Pending |
 | 12–17 | Mathematics, logic, working memory, attention, emotion, metacognition | Not started | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
@@ -61,9 +62,13 @@
 | 2026-12-08 | `RESEARCH/references.md` | [420551e16c2cff9736bad22c276ddde3afb9e9df](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/420551e16c2cff9736bad22c276ddde3afb9e9df) | Added verified sleep references 24–28, including consensus guidance and meta-analyses. |
 | 2026-12-08 | `BOOK/CONTENTS.md` | [91671272d83a7c9040f62501eba5b7377e9a8ff9](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/91671272d83a7c9040f62501eba5b7377e9a8ff9) | Linked Chapter 7 and updated scope/status. |
 
+| 2026-12-09 | `BOOK/manuscript/08-physical-activity-and-brain-health.md` | [5a560ae4540efff6632b42e65465fef3c0382f5a](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/5a560ae4540efff6632b42e65465fef3c0382f5a) | Drafted Chapter 8 Sections 8.1–8.19: physical activity concepts, biological pathways, acute versus chronic effects, exercise/cognition evidence, WHO guidance, safe progression, accessibility, three practical exercises, review answers, and glossary. |
+| 2026-12-09 | `RESEARCH/references.md` | [1dfc17de5c214e5643fbb40bc34af63558f17004](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/1dfc17de5c214e5643fbb40bc34af63558f17004) | Added verified physical-activity sources 29–32, including WHO guidance and a 2025 umbrella review of exercise and cognition. |
+| 2026-12-09 | `BOOK/CONTENTS.md` | [88a49855e868c2874a1c4fc25df1853a327a2097](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/88a49855e868c2874a1c4fc25df1853a327a2097) | Linked Chapter 8 and updated chapter-to-reference map. |
+
 ## Next writing target
 
-**Part II, Chapter 8 — Physical Activity and Brain Health.** Cover aerobic activity, resistance exercise, sedentary behaviour, acute versus long-term effects on cognition, age-appropriate public-health guidance, safe progression, accessibility and adaptations, realistic student routines, evidence limits for claims about BDNF or executive-function gains, and a practical activity log. Avoid extreme prescriptions or promising that exercise selectively activates a brain region.
+**Part II, Chapter 9 — Stress, Recovery, and Mental Workload.** Cover aerobic activity, resistance exercise, sedentary behaviour, acute versus long-term effects on cognition, age-appropriate public-health guidance, safe progression, accessibility and adaptations, realistic student routines, evidence limits for claims about BDNF or executive-function gains, and a practical activity log. Avoid extreme prescriptions or promising that exercise selectively activates a brain region.
 
 ## Rules for every scheduled writing session
 
