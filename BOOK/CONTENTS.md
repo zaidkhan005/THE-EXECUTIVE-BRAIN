@@ -18,7 +18,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 ## Part II — The Foundations That Support Thinking
 
 7. **[Sleep and Cognitive Performance](manuscript/07-sleep-and-cognitive-performance.md)** — sleep regulation, homeostatic pressure, circadian timing, NREM and REM sleep, attention and memory, age-specific sleep guidance, naps, caffeine, light, sleep disorders, a seven-day diary, worked example, review answers, and glossary. **Status: Drafted; fact-check and edit pending.**
-8. **Physical Activity and Brain Health** — aerobic movement, strength training, sedentary time, progression, and adaptations.
+8. **[Physical Activity and Brain Health](manuscript/08-physical-activity-and-brain-health.md)** — aerobic and resistance activity, acute and chronic effects, cognition and executive-function evidence, BDNF and plasticity limits, public-health recommendations, sedentary behaviour, safe progression, accessibility, student routines, practical audits, exercises, answer keys, and glossary. **Status: Drafted; fact-check and edit pending.**
 9. **Stress, Recovery, and Mental Workload** — acute and chronic stress, arousal, recovery, and when to seek help.
 10. **Nutrition, Hydration, and Stimulants** — balanced eating, hydration, caffeine literacy, supplement claims, and evidence limits.
 11. **Environment, Habits, and Self-Regulation** — friction, cues, implementation intentions, distraction design, and sustainable routines.
