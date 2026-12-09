@@ -94,3 +94,42 @@
 - **Evidence classification:** Authoritative public-health guidance.
 - **Verified:** 2026-12-08. CDC page and its cited consensus sources checked.
 
+
+
+### Physical activity and brain health
+
+**29. Bull, F. C., Al-Ansari, S. S., Biddle, S., et al. (2020).** World Health Organization 2020 guidelines on physical activity and sedentary behaviour. *British Journal of Sports Medicine, 54*, 1451–1462. https://doi.org/10.1136/bjsports-2020-102955
+
+- **Source type:** WHO guideline summary and evidence-informed recommendations.
+- **Claims used in Chapter 8:** Adult aerobic activity ranges, muscle-strengthening recommendations, sedentary-behaviour guidance, and the principle that activity should be adapted and increased gradually.
+- **Scope:** Public-health recommendations across children, adolescents, adults, older adults, pregnancy/postpartum, and people living with chronic conditions or disability.
+- **Limitations:** Population-level guidance; not an individual exercise prescription or medical clearance.
+- **Evidence classification:** Authoritative public-health guideline.
+- **Verified:** 2026-12-09. WHO publication and journal DOI record checked.
+
+**30. World Health Organization. (2020).** *WHO guidelines on physical activity and sedentary behaviour*. World Health Organization. https://www.who.int/publications/i/item/9789240015128
+
+- **Source type:** International public-health guideline.
+- **Claims used in Chapter 8:** Activity recommendations across age groups and populations; benefits of replacing sedentary time with activity of any intensity; gradual progression.
+- **Scope:** Global recommendations based on systematic evidence reviews and guideline development.
+- **Limitations:** General recommendations require adaptation for individual health status, disability, pregnancy, and other circumstances.
+- **Evidence classification:** Authoritative public-health guidance.
+- **Verified:** 2026-12-09. WHO publication record checked.
+
+**31. World Health Organization. (2020).** *WHO guidelines on physical activity and sedentary behaviour: At a glance*. World Health Organization. https://www.who.int/publications/i/item/9789240014886
+
+- **Source type:** Official guideline summary.
+- **Claims used in Chapter 8:** Summary of recommendations and key messages that all activity counts and some activity is better than none.
+- **Scope:** Condensed summary of the WHO 2020 guideline.
+- **Limitations:** Summary document; consult the full guideline for detailed population-specific recommendations.
+- **Evidence classification:** Authoritative public-health guidance.
+- **Verified:** 2026-12-09. WHO publication record checked.
+
+**32. Singh, B., et al. (2025).** Effectiveness of exercise for improving cognition, memory and executive function: A systematic umbrella review and meta-meta-analysis. *British Journal of Sports Medicine*. https://doi.org/10.1136/bjsports-2024-108589
+
+- **Source type:** Umbrella review and meta-meta-analysis of systematic reviews and meta-analyses of randomised controlled trials.
+- **Claims used in Chapter 8:** Exercise interventions were associated with average improvements in general cognition, memory, and executive function across included populations.
+- **Scope:** 133 systematic reviews representing 2,724 randomised trials and 258,279 participants.
+- **Limitations:** Considerable heterogeneity in measures and interventions; many included reviews had low or critically low methodological quality; cognitive instruments varied and sometimes had ceiling effects. Pooled estimates do not predict an individual's response, establish broad IQ gains, or identify a universally optimal exercise prescription.
+- **Evidence classification:** Large synthesis suggesting average cognitive benefits, interpreted cautiously because of heterogeneity and review-quality limitations.
+- **Verified:** 2026-12-09. PubMed record PMID 40049759 and journal DOI record checked.
