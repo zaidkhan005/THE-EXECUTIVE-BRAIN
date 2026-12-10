@@ -7,8 +7,8 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–8 drafted as substantive educational manuscript files.
-- [x] Scientific reference verification policy and references 1–28 recorded.
+- [x] Chapters 1–9 drafted as substantive educational manuscript files.
+- [x] Scientific reference verification policy and references 1–37 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
 - [ ] Chapters 9–33 written.
@@ -32,7 +32,7 @@
 | 6 | Measuring Cognitive Performance | Drafted | Pending | Pending |
 | 7 | Sleep and Cognitive Performance | Drafted | Pending | Pending |
 | 8 | Physical Activity and Brain Health | Drafted | Pending | Pending |
-| 9–11 | Stress, nutrition, habits | Not started | Pending | Pending |
+| 9 | Stress, Recovery, and Mental Workload | Drafted | Pending | Pending |\n| 10–11 | Nutrition, habits | Not started | Pending | Pending |
 | 12–17 | Mathematics, logic, working memory, attention, emotion, metacognition | Not started | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
@@ -80,3 +80,12 @@
 6. Fetch current file contents and blob SHAs before editing existing files.
 7. Commit sequentially to `main`; report a commit SHA only after GitHub confirms it.
 8. If repository access fails, preserve the complete draft in the run result and report the exact blocker.
+
+| 2026-12-10 | `BOOK/manuscript/09-stress-recovery-mental-workload.md` | [3ec5bf744b3f005e1fadc1fefbcb08f175c1715e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/3ec5bf744b3f005e1fadc1fefbcb08f175c1715e) | Drafted Sections 9.1–9.20: stress physiology, HPA axis, acute/chronic stress, executive functions, workload, grounding, reappraisal, recovery, three exercises, case study, review answers, and glossary. |
+| 2026-12-10 | `RESEARCH/references.md` | [77c747493e828c9aec1faeef35f7fd35044eefeb](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/77c747493e828c9aec1faeef35f7fd35044eefeb) | Added stress/recovery references 33–37; source metadata and evidence limitations recorded. |
+| 2026-12-10 | `BOOK/CONTENTS.md` | [303126bafff4236e9c628a73cf6ec5959dc7a6e5](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/303126bafff4236e9c628a73cf6ec5959dc7a6e5) | Linked Chapter 9 and added its chapter-to-reference mapping. |
+
+## Next writing target
+
+**Part II, Chapter 10 — Nutrition, Hydration, and Stimulants.** Explain balanced dietary patterns, hydration, meal timing, caffeine pharmacology and practical limits, energy drinks, supplements and nootropic claims, food insecurity and access constraints, and what evidence can and cannot say about cognitive performance. Avoid prescriptive diets, supplement promotion, and claims that particular foods selectively enhance executive function.
+
