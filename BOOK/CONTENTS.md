@@ -19,7 +19,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 
 7. **[Sleep and Cognitive Performance](manuscript/07-sleep-and-cognitive-performance.md)** — sleep regulation, homeostatic pressure, circadian timing, NREM and REM sleep, attention and memory, age-specific sleep guidance, naps, caffeine, light, sleep disorders, a seven-day diary, worked example, review answers, and glossary. **Status: Drafted; fact-check and edit pending.**
 8. **[Physical Activity and Brain Health](manuscript/08-physical-activity-and-brain-health.md)** — aerobic and resistance activity, acute and chronic effects, cognition and executive-function evidence, BDNF and plasticity limits, public-health recommendations, sedentary behaviour, safe progression, accessibility, student routines, practical audits, exercises, answer keys, and glossary. **Status: Drafted; fact-check and edit pending.**
-9. **Stress, Recovery, and Mental Workload** — acute and chronic stress, arousal, recovery, and when to seek help.
+9. **[Stress, Recovery, and Mental Workload](manuscript/09-stress-recovery-mental-workload.md)** — stress physiology, acute and chronic stress, HPA axis, cognition, workload, grounding, reappraisal, recovery, three practical exercises, case study, review answers, and glossary. **Status: Drafted; fact-check and edit pending.**
 10. **Nutrition, Hydration, and Stimulants** — balanced eating, hydration, caffeine literacy, supplement claims, and evidence limits.
 11. **Environment, Habits, and Self-Regulation** — friction, cues, implementation intentions, distraction design, and sustainable routines.
 
@@ -56,4 +56,4 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 
 ## Chapter status
 
-The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
+| 9 — Stress, Recovery, and Mental Workload | 33–37 |\n\nThe detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
