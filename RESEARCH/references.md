@@ -133,3 +133,51 @@
 - **Limitations:** Considerable heterogeneity in measures and interventions; many included reviews had low or critically low methodological quality; cognitive instruments varied and sometimes had ceiling effects. Pooled estimates do not predict an individual's response, establish broad IQ gains, or identify a universally optimal exercise prescription.
 - **Evidence classification:** Large synthesis suggesting average cognitive benefits, interpreted cautiously because of heterogeneity and review-quality limitations.
 - **Verified:** 2026-12-09. PubMed record PMID 40049759 and journal DOI record checked.
+
+
+### Stress, recovery, and mental workload
+
+**33. McEwen, B. S., & Morrison, J. H. (2013).** The brain on stress: Vulnerability and plasticity of the prefrontal cortex over the life course. *Neuron, 79*(1), 16–29. https://doi.org/10.1016/j.neuron.2013.06.028
+
+- **Source type:** Neuroscience review.
+- **Claims used in Chapter 9:** Stress-related signalling interacts with prefrontal circuitry involved in working memory, self-regulation, and goal-directed behaviour; these systems are plastic and sensitive to experience.
+- **Scope:** Review of cellular, circuit, and behavioural evidence across the life course.
+- **Limitations:** A mechanistic review does not establish that every stress exposure produces the same effect in humans; avoid translating circuit findings into deterministic claims about an individual.
+- **Evidence classification:** Established mechanistic framework with context-dependent human outcomes.
+- **Verified:** 2026-12-10. PubMed PMID 23849196 and DOI metadata checked.
+
+**34. Sandi, C. (2013).** Stress and cognition. *Wiley Interdisciplinary Reviews: Cognitive Science, 4*(3), 245–261. https://doi.org/10.1002/wcs.1222
+
+- **Source type:** Review.
+- **Claims used in Chapter 9:** Cognitive effects depend on stress intensity, origin, duration, cognitive operation, and the timing of learning, consolidation, and retrieval.
+- **Scope:** Review of stress and multiple memory and cognitive processes.
+- **Limitations:** Synthesises heterogeneous experimental and observational work; does not supply a universal stress threshold or performance curve.
+- **Evidence classification:** Review evidence supporting context-dependent effects.
+- **Verified:** 2026-12-10. PubMed PMID 26304203 and DOI metadata checked.
+
+**35. Liston, C., McEwen, B. S., & Casey, B. J. (2009).** Psychosocial stress reversibly disrupts prefrontal processing and attentional control. *Proceedings of the National Academy of Sciences, 106*(3), 912–917. https://doi.org/10.1073/pnas.0807041106
+
+- **Source type:** Experimental human study.
+- **Claims used in Chapter 9:** The study reported stress-related changes in prefrontal processing and attentional control that were reversible in the studied conditions.
+- **Scope:** Laboratory psychosocial stress and cognitive/neural measures in a specific sample and protocol.
+- **Limitations:** A laboratory experiment cannot establish that all chronic stress is reversible or predict an individual's outcome; sample and stressor are specific.
+- **Evidence classification:** Direct experimental evidence for an effect under the studied conditions, not a universal clinical claim.
+- **Verified:** 2026-12-10. PubMed PMID 19139412 and DOI metadata checked.
+
+**36. Becker, L., Rohleder, N., & colleagues. (2021).** Executive functioning as a predictor of physiological and subjective acute stress responses in non-clinical adult populations: A systematic literature review and meta-analysis. *Neuroscience & Biobehavioral Reviews*. https://pubmed.ncbi.nlm.nih.gov/34562543/
+
+- **Source type:** Systematic review and meta-analysis.
+- **Claims used in Chapter 9:** The review found a limited and heterogeneous evidence base; attentional control was among the more consistent correlates of acute stress response, while pooled associations were small.
+- **Scope:** 27 correlational and five interventional studies in non-clinical adult populations.
+- **Limitations:** Sparse studies and correlational designs limit causal conclusions; findings should not be generalised automatically to students or clinical populations.
+- **Evidence classification:** Systematic synthesis with cautious, limited conclusions.
+- **Verified:** 2026-12-10. PubMed PMID 34562543 checked. Full publisher metadata should be rechecked during final bibliography audit.
+
+**37. World Health Organization. (2020).** *Doing What Matters in Times of Stress: An Illustrated Guide*. World Health Organization. https://www.who.int/publications/i/item/9789240003927
+
+- **Source type:** Public-health self-help guide.
+- **Claims used in Chapter 9:** Practical skills including grounding, noticing thoughts and feelings, reconnecting with the body and environment, and refocusing on meaningful action.
+- **Scope:** Illustrated skills guide intended for people experiencing adversity and stress.
+- **Limitations:** A self-help resource, not a diagnostic tool or replacement for appropriate clinical care; individual responses to exercises vary.
+- **Evidence classification:** Authoritative public-health resource informed by evidence and field testing.
+- **Verified:** 2026-12-10. WHO publication record checked.
