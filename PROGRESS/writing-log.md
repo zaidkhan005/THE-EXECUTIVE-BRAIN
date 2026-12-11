@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–9 drafted as substantive educational manuscript files.
-- [x] Scientific reference verification policy and references 1–37 recorded.
+- [x] Chapters 1–10 drafted as substantive educational manuscript files.
+- [x] Scientific reference verification policy and references 1–47 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [ ] Chapters 9–33 written.
+- [ ] Chapters 11–33 written.
 - [ ] Complete day-by-day eight-week exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -32,7 +32,8 @@
 | 6 | Measuring Cognitive Performance | Drafted | Pending | Pending |
 | 7 | Sleep and Cognitive Performance | Drafted | Pending | Pending |
 | 8 | Physical Activity and Brain Health | Drafted | Pending | Pending |
-| 9 | Stress, Recovery, and Mental Workload | Drafted | Pending | Pending |\n| 10–11 | Nutrition, habits | Not started | Pending | Pending |
+| 9 | Stress, Recovery, and Mental Workload | Drafted | Pending | Pending |
+| 10 | Nutrition, Hydration, and Stimulants | Drafted | Pending | Pending |\n| 10–11 | Nutrition, habits | Not started | Pending | Pending |
 | 12–17 | Mathematics, logic, working memory, attention, emotion, metacognition | Not started | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
@@ -89,3 +90,11 @@
 
 **Part II, Chapter 10 — Nutrition, Hydration, and Stimulants.** Explain balanced dietary patterns, hydration, meal timing, caffeine pharmacology and practical limits, energy drinks, supplements and nootropic claims, food insecurity and access constraints, and what evidence can and cannot say about cognitive performance. Avoid prescriptive diets, supplement promotion, and claims that particular foods selectively enhance executive function.
 
+
+| 2026-12-11 | `BOOK/manuscript/10-nutrition-hydration-stimulants.md` | [0cf2980a5299f4e43d7b30eba267836c60c9f212](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/0cf2980a5299f4e43d7b30eba267836c60c9f212) | Drafted Sections 10.1–10.28: nutrient foundations, dietary patterns, meal timing, hydration evidence, caffeine pharmacology and sleep trade-offs, adolescent cautions, supplements/nootropics, food access, three fully specified exercises, case study, review answers, and glossary. |
+| 2026-12-11 | `RESEARCH/references.md` | [26af9ebbfea8eb2de0de4839760cf5dda38f8c0c](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/26af9ebbfea8eb2de0de4839760cf5dda38f8c0c) | Added verified nutrition, hydration, caffeine, and supplement sources 38–47 with evidence scope and limitations. |
+| 2026-12-11 | `BOOK/CONTENTS.md` | [82790c672e84f6e10c09be4603fd8293cb679635](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/82790c672e84f6e10c09be4603fd8293cb679635) | Linked Chapter 10, updated its scope and chapter status, and repaired the chapter-status section. |
+
+## Next writing target
+
+**Part II, Chapter 11 — Environment, Habits, and Self-Regulation.** Explain cues, routines, rewards, friction, implementation intentions, habit formation and automaticity, distraction architecture, commitment devices, social and physical environments, digital boundaries, self-monitoring without obsession, and sustainable routines. Include student case studies and practical exercises with complete instructions, scoring, adaptations, and worked examples. Distinguish laboratory habit findings from realistic long-term behaviour change, and avoid presenting willpower as an unlimited resource.
