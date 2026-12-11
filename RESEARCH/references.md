@@ -181,3 +181,96 @@
 - **Limitations:** A self-help resource, not a diagnostic tool or replacement for appropriate clinical care; individual responses to exercises vary.
 - **Evidence classification:** Authoritative public-health resource informed by evidence and field testing.
 - **Verified:** 2026-12-10. WHO publication record checked.
+
+
+### Nutrition, hydration, caffeine, and supplements
+
+**38. World Health Organization. (2023).** *Carbohydrate intake for adults and children: WHO guideline*. World Health Organization. https://www.who.int/publications/i/item/9789240073593
+
+- **Source type:** Public-health guideline.
+- **Claims used in Chapter 10:** Carbohydrate quality and food sources matter; guidance emphasises whole grains, vegetables, fruit, pulses, and dietary fibre.
+- **Scope:** Population guidance for adults and children, intended for policy and public-health use.
+- **Limitations:** Not an individual meal plan and not a claim that a particular carbohydrate improves an individual's study performance.
+- **Evidence classification:** Authoritative guideline.
+- **Verified:** 2026-12-11. WHO publication record and publication date (17 July 2023) checked.
+
+**39. World Health Organization. (2026, January 26).** *Healthy diet*. https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+
+- **Source type:** Public-health fact sheet.
+- **Claims used in Chapter 10:** Healthy dietary patterns are based on adequacy, balance, moderation, diversity, food safety, and adaptation to individual and cultural circumstances.
+- **Scope:** General population nutrition guidance.
+- **Limitations:** Population guidance does not prescribe an individual's diet or establish that a food selectively enhances executive function.
+- **Evidence classification:** Authoritative public-health guidance.
+- **Verified:** 2026-12-11. WHO page and displayed update date checked.
+
+**40. Wittbrodt, M. T., & Millard-Stafford, M. (2018).** Dehydration impairs cognitive performance: A meta-analysis. *Medicine & Science in Sports & Exercise, 50*(11), 2360–2368. https://doi.org/10.1249/MSS.0000000000001682
+
+- **Source type:** Systematic review and meta-analysis.
+- **Claims used in Chapter 10:** The authors reported a small average impairment across cognitive outcomes, with effects varying by domain and degree of fluid loss.
+- **Scope:** 33 studies, 413 participants, and 280 effect-size estimates; included varied dehydration protocols and cognitive tasks.
+- **Limitations:** Considerable heterogeneity, small total participant count, and variation in experimental methods. The pooled result does not establish a universal effect for every person or ordinary day.
+- **Evidence classification:** Meta-analytic evidence of a small average effect with substantial heterogeneity.
+- **Verified:** 2026-12-11. PubMed PMID 29933347, journal metadata, and DOI checked.
+
+**41. Katz, B., Airaghi, K., & Davy, B. (2021).** Does hydration status influence executive function? A systematic review. *Journal of the Academy of Nutrition and Dietetics, 121*(7), 1284–1305.e1. https://doi.org/10.1016/j.jand.2020.12.021
+
+- **Source type:** Systematic review.
+- **Claims used in Chapter 10:** The review found inconsistent executive-function results; approximately half of the available studies reported unclear or neutral effects and others reported effects in selected domains.
+- **Scope:** 33 studies and 3,636 participants; working memory, inhibitory control, task switching, and attention were among the outcomes.
+- **Limitations:** Heterogeneous methods and outcomes, with a need for more consistent and longer-term research.
+- **Evidence classification:** Mixed systematic-review evidence; no simple universal cognitive hydration rule.
+- **Verified:** 2026-12-11. PubMed PMID 33547031, journal metadata, and DOI checked.
+
+**42. Crawford, C., Boyd, C., & Deuster, P. A. (2021).** Dietary supplement ingredients for optimizing cognitive performance among healthy adults: A systematic review. *Journal of Alternative and Complementary Medicine, 27*(11), 940–958. https://doi.org/10.1089/acm.2021.0135
+
+- **Source type:** Systematic review.
+- **Claims used in Chapter 10:** Evidence for commonly marketed supplement ingredients was low-certainty, inconsistent, imprecise, and often methodologically limited; the review did not support broad consumer recommendations for cognitive enhancement.
+- **Scope:** Nine ingredients with at least three studies each, drawn from 69 publications, including bacopa, choline, creatine, omega-3, ginkgo, ginseng, rhodiola, tyrosine, and valerian.
+- **Limitations:** Findings are ingredient- and study-specific; product composition and safety remain important concerns. The review does not prove that every ingredient is ineffective for every indication.
+- **Evidence classification:** Systematic review showing insufficient evidence for general cognitive-enhancement recommendations in healthy adults.
+- **Verified:** 2026-12-11. PubMed PMID 34370563, publisher record, and DOI checked.
+
+**43. Gardiner, C., Weakley, J., Burke, L. M., Roach, G. D., Sargent, C., Maniar, N., Townshend, A., & Halson, S. L. (2023).** The effect of caffeine on subsequent sleep: A systematic review and meta-analysis. *Sleep Medicine Reviews, 69*, 101764. https://doi.org/10.1016/j.smrv.2023.101764
+
+- **Source type:** Systematic review and meta-analysis.
+- **Claims used in Chapter 10:** Caffeine consumption was associated on average with reduced total sleep time and sleep efficiency and increased sleep-onset latency; effects varied with dose and timing.
+- **Scope:** 24 studies examining caffeine and subsequent night-time sleep.
+- **Limitations:** Pooled averages do not precisely predict an individual's response; included protocols and doses varied.
+- **Evidence classification:** Meta-analytic evidence that caffeine can disrupt subsequent sleep.
+- **Verified:** 2026-12-11. PubMed PMID 36870101, volume/pages, and DOI checked.
+
+**44. Gardiner, C., et al. (2025).** Dose and timing effects of caffeine on subsequent sleep: A randomized clinical crossover trial. *Sleep, 48*(4), zsae230. https://doi.org/10.1093/sleep/zsae230
+
+- **Source type:** Randomised, double-blind, placebo-controlled crossover trial.
+- **Claims used in Chapter 10:** In the studied sample, a 400 mg dose disrupted several sleep measures when taken within 12 hours of bedtime; no significant effects were detected for the 100 mg condition in that small trial.
+- **Scope:** 23 healthy adult men with moderate habitual caffeine intake, tested under seven caffeine/placebo conditions.
+- **Limitations:** Small, male-only sample and specific dose protocol. The absence of a statistically significant effect at 100 mg in this study does not prove harmlessness for all people.
+- **Evidence classification:** Controlled trial with limited generalisability.
+- **Verified:** 2026-12-11. PubMed PMID 39377163, journal record, and DOI checked.
+
+**45. EFSA Panel on Dietetic Products, Nutrition and Allergies (NDA). (2015).** Scientific opinion on the safety of caffeine. *EFSA Journal, 13*(5), 4102. https://doi.org/10.2903/j.efsa.2015.4102
+
+- **Source type:** Regulatory scientific risk assessment.
+- **Claims used in Chapter 10:** EFSA concluded that specified single and daily caffeine intakes do not raise safety concerns for most healthy adults, while identifying lower guidance for pregnancy and noting that 100 mg close to bedtime may affect sleep in some adults.
+- **Scope:** Caffeine from all dietary sources and several population subgroups.
+- **Limitations:** Population-level safety assessment, not a recommended intake target or a guarantee for an individual; local clinical guidance may differ.
+- **Evidence classification:** Authoritative risk assessment.
+- **Verified:** 2026-12-11. EFSA opinion record, adoption/publication dates, and DOI checked.
+
+**46. Centers for Disease Control and Prevention. (2024, July 22).** *The buzz on energy drinks*. https://www.cdc.gov/school-nutrition/energy-drinks/
+
+- **Source type:** Public-health information.
+- **Claims used in Chapter 10:** Summarises the American Academy of Pediatrics' advice that adolescents should not consume energy drinks and should avoid more than 100 mg caffeine per day.
+- **Scope:** School-age children and adolescents in the US public-health context.
+- **Limitations:** Guidance is jurisdiction-specific; recommendations from local paediatric authorities should also be considered.
+- **Evidence classification:** Public-health guidance summarising paediatric recommendations.
+- **Verified:** 2026-12-11. CDC page and displayed update date checked.
+
+**47. American Academy of Child and Adolescent Psychiatry. (2026, April).** *Caffeine and children* (Facts for Families No. 131). https://www.aacap.org/AACAP/Families_and_Youth/Facts_for_Families/FFF-Guide/Caffeine_and_Children-131.aspx
+
+- **Source type:** Paediatric professional guidance.
+- **Claims used in Chapter 10:** Advises against routine caffeine use in children under 12 and against energy drinks for children and teens; gives cautious age-specific advice for adolescents.
+- **Scope:** Families and young people; US clinical/public-health context.
+- **Limitations:** Guidance should be interpreted with a clinician for individual health conditions, symptoms, and local recommendations.
+- **Evidence classification:** Professional paediatric guidance.
+- **Verified:** 2026-12-11. AACAP page and displayed issue date checked.
