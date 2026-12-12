@@ -33,7 +33,7 @@
 | 7 | Sleep and Cognitive Performance | Drafted | Pending | Pending |
 | 8 | Physical Activity and Brain Health | Drafted | Pending | Pending |
 | 9 | Stress, Recovery, and Mental Workload | Drafted | Pending | Pending |
-| 10 | Nutrition, Hydration, and Stimulants | Drafted | Pending | Pending |\n| 10–11 | Nutrition, habits | Not started | Pending | Pending |
+| 10 | Nutrition, Hydration, and Stimulants | Drafted | Pending | Pending |\n| 11 | Environment, Habits, and Self-Regulation | Drafted | Pending | Pending |
 | 12–17 | Mathematics, logic, working memory, attention, emotion, metacognition | Not started | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
@@ -98,3 +98,12 @@
 ## Next writing target
 
 **Part II, Chapter 11 — Environment, Habits, and Self-Regulation.** Explain cues, routines, rewards, friction, implementation intentions, habit formation and automaticity, distraction architecture, commitment devices, social and physical environments, digital boundaries, self-monitoring without obsession, and sustainable routines. Include student case studies and practical exercises with complete instructions, scoring, adaptations, and worked examples. Distinguish laboratory habit findings from realistic long-term behaviour change, and avoid presenting willpower as an unlimited resource.
+
+
+| 2026-12-12 | BOOK/manuscript/11-environment-habits-self-regulation.md | [5c64a36a2645027a7c66b6d26b039e4d627d17a0](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/5c64a36a2645027a7c66b6d26b039e4d627d17a0) | Drafted Sections 11.1–11.22: intention–action gap, habit and automaticity, stable cues, implementation intentions, friction, physical/digital/social environments, self-monitoring, motivation, willpower evidence limits, commitment devices, case study, three practical exercises, review answers, and glossary. |
+| 2026-12-12 | RESEARCH/references.md | [baafb6975e653dc90fdceb431e0639d38a0c458f](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/baafb6975e653dc90fdceb431e0639d38a0c458f) | Added verified references 48–51 covering habit formation and implementation-intention evidence, with scope and limitations. |
+| 2026-12-12 | BOOK/CONTENTS.md | [8680995b72f2721da92eafee84fbe9f60e6c7200](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/8680995b72f2721da92eafee84fbe9f60e6c7200) | Linked Chapter 11 and updated chapter status. |
+
+## Next writing target
+
+**Part III, Chapter 12 — Mathematics for Mental Agility.** Begin with number sense, place value, arithmetic fluency, estimation, fractions, ratios, percentages, algebraic thinking, patterns, and multi-step word problems. Include worked examples, graduated practice sets, full answer keys, error analysis, accessibility adaptations, and careful distinction between mathematics learning and broad cognitive-transfer claims.
