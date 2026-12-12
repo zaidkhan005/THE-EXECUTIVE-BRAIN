@@ -274,3 +274,34 @@
 - **Limitations:** Guidance should be interpreted with a clinician for individual health conditions, symptoms, and local recommendations.
 - **Evidence classification:** Professional paediatric guidance.
 - **Verified:** 2026-12-11. AACAP page and displayed issue date checked.
+
+
+## Habit formation and self-regulation — Chapter 11
+
+**48. Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010).** How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998–1009. https://doi.org/10.1002/ejsp.674
+- **Source type:** Prospective real-world habit-formation study.
+- **Claims used:** Repetition in a consistent context was associated with increasing automaticity; time course varied widely; one missed opportunity did not materially disrupt the modelled process.
+- **Limitations:** Small volunteer sample; selected eating, drinking, and activity behaviours; self-report measures; not a universal timetable for study habits.
+- **Evidence classification:** Primary observational/longitudinal behaviour study.
+- **Verified:** 2026-12-12. Publisher record and article abstract checked.
+
+**49. Gollwitzer, P. M., & Sheeran, P. (2006).** Implementation intentions and goal achievement: A meta-analysis of effects and processes. *Advances in Experimental Social Psychology, 38*, 69–119. https://doi.org/10.1016/S0065-2601(06)38002-1
+- **Source type:** Meta-analysis.
+- **Claims used:** If–then implementation intentions can improve goal attainment on average across studied settings.
+- **Limitations:** Average effects vary by outcome, population, intervention design, and context; plans cannot remove structural barriers or guarantee success.
+- **Evidence classification:** Meta-analytic evidence.
+- **Verified:** 2026-12-12. Bibliographic record and abstract checked.
+
+**50. Singh, B., Murphy, A., Maher, C., & Smith, A. E. (2024).** Time to form a habit: A systematic review and meta-analysis of health behaviour habit formation and its determinants. *Healthcare, 12*(23), 2488. https://doi.org/10.3390/healthcare12232488
+- **Source type:** Systematic review and meta-analysis.
+- **Claims used:** Habit strength increased across studied interventions; formation times varied considerably; frequency, context, and behaviour characteristics matter.
+- **Limitations:** Twenty studies and 2,601 participants; many included studies had high risk of bias; health behaviours do not automatically generalise to academic routines.
+- **Evidence classification:** Systematic review/meta-analysis with important quality limitations.
+- **Verified:** 2026-12-12. PubMed/PMC bibliographic record and abstract checked.
+
+**51. Sheeran, P., Listrom, O., & Gollwitzer, P. M. (2025; published online 2024).** The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests. *European Review of Social Psychology, 36*(1), 162–194. https://doi.org/10.1080/10463283.2024.2334563
+- **Source type:** Review and meta-analysis.
+- **Claims used:** Implementation intentions were associated with positive average effects across cognitive, affective, and behavioural outcomes; if–then format, goal commitment, and rehearsal were relevant moderators.
+- **Limitations:** Outcomes and samples were heterogeneous; reported average effects should not be treated as an individual guarantee.
+- **Evidence classification:** Meta-analysis/review.
+- **Verified:** 2026-12-12. Publisher metadata and abstract checked.
