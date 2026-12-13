@@ -25,7 +25,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 
 ## Part III — The Five Training Domains
 
-12. **Mathematics for Mental Agility** — number sense, arithmetic, estimation, fractions, percentages, algebra, patterns, and multi-step problems.
+12. **[Mathematics for Mental Agility](manuscript/12-mathematics-for-mental-agility.md)** — number sense, place value, arithmetic strategies, fractions, ratios, percentages, algebra, patterns, multi-step word problems, error analysis, exercises, worked solutions, and evidence limits. **Status: Drafted; fact-check and edit pending.**
 13. **Logic and Critical Thinking** — claims, evidence, inference, deduction, induction, probability, fallacies, and argument evaluation.
 14. **Working-Memory Practice** — verbal and visuospatial tasks, mental manipulation, chunking, rehearsal, and transfer limits.
 15. **Attention Practice** — focused reading, mindfulness, single-tasking, attentional recovery, and distraction resistance.
