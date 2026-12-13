@@ -305,3 +305,42 @@
 - **Limitations:** Outcomes and samples were heterogeneous; reported average effects should not be treated as an individual guarantee.
 - **Evidence classification:** Meta-analysis/review.
 - **Verified:** 2026-12-12. Publisher metadata and abstract checked.
+
+
+### Mathematics, numerical cognition, and mathematical learning
+
+**52. Amland, T., Grande, G., Scherer, R., Lervåg, A., & Melby-Lervåg, M. (2025).** Cognitive factors underlying mathematical skills: A systematic review and meta-analysis. *Psychological Bulletin, 151*(1), 88–129. https://doi.org/10.1037/bul0000457
+
+- **Source type:** Systematic review and meta-analysis.
+- **Claims used in Chapter 12:** Symbolic number skills were more consistently associated with mathematical achievement than nonsymbolic approximate-number skills; language comprehension was important for word-problem performance.
+- **Scope:** 269 concurrent and 174 longitudinal studies in children and adolescents; 2,696 correlations.
+- **Limitations:** Predictive and correlational patterns do not establish that training a predictor causes broad mathematical or cognitive gains; findings concern developing learners and vary by outcome.
+- **Evidence classification:** Large synthesis of correlates and predictors; intervention implications require direct testing.
+- **Verified:** 2026-12-13. PubMed PMID 39699622 and DOI metadata checked.
+
+**53. Lin, X., & Powell, S. R. (2022).** The roles of initial mathematics, reading, and cognitive skills in subsequent mathematics performance: A meta-analytic structural equation modeling approach. *Review of Educational Research, 92*(2). https://doi.org/10.3102/00346543211054576
+
+- **Source type:** Meta-analysis and meta-analytic structural equation modelling.
+- **Claims used in Chapter 12:** Prior mathematics fluency, reading skills, and working memory were associated with later mathematics performance; associations differed by age and outcome.
+- **Scope:** 250 studies, 265 independent samples, and 580,437 students.
+- **Limitations:** Meta-analytic predictive associations are not proof that manipulating one factor alone will cause the predicted achievement change; results depend on the included populations and measures.
+- **Evidence classification:** Large predictive synthesis; causal interpretation is not warranted.
+- **Verified:** 2026-12-13. Journal record and DOI metadata checked.
+
+**54. Murray, E., Horner, A. J., & Göbel, S. M. (2025).** A meta-analytic review of the effectiveness of spacing and retrieval practice for mathematics learning. *Educational Psychology Review, 37*, Article 75. https://doi.org/10.1007/s10648-025-10035-1
+
+- **Source type:** Meta-analysis.
+- **Claims used in Chapter 12:** Spaced practice showed a small-to-medium average advantage over massed practice in mathematics learning; evidence for testing versus restudy was less conclusive.
+- **Scope:** Spacing analysis included 27 studies and 53 effect sizes; retrieval-versus-restudy analysis included seven studies and 32 effect sizes.
+- **Limitations:** Effects varied by learning context; the confidence interval for the testing-versus-restudy estimate crossed zero, so a consistent advantage was not established in that subset.
+- **Evidence classification:** Meta-analytic evidence supporting spacing in the studied mathematics contexts; retrieval findings remain uncertain.
+- **Verified:** 2026-12-13. Publisher article record and DOI metadata checked.
+
+**55. Kassai, R., Futo, J., Demetrovics, Z., & Takacs, Z. K. (2019).** A meta-analysis of the experimental evidence on the near- and far-transfer effects among children's executive function skills. *Psychological Bulletin, 145*(2), 165–188. https://doi.org/10.1037/bul0000180
+
+- **Source type:** Meta-analysis of experimental training studies.
+- **Claims used in Chapter 12:** Executive-function training in children showed near-transfer effects but no convincing far-transfer effect to untrained executive-function components in the analysed studies; used to qualify broad transfer claims.
+- **Scope:** Experimental interventions targeting working memory, inhibitory control, and cognitive flexibility in children.
+- **Limitations:** Does not directly test the mathematics exercises in this chapter; results should not be generalised automatically to every age, intervention, or academic outcome.
+- **Evidence classification:** Meta-analytic evidence supporting caution about far transfer in the studied child EF-training literature.
+- **Verified:** 2026-12-13. PubMed PMID 30652908 and DOI metadata checked.
