@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–10 drafted as substantive educational manuscript files.
-- [x] Scientific reference verification policy and references 1–47 recorded.
+- [x] Chapters 1–12 drafted as substantive educational manuscript files.
+- [x] Scientific reference verification policy and references 1–55 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [ ] Chapters 11–33 written.
+- [ ] Chapters 13–33 written.
 - [ ] Complete day-by-day eight-week exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -107,3 +107,13 @@
 ## Next writing target
 
 **Part III, Chapter 12 — Mathematics for Mental Agility.** Begin with number sense, place value, arithmetic fluency, estimation, fractions, ratios, percentages, algebraic thinking, patterns, and multi-step word problems. Include worked examples, graduated practice sets, full answer keys, error analysis, accessibility adaptations, and careful distinction between mathematics learning and broad cognitive-transfer claims.
+
+
+| 2026-12-13 | `BOOK/manuscript/12-mathematics-for-mental-agility.md` | [17c3d238f156adf234351057d392e317578905a2](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/17c3d238f156adf234351057d392e317578905a2) | Drafted Chapter 12 Sections 12.1–12.18: mathematical fluency, number sense, place value, arithmetic strategies, fractions, ratios, percentages, algebra, sequences, multi-step problems, error analysis, structured practice, case study, complete exercises and solutions, review answers, glossary, and evidence qualifications. |
+| 2026-12-13 | `RESEARCH/references.md` | [ba0fa4369aee3dbd3e1bf969470768c649ee50cf](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/ba0fa4369aee3dbd3e1bf969470768c649ee50cf) | Added verified mathematics learning and transfer references 52–55, including a 2025 systematic review/meta-analysis and a 2025 mathematics spacing meta-analysis. |
+| 2026-12-13 | `BOOK/CONTENTS.md` | [99e9eaddb3d6ec1b42101bda2a26b3e0d32a5717](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/99e9eaddb3d6ec1b42101bda2a26b3e0d32a5717) | Linked Chapter 12 and updated the chapter-status ledger. |
+
+
+## Next writing target
+
+**Part III, Chapter 13 — Logic and Critical Thinking.** Begin with claims, premises, conclusions, argument structure, validity versus truth, deduction and induction. Include worked examples, counterexamples, probability, common reasoning errors, practice sets, complete answer keys, and adaptations. Distinguish formal validity from factual soundness and avoid teaching fallacy labels as substitutes for analysing arguments.
