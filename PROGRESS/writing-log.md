@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–12 drafted as substantive educational manuscript files.
+- [x] Chapters 1–13 drafted as substantive educational manuscript files.
 - [x] Scientific reference verification policy and references 1–55 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [ ] Chapters 13–33 written.
+- [ ] Chapters 14–33 written.
 - [ ] Complete day-by-day eight-week exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -34,7 +34,9 @@
 | 8 | Physical Activity and Brain Health | Drafted | Pending | Pending |
 | 9 | Stress, Recovery, and Mental Workload | Drafted | Pending | Pending |
 | 10 | Nutrition, Hydration, and Stimulants | Drafted | Pending | Pending |\n| 11 | Environment, Habits, and Self-Regulation | Drafted | Pending | Pending |
-| 12–17 | Mathematics, logic, working memory, attention, emotion, metacognition | Not started | Pending | Pending |
+| 12 | Mathematics for Mental Agility | Drafted | Pending | Pending |
+| 13 | Logic and Critical Thinking | Drafted | Pending | Pending |
+| 14–17 | Working memory, attention, emotion, cognitive flexibility and metacognition | Not started | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
@@ -116,4 +118,13 @@
 
 ## Next writing target
 
-**Part III, Chapter 13 — Logic and Critical Thinking.** Begin with claims, premises, conclusions, argument structure, validity versus truth, deduction and induction. Include worked examples, counterexamples, probability, common reasoning errors, practice sets, complete answer keys, and adaptations. Distinguish formal validity from factual soundness and avoid teaching fallacy labels as substitutes for analysing arguments.
+**Part III, Chapter 14 — Working-Memory Practice.** Explain verbal and visuospatial working-memory tasks, maintenance versus manipulation, updating, chunking, rehearsal, interference, span tasks, complex-span tasks, task-specific practice, scoring limits, near versus far transfer, and safe progression. Include self-contained exercises, worked examples, complete answer keys, accessibility adaptations, and a clear distinction between improving a practised task and broad cognitive enhancement.
+
+
+| 2026-12-14 | `BOOK/manuscript/13-logic-and-critical-thinking.md` | [3872687a847b620eb1515b2971bd719cac9bbc1e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/3872687a847b620eb1515b2971bd719cac9bbc1e) | Drafted Chapter 13 Sections 13.1–13.22: argument structure, premises and conclusions, validity/soundness, conditional forms, deduction, induction, probability and base rates, fallacies, counterexamples, evidence evaluation, confidence calibration, eight graduated practice sets, complete worked answer key, case study, glossary, evidence limits, and accessibility guidance. |
+| 2026-12-14 | `RESEARCH/references.md` | [2799ee4045094aab6ffabd38095f5e4ea6e1afb6](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/2799ee4045094aab6ffabd38095f5e4ea6e1afb6) | Added verified informal-logic and critical-thinking references 56–57, including the 2026 archived Stanford Encyclopedia entry and 2024 Athabasca University Press open textbook. |
+| 2026-12-14 | `BOOK/CONTENTS.md` | [d4fd85e899c9c38dc880a14c3608ad364ec6b1da](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/d4fd85e899c9c38dc880a14c3608ad364ec6b1da) | Linked Chapter 13, updated the Part III map, and revised the chapter-status ledger. |
+
+## Next writing target
+
+**Part III, Chapter 14 — Working-Memory Practice.** Continue with maintenance, manipulation, updating, verbal and visuospatial working memory, chunking, rehearsal, interference, task-specific practice, measurement limits, near/far transfer, and a graduated self-contained exercise set with complete answer keys.
