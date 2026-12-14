@@ -344,3 +344,42 @@
 - **Limitations:** Does not directly test the mathematics exercises in this chapter; results should not be generalised automatically to every age, intervention, or academic outcome.
 - **Evidence classification:** Meta-analytic evidence supporting caution about far transfer in the studied child EF-training literature.
 - **Verified:** 2026-12-13. PubMed PMID 30652908 and DOI metadata checked.
+
+
+### Logic, argumentation, and critical thinking — Chapter 13
+
+**56. Groarke, L. (2026).** Informal Logic. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford Encyclopedia of Philosophy* (Summer 2026 Edition). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/sum2026/entries/logic-informal/
+
+- **Source type:** Scholarly encyclopedia entry with editorial review and bibliography.
+- **Claims used in Chapter 13:** Informal logic studies everyday arguments and their evaluation; argument assessment considers premise acceptability and inferential support; different systems of informal logic use differing standards and tools, including acceptability, relevance, and sufficiency.
+- **Scope:** Conceptual and historical overview of informal logic, argument reconstruction, assessment, fallacies, and reasoning in context.
+- **Limitations:** A philosophical reference work, not an intervention trial or evidence that completing logic exercises produces general cognitive transfer. The archived Summer 2026 edition is cited for stability.
+- **Evidence classification:** Authoritative scholarly synthesis for concepts and terminology.
+- **Verified:** 2026-12-14. Current entry, author/citation information, and fixed Summer 2026 archive checked.
+
+**57. Dayton, E., & Rodier, K. (2024).** *Critical Thinking, Logic, and Argument: An Introduction*. Remix, Athabasca University Press. https://doi.org/10.15215/remix/9781998944057.01
+
+- **Source type:** Open educational textbook.
+- **Claims used in Chapter 13:** Standard-form reconstruction, deductive validity, soundness, counterexamples, conditional argument forms, induction, probability, and practical evaluation of arguments.
+- **Scope:** Introductory textbook covering formal and informal argument analysis, categorical logic, fallacies, and critical-thinking practice.
+- **Limitations:** An instructional source rather than a systematic review of cognitive-training outcomes. Chapter explanations in this manuscript are independently written and adapted to the book's learner sequence.
+- **Evidence classification:** Educational reference for definitions and worked logic methods.
+- **Verified:** 2026-12-14. Athabasca University Press title page, publication year, authors, DOI, and licence information checked.
+
+## Chapter-to-reference map
+
+| Chapter | References currently used |
+|---|---|
+| 1 — How to Use This Book | 1–3 |
+| 2 — The Brain as a System | 4–5 |
+| 3 — Executive Functions | 6–8 |
+| 4 — Attention | 9–14 |
+| 5 — Learning, Memory, and Neuroplasticity | 15–20 |
+| 6 — Measuring Cognitive Performance | 21–23 |
+| 7 — Sleep and Cognitive Performance | 24–28 |
+| 8 — Physical Activity and Brain Health | 29–32 |
+| 9 — Stress, Recovery, and Mental Workload | 33–37 |
+| 10 — Nutrition, Hydration, and Stimulants | 38–47 |
+| 11 — Environment, Habits, and Self-Regulation | 48–51 |
+| 12 — Mathematics for Mental Agility | 52–55 |
+| 13 — Logic and Critical Thinking | 56–57 |
