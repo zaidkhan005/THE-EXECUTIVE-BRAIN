@@ -383,3 +383,59 @@ Improvement may reflect familiarity, strategy, reduced anxiety, or better task u
 ## References for this chapter
 
 Complete bibliographic records and evidence notes are maintained in the research register. Key sources include Baddeley (2001, 2012), Syed and colleagues (2024), and Fu and colleagues (2026). The 2026 meta-analysis is discussed cautiously: reported directional transfer findings are small and do not justify broad claims about intelligence or everyday functioning. The exercises here are educational practice tasks, not validated neuropsychological tests.
+
+
+## Exercise answer key
+
+**Exercise 1 — Forward and backward digit span**
+
+- Forward A: 5–2–8–1
+- Forward B: 7–4–9–3
+- Forward C: 6–1–8–5–2
+- Forward D: 9–3–7–2–6
+- Backward E: 6–1–8–4
+- Backward F: 7–2–9–3
+- Backward G: 2–4–8–1–5
+- Backward H: 7–1–9–3–6
+
+**Exercise 2 — Transformation**
+
+1. 4–7–2
+2. 3–5–1–8
+3. 9–2–0–6
+4. Reverse 4–9–1–7 to obtain 7–1–9–4; add one to obtain 8–2–0–5.
+5. Reverse 8–2–6–9 to obtain 9–6–2–8; add one to obtain 0–7–3–9.
+
+**Exercise 3 — Running memory**
+
+- A: 3, 9, 2
+- B: 4, 6, 3
+
+**Exercise 4 — Verbal complex span**
+
+- Judgements: true, false, true, true.
+- Words: river, candle, garden, window.
+
+**Exercise 5 — Visuospatial route**
+
+B2 → B3 → C3 → C4 → D4 → E4. Award credit only for the correct ordered positions.
+
+**Exercise 6 — Chunking**
+
+The exact reproduced sequence is 1–9–4–7–2–0–2–6. The grouping 1947 | 2026 preserves the original order; grouping is a strategy, not a different answer.
+
+**Exercise 7 — Rolling total**
+
+The final total is 16. Intermediate totals are 14, 11, 19, 14, 16.
+
+**Exercise 8 — Instruction sequencing**
+
+Write BRAIN; underline R (the second letter); circle N (the final letter); write 5 beside the word.
+
+**Exercise 9 — Mixed practice**
+
+Use the corresponding answers from Exercises 1, 2, 3, and 5. Keep modality-specific scores separate.
+
+**Exercise 10 — Externalise, then verify**
+
+The four required items are rice, message to classmate, notebook, and form submission before 4 p.m. A valid checklist must include all four and preserve the deadline. Ordering may vary if the deadline is not lost; a practical ordering puts the form submission before 4 p.m.
