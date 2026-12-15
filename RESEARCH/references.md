@@ -383,3 +383,33 @@
 | 11 — Environment, Habits, and Self-Regulation | 48–51 |
 | 12 — Mathematics for Mental Agility | 52–55 |
 | 13 — Logic and Critical Thinking | 56–57 |
+
+
+### Working memory and cognitive-training evidence — Chapter 14
+
+**58. Baddeley, A. (2012).** Working memory: Theories, models, and controversies. *Annual Review of Psychology, 63*, 1–29. https://doi.org/10.1146/annurev-psych-120710-100422
+
+- **Source type:** Authoritative theoretical review.
+- **Claims used in Chapter 14:** Working memory models distinguish temporary maintenance and attentional control; the multicomponent framework includes verbal and visuospatial systems, a central executive, and an episodic buffer; alternative theoretical accounts remain important.
+- **Scope:** Review of the development, evidence, and controversies surrounding working-memory models.
+- **Limitations:** A theoretical review does not establish that the model's components are anatomically separate modules or that any one exercise selectively trains them.
+- **Evidence classification:** Established scholarly synthesis of a major theoretical framework; model boundaries remain debated.
+- **Verified:** 2026-12-15. PubMed PMID 21961947 and DOI metadata checked.
+
+**59. Syed, M., Lum, J. A. G., Byrne, L. K., & Skvarc, D. (2024).** Examining working memory training for healthy adults—A second-order meta-analysis. *Journal of Intelligence, 12*(11), 114. https://doi.org/10.3390/jintelligence12110114
+
+- **Source type:** Second-order meta-analysis of meta-analyses of randomised controlled trials.
+- **Claims used in Chapter 14:** Across six included meta-analyses of healthy adults aged 18–55, the authors reported a small average improvement in working-memory outcomes (standardised mean difference 0.335); they cautioned that everyday practical utility may be minimal.
+- **Scope:** Cognitive programmes, mindfulness, video games, and physical-activity interventions as represented in the included meta-analyses.
+- **Limitations:** The synthesis inherits the limitations and overlap of its included reviews and interventions. It does not establish broad far transfer, IQ gains, or the effectiveness of the original exercises in this book.
+- **Evidence classification:** Meta-analytic evidence of small average effects on working-memory outcomes in the studied healthy-adult samples; generalisation beyond measured outcomes remains uncertain.
+- **Verified:** 2026-12-15. PubMed PMID 39590641, full-text record, and DOI metadata checked.
+
+**60. Fu, J., Zhou, Y., Yuan, M., & Cai, Y. (2026).** The asymmetry of working memory training transfer: A systematic review and meta-analysis. *Psychonomic Bulletin & Review, 33*(7). https://doi.org/10.3758/s13423-026-02994-5
+
+- **Source type:** Systematic review and three-level meta-analysis.
+- **Claims used in Chapter 14:** Across 55 studies, 208 effect sizes, and 3,492 participants, the authors reported a small transfer from updating training to span tasks (g = 0.176), while span-to-updating transfer was not statistically reliable (g = 0.048). The authors also reported small non-working-memory transfer estimates for updating training.
+- **Scope:** Adaptive working-memory training studies in healthy participants, comparing span and updating paradigms; includes within-domain and non-working-memory outcomes.
+- **Limitations:** Small average effects, between-study heterogeneity, subgroup and moderator uncertainty, and the distinction between laboratory outcomes and meaningful everyday change limit practical interpretation. The findings do not establish general intelligence gains or validate any exercise in this book.
+- **Evidence classification:** Recent meta-analytic finding that may refine transfer theory; replication and independent assessment of practical significance remain important.
+- **Verified:** 2026-12-15. PubMed PMID 42711482, full-text PMC13553679, journal record, and DOI metadata checked.
