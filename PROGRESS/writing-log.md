@@ -7,8 +7,8 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–13 drafted as substantive educational manuscript files.
-- [x] Scientific reference verification policy and references 1–55 recorded.
+- [x] Chapters 1–14 drafted as substantive educational manuscript files.
+- [x] Scientific reference verification policy and references 1–60 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
 - [ ] Chapters 14–33 written.
@@ -36,7 +36,7 @@
 | 10 | Nutrition, Hydration, and Stimulants | Drafted | Pending | Pending |\n| 11 | Environment, Habits, and Self-Regulation | Drafted | Pending | Pending |
 | 12 | Mathematics for Mental Agility | Drafted | Pending | Pending |
 | 13 | Logic and Critical Thinking | Drafted | Pending | Pending |
-| 14–17 | Working memory, attention, emotion, cognitive flexibility and metacognition | Not started | Pending | Pending |
+| 14 | Working-Memory Practice | Drafted | Pending | Pending |\n| 15–17 | Attention, emotional control, cognitive flexibility and metacognition | Not started | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
@@ -71,7 +71,7 @@
 
 ## Next writing target
 
-**Part II, Chapter 9 — Stress, Recovery, and Mental Workload.** Cover aerobic activity, resistance exercise, sedentary behaviour, acute versus long-term effects on cognition, age-appropriate public-health guidance, safe progression, accessibility and adaptations, realistic student routines, evidence limits for claims about BDNF or executive-function gains, and a practical activity log. Avoid extreme prescriptions or promising that exercise selectively activates a brain region.
+**Part III, Chapter 15 — Attention Practice.** Develop practical, graduated exercises for selective and sustained attention, visual search, focused reading, attentional recovery, distraction resistance, and single-tasking. Specify setup, timing, scoring, errors, adaptations, and complete answer keys; distinguish skill practice from claims of broad transfer. Avoid extreme prescriptions or promising that exercise selectively activates a brain region.
 
 ## Rules for every scheduled writing session
 
@@ -128,3 +128,8 @@
 ## Next writing target
 
 **Part III, Chapter 14 — Working-Memory Practice.** Continue with maintenance, manipulation, updating, verbal and visuospatial working memory, chunking, rehearsal, interference, task-specific practice, measurement limits, near/far transfer, and a graduated self-contained exercise set with complete answer keys.
+
+
+| 2026-12-15 | BOOK/manuscript/14-working-memory-practice.md | [19d9529bf106ac3490dfa392fb28a6625191a45a](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/19d9529bf106ac3490dfa392fb28a6625191a45a) | Drafted Chapter 14 Sections 14.1–14.24 plus a complete exercise answer key: working-memory models, maintenance/manipulation/updating, verbal and visuospatial tasks, chunking, interference, transfer limits, ten practical exercises, scoring, adaptations, review answers, and glossary. |
+| 2026-12-15 | RESEARCH/references.md | [bd681fa092d62e5ede7942faa2ed25270cf656d9](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/bd681fa092d62e5ede7942faa2ed25270cf656d9) | Added verified working-memory references 58–60, including a 2024 second-order meta-analysis and a 2026 systematic review/meta-analysis, with population and transfer limitations. |
+| 2026-12-15 | BOOK/CONTENTS.md | [c8e5e1b0fd285dee2289e113adee930b2352c9f6](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/c8e5e1b0fd285dee2289e113adee930b2352c9f6) | Linked Chapter 14, added its chapter status, and advanced the remaining sequence. |
