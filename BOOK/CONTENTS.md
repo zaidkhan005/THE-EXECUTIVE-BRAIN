@@ -27,7 +27,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 
 12. **[Mathematics for Mental Agility](manuscript/12-mathematics-for-mental-agility.md)** — number sense, place value, arithmetic strategies, fractions, ratios, percentages, algebra, patterns, multi-step word problems, error analysis, exercises, worked solutions, and evidence limits. **Status: Drafted; fact-check and edit pending.**
 13. **Logic and Critical Thinking** — claims, evidence, inference, deduction, induction, probability, fallacies, and argument evaluation.
-14. **Working-Memory Practice** — verbal and visuospatial tasks, mental manipulation, chunking, rehearsal, and transfer limits.
+14. **[Working-Memory Practice](manuscript/14-working-memory-practice.md)** — maintenance, manipulation, updating, verbal and visuospatial tasks, chunking, interference, ten complete exercises, scoring, adaptations, and answer keys. **Status: Drafted; fact-check and edit pending.**
 15. **Attention Practice** — focused reading, mindfulness, single-tasking, attentional recovery, and distraction resistance.
 16. **Emotional Control and Decision-Making** — emotion naming, pausing, reappraisal, problem-solving, values, and responses under pressure.
 17. **Cognitive Flexibility and Metacognition** — shifting perspectives, testing assumptions, calibration, error analysis, and learning how to learn.
@@ -61,7 +61,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 | 1–10 | Drafted | Pending | Pending |
 | 11 — Environment, Habits, and Self-Regulation | Drafted | Pending | Pending |
 | 12 — Mathematics for Mental Agility | Drafted | Pending | Pending |
-| 13 — Logic and Critical Thinking | Drafted | Pending | Pending |
-| 12–33 | Not started or framework only | Pending | Pending |
+| 13 — Logic and Critical Thinking | Drafted | Pending | Pending |\n| 14 — Working-Memory Practice | Drafted | Pending | Pending |
+| 15–33 | Not started or framework only | Pending | Pending |
 
 The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
