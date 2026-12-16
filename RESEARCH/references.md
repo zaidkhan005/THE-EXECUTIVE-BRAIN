@@ -413,3 +413,12 @@
 - **Limitations:** Small average effects, between-study heterogeneity, subgroup and moderator uncertainty, and the distinction between laboratory outcomes and meaningful everyday change limit practical interpretation. The findings do not establish general intelligence gains or validate any exercise in this book.
 - **Evidence classification:** Recent meta-analytic finding that may refine transfer theory; replication and independent assessment of practical significance remain important.
 - **Verified:** 2026-12-15. PubMed PMID 42711482, full-text PMC13553679, journal record, and DOI metadata checked.
+
+
+## Attention practice references (61–65)
+
+61. Unsworth, N., Miller, A. L., & Strayer, D. L. (2024). Individual differences in attention control: A meta-analysis and re-analysis of latent variable studies. *Psychonomic Bulletin & Review, 31*, 2487–2533. https://doi.org/10.3758/s13423-024-02516-1. Meta-analysis of 90 independent samples and more than 23,000 participants; supports measurable individual differences in attention control, not a claim that a particular exercise produces broad gains.
+62. Zainal, N. H., & Newman, M. G. (2024). Mindfulness enhances cognitive functioning: A meta-analysis of 111 randomized controlled trials. *Health Psychology Review, 18*(2), 369–395. https://doi.org/10.1080/17437199.2023.2248222. Reports small-to-moderate average effects in selected domains; outcomes varied by domain and comparator.
+63. *Digital mindfulness training and cognitive functions: A preregistered systematic review of neuropsychological findings.* (2024). *Annals of the New York Academy of Sciences*. https://doi.org/10.1111/nyas.15095. Review of 19 studies and 1,654 participants; heterogeneity and null findings limit generalisation.
+64. *Popular interventions to enhance sustained attention in children and adolescents: A critical systematic review.* (2022). PubMed record: https://pubmed.ncbi.nlm.nih.gov/35337900/. Review found unreliable effects for cognitive attention training and weak evidence for transfer; conclusions apply to the included child/adolescent studies.
+65. Davison, C., Capobianco, L., Carter, K., & Wells, A. (2026). Cognitive and neuropsychological correlates of the attention training technique: A systematic review and evidence synthesis. *Frontiers in Psychiatry, 17*, 1766748. https://doi.org/10.3389/fpsyt.2026.1766748. Includes heterogeneous clinical and non-clinical samples; study quality varied and the findings do not validate the generic exercises in Chapter 15.
