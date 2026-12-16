@@ -62,6 +62,8 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 | 11 — Environment, Habits, and Self-Regulation | Drafted | Pending | Pending |
 | 12 — Mathematics for Mental Agility | Drafted | Pending | Pending |
 | 13 — Logic and Critical Thinking | Drafted | Pending | Pending |\n| 14 — Working-Memory Practice | Drafted | Pending | Pending |
-| 15–33 | Not started or framework only | Pending | Pending |
+| 15 — Attention Practice | Drafted | Pending | Pending |
+| 16–17 | Emotional control, cognitive flexibility and metacognition | Not started | Pending | Pending |
+| 18–33 | Programme, daily lessons, troubleshooting, cases, maintenance, glossary, appendices, references | Framework or not started | Pending | Pending |
 
 The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
