@@ -26,9 +26,9 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 ## Part III — The Five Training Domains
 
 12. **[Mathematics for Mental Agility](manuscript/12-mathematics-for-mental-agility.md)** — number sense, place value, arithmetic strategies, fractions, ratios, percentages, algebra, patterns, multi-step word problems, error analysis, exercises, worked solutions, and evidence limits. **Status: Drafted; fact-check and edit pending.**
-13. **Logic and Critical Thinking** — claims, evidence, inference, deduction, induction, probability, fallacies, and argument evaluation.
+13. **[Logic and Critical Thinking](manuscript/13-logic-and-critical-thinking.md)** — claims, premises and conclusions, validity versus truth, deduction, induction, conditional reasoning, probability, fallacies, and evidence evaluation. **Status: Drafted; fact-check and edit pending.**
 14. **[Working-Memory Practice](manuscript/14-working-memory-practice.md)** — maintenance, manipulation, updating, verbal and visuospatial tasks, chunking, interference, ten complete exercises, scoring, adaptations, and answer keys. **Status: Drafted; fact-check and edit pending.**
-15. **Attention Practice** — focused reading, mindfulness, single-tasking, attentional recovery, and distraction resistance.
+15. **[Attention Practice](manuscript/15-attention-practice.md)** — selective and sustained attention, target detection, focused reading, attention-return practice, switching-cost observation, distraction plans, accuracy and speed, ten practical exercises, case study, review answers, and glossary. **Status: Drafted; fact-check and edit pending.**
 16. **Emotional Control and Decision-Making** — emotion naming, pausing, reappraisal, problem-solving, values, and responses under pressure.
 17. **Cognitive Flexibility and Metacognition** — shifting perspectives, testing assumptions, calibration, error analysis, and learning how to learn.
 
