@@ -8,7 +8,7 @@
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
 - [x] Chapters 1–16 drafted as substantive educational manuscript files.
-- [x] Scientific reference verification policy and references 1–70 recorded.
+- [x] Scientific reference verification policy and references 1–71 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
 - [ ] Chapters 17–33 written.
@@ -145,9 +145,9 @@
 
 
 | 2026-12-17 | `BOOK/manuscript/16-emotional-control-and-decision-making.md` | [7c2aa45353c4de4425116c109cd6f1278c6073eb](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/7c2aa45353c4de4425116c109cd6f1278c6073eb) | Drafted Chapter 16 Sections 16.1–16.24: emotion concepts, regulation versus suppression, process model, emotional granularity, PAUSE–CHECK–CHOOSE, reappraisal, coping choice, rumination, values, uncertainty, exam response, cultural context, six fully specified exercises, case study, answer keys, glossary, safety boundaries, and evidence qualifications. |
-| 2026-12-17 | `RESEARCH/references.md` | 2f83109339f06986d68af878ab4880b9ba395b10 | Added verified emotional-regulation references 66–70: theoretical review, executive-function/reappraisal meta-analysis, strategy-model systematic review, cross-cultural meta-analysis, and preregistered cross-cultural study. |
+| 2026-12-17 | `RESEARCH/references.md` | 2f83109339f06986d68af878ab4880b9ba395b10 | Added verified emotional-regulation references 66–70: theoretical review, executive-function/reappraisal meta-analysis, strategy-model systematic review, cross-cultural meta-analysis, and preregistered cross-cultural study. Added reference 71, a meta-analysis of cognitive appraisal and emotion associations. |
 | 2026-12-17 | `BOOK/CONTENTS.md` | a4a5f1575ceeebfad88c2766960ee5c00cb6584b | Linked Chapter 16, updated Part III and the chapter status ledger. |
-| 2026-12-17 | `PROGRESS/writing-log.md` | Pending | Updated chapter counts and next writing target. |
+| 2026-12-17 | `PROGRESS/writing-log.md` | [8bf8f0032613c73f78b51d593dd25521aded7a2d](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/8bf8f0032613c73f78b51d593dd25521aded7a2d) | Updated chapter counts and next writing target; verified the final ledger commit. |
 
 ## Next writing target
 
