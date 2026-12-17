@@ -364,7 +364,7 @@ Emotional control is not the absence of emotion. It is the flexible selection of
 1. McRae, K., & Gross, J. J. (2020). Emotion regulation. *Emotion, 20*(1), 1–9. https://doi.org/10.1037/emo0000703
 2. Toh, W. X., Keh, J. S., Gross, J. J., & Carstensen, L. L. (2024). The role of executive function in cognitive reappraisal: A meta-analytic review. *Emotion, 24*(7), 1563–1581. https://doi.org/10.1037/emo0001373
 3. Martínez-Priego, C., Poveda García-Noblejas, B., & Roca, P. (2024). Strategies and goals in Emotion Regulation models: A systematic review. *Frontiers in Psychology, 15*, 1425465. https://doi.org/10.3389/fpsyg.2024.1425465
-4. Chen, M. S., et al. (2025). Emotion regulation and mental health across cultures: A systematic review and meta-analysis. *Nature Human Behaviour, 9*, 1176–1200. https://doi.org/10.1038/s41562-025-02168-8
+4. Chen, M. S., Cai, Q., Omari, D., Sanghvi, D. E., Lyu, S., & Bonanno, G. A. (2025). Emotion regulation and mental health across cultures: A systematic review and meta-analysis. *Nature Human Behaviour, 9*, 1176–1200. https://doi.org/10.1038/s41562-025-02168-8
 5. Yeo, G. C., & Ong, D. C. (2024). Associations between cognitive appraisals and emotions: A meta-analytic review. *Psychological Bulletin, 150*(12), 1440–1471. https://doi.org/10.1037/bul0000452
 
 **Evidence note:** These sources support conceptual models and modest associations. They do not establish that the six exercises in this chapter are a validated intervention, nor that practising them will prevent mental illness or produce general cognitive enhancement.
