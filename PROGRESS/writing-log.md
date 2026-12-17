@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–14 drafted as substantive educational manuscript files.
-- [x] Scientific reference verification policy and references 1–60 recorded.
+- [x] Chapters 1–16 drafted as substantive educational manuscript files.
+- [x] Scientific reference verification policy and references 1–70 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [ ] Chapters 14–33 written.
+- [ ] Chapters 17–33 written.
 - [ ] Complete day-by-day eight-week exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -36,7 +36,7 @@
 | 10 | Nutrition, Hydration, and Stimulants | Drafted | Pending | Pending |\n| 11 | Environment, Habits, and Self-Regulation | Drafted | Pending | Pending |
 | 12 | Mathematics for Mental Agility | Drafted | Pending | Pending |
 | 13 | Logic and Critical Thinking | Drafted | Pending | Pending |
-| 14 | Working-Memory Practice | Drafted | Pending | Pending |\n| 15–17 | Attention, emotional control, cognitive flexibility and metacognition | Not started | Pending | Pending |
+| 14 | Working-Memory Practice | Drafted | Pending | Pending |\n| 15 | Attention Practice | Drafted | Pending | Pending |\n| 16 | Emotional Control and Decision-Making | Drafted | Pending | Pending |\n| 17 | Cognitive Flexibility and Metacognition | Not started | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
@@ -142,3 +142,13 @@
 ## Next writing target
 
 **Part III, Chapter 16 — Emotional Control and Decision-Making.** Develop emotion identification and granularity, pause-and-choose methods, reappraisal, problem-solving, values-based action, impulse delay, uncertainty tolerance, decision quality under pressure, and safe adaptations. Include self-contained exercises, realistic case studies, scoring rubrics, worked examples, complete answer keys, and clear boundaries between educational practice and mental-health treatment.
+
+
+| 2026-12-17 | `BOOK/manuscript/16-emotional-control-and-decision-making.md` | [7c2aa45353c4de4425116c109cd6f1278c6073eb](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/7c2aa45353c4de4425116c109cd6f1278c6073eb) | Drafted Chapter 16 Sections 16.1–16.24: emotion concepts, regulation versus suppression, process model, emotional granularity, PAUSE–CHECK–CHOOSE, reappraisal, coping choice, rumination, values, uncertainty, exam response, cultural context, six fully specified exercises, case study, answer keys, glossary, safety boundaries, and evidence qualifications. |
+| 2026-12-17 | `RESEARCH/references.md` | 2f83109339f06986d68af878ab4880b9ba395b10 | Added verified emotional-regulation references 66–70: theoretical review, executive-function/reappraisal meta-analysis, strategy-model systematic review, cross-cultural meta-analysis, and preregistered cross-cultural study. |
+| 2026-12-17 | `BOOK/CONTENTS.md` | a4a5f1575ceeebfad88c2766960ee5c00cb6584b | Linked Chapter 16, updated Part III and the chapter status ledger. |
+| 2026-12-17 | `PROGRESS/writing-log.md` | Pending | Updated chapter counts and next writing target. |
+
+## Next writing target
+
+**Part III, Chapter 17 — Cognitive Flexibility and Metacognition.** Develop shifting, perspective changes, set-switching, cognitive rigidity, error monitoring, confidence calibration, metacognitive illusions, self-explanation, and learning-to-learn strategies. Include graduated exercises, worked examples, complete answer keys, case studies, and a clear distinction between task practice and broad transfer.
