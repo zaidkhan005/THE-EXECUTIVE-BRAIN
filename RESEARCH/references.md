@@ -461,3 +461,11 @@
 - **Evidence classification:** Large cross-cultural observational study.
 - **Verified:** 2026-12-17. PubMed PMID 37971846 and DOI metadata checked.
 
+
+
+**71. Yeo, G. C., & Ong, D. C. (2024).** Associations between cognitive appraisals and emotions: A meta-analytic review. *Psychological Bulletin, 150*(12), 1440–1471. https://doi.org/10.1037/bul0000452
+- **Source type:** Meta-analysis.
+- **Claims used:** Synthesised 2,634 effect sizes from 309 studies across 251 reports, examining relationships between cognitive appraisals and 63 emotions; supports the importance of appraisal dimensions while documenting variation across specific relationships.
+- **Limitations:** Meta-analytic associations do not establish that deliberately changing any one appraisal will reliably change an emotion in a particular individual or context.
+- **Evidence classification:** Large meta-analytic synthesis of appraisal–emotion associations.
+- **Verified:** 2026-12-17. PubMed PMID 39404856 and DOI metadata checked.
