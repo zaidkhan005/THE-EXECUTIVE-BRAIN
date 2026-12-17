@@ -422,3 +422,42 @@
 63. *Digital mindfulness training and cognitive functions: A preregistered systematic review of neuropsychological findings.* (2024). *Annals of the New York Academy of Sciences*. https://doi.org/10.1111/nyas.15095. Review of 19 studies and 1,654 participants; heterogeneity and null findings limit generalisation.
 64. *Popular interventions to enhance sustained attention in children and adolescents: A critical systematic review.* (2022). PubMed record: https://pubmed.ncbi.nlm.nih.gov/35337900/. Review found unreliable effects for cognitive attention training and weak evidence for transfer; conclusions apply to the included child/adolescent studies.
 65. Davison, C., Capobianco, L., Carter, K., & Wells, A. (2026). Cognitive and neuropsychological correlates of the attention training technique: A systematic review and evidence synthesis. *Frontiers in Psychiatry, 17*, 1766748. https://doi.org/10.3389/fpsyt.2026.1766748. Includes heterogeneous clinical and non-clinical samples; study quality varied and the findings do not validate the generic exercises in Chapter 15.
+
+
+### Emotional regulation and decision-making — Chapter 16
+
+**66. McRae, K., & Gross, J. J. (2020).** Emotion regulation. *Emotion, 20*(1), 1–9. https://doi.org/10.1037/emo0000703
+- **Source type:** Scholarly review.
+- **Claims used:** Describes the process model and five broad families of emotion-regulation strategies; distinguishes situation selection, situation modification, attentional deployment, cognitive change, and response modulation; discusses reappraisal and contextual qualifications.
+- **Limitations:** A conceptual review, not evidence that the practical exercises in this chapter constitute treatment or work uniformly across people and situations.
+- **Evidence classification:** Established theoretical synthesis with continuing debate about strategy fit and outcomes.
+- **Verified:** 2026-12-17. PubMed PMID 31961170 and DOI metadata checked.
+
+**67. Toh, W. X., Keh, J. S., Gross, J. J., & Carstensen, L. L. (2024).** The role of executive function in cognitive reappraisal: A meta-analytic review. *Emotion, 24*(7), 1563–1581. https://doi.org/10.1037/emo0001373
+- **Source type:** Meta-analysis.
+- **Claims used:** Across 59 independent samples and 4,703 participants, associations between executive-function components and reappraisal were small (reported correlations approximately .13–.19).
+- **Limitations:** Associations do not show that training executive functions causes improved emotional regulation; included measures and samples vary.
+- **Evidence classification:** Meta-analytic evidence for modest associations, not causal transfer.
+- **Verified:** 2026-12-17. PubMed PMID 38869854 and DOI metadata checked.
+
+**68. Martínez-Priego, C., Poveda García-Noblejas, B., & Roca, P. (2024).** Strategies and goals in Emotion Regulation models: A systematic review. *Frontiers in Psychology, 15*, 1425465. https://doi.org/10.3389/fpsyg.2024.1425465
+- **Source type:** Systematic review and conceptual analysis.
+- **Claims used:** Reviewed 139 articles and identified ten emotion-regulation models; found substantial overlap in proposed strategies and goals, alongside variation in terminology and framework.
+- **Limitations:** The review maps models and concepts; it does not establish the comparative clinical effectiveness of the exercises in this book.
+- **Evidence classification:** Systematic conceptual synthesis.
+- **Verified:** 2026-12-17. PubMed PMID 39417024, PMCID PMC11479914, and DOI metadata checked.
+
+**69. Chen, M. S., Cai, Q., Omari, D., Sanghvi, D. E., Lyu, S., & Bonanno, G. A. (2025).** Emotion regulation and mental health across cultures: A systematic review and meta-analysis. *Nature Human Behaviour, 9*(6), 1176–1200. https://doi.org/10.1038/s41562-025-02168-8
+- **Source type:** Cross-cultural systematic review and meta-analysis.
+- **Claims used:** Synthesised 249 articles, 150,474 participants, 861 effect sizes, and 37 countries/regions; associations between reappraisal, suppression, and mental-health outcomes varied with cultural dimensions and sample characteristics.
+- **Limitations:** Much of the evidence concerns associations, not causal effects; national-level cultural indicators do not describe every individual within a population.
+- **Evidence classification:** Large cross-cultural meta-analytic synthesis; interpretation should avoid cultural stereotyping.
+- **Verified:** 2026-12-17. PubMed PMID 40234629, journal record, and DOI metadata checked.
+
+**70. Tamir, M., Ito, A., Miyamoto, Y., Chentsova-Dutton, Y., Choi, J. H., Cieciuch, J., Riediger, M., Rauers, A., Padun, M., Kim, M. Y., Solak, N., Qiu, J., Wang, X., Alvarez-Risco, A., Hanoch, Y., Uchida, Y., Torres, C., Nascimento, T. G., Jahanshahi, A. A., Singh, R., Kamble, S. V., An, S., Dzokoto, V., Anum, A., Singh, B., Castelnuovo, G., Pietrabissa, G., Huerta-Carvajal, M. I., Galindo-Bello, E., & García Ibarra, V. J. (2024).** Emotion regulation strategies and psychological health across cultures. *American Psychologist, 79*(5), 748–764. https://doi.org/10.1037/amp0001237
+- **Source type:** Preregistered cross-cultural study.
+- **Claims used:** Examined seven regulation strategies and four psychological-health indicators in 3,960 participants across 19 countries; some strategy–health associations differed across cultural contexts.
+- **Limitations:** Data were collected during the COVID-19 pandemic and associations do not establish causal effects; country-level comparisons do not imply uniformity within cultures.
+- **Evidence classification:** Large cross-cultural observational study.
+- **Verified:** 2026-12-17. PubMed PMID 37971846 and DOI metadata checked.
+
