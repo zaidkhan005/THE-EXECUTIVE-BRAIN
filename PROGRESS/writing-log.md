@@ -11,7 +11,7 @@
 - [x] Scientific reference verification policy and references 1–71 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [ ] Chapters 17–33 written.
+- [x] Chapter 17 drafted; Chapters 18–33 remain.
 - [ ] Complete day-by-day eight-week exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -71,7 +71,7 @@
 
 ## Next writing target
 
-**Part III, Chapter 15 — Attention Practice.** Develop practical, graduated exercises for selective and sustained attention, visual search, focused reading, attentional recovery, distraction resistance, and single-tasking. Specify setup, timing, scoring, errors, adaptations, and complete answer keys; distinguish skill practice from claims of broad transfer. Avoid extreme prescriptions or promising that exercise selectively activates a brain region.
+**Part IV, Chapter 18 — Before You Begin.** Specify readiness, safety, time budget, materials, accessibility, baseline administration, scoring, missed-day policy, and progression rules before the daily programme begins.
 
 ## Rules for every scheduled writing session
 
@@ -152,3 +152,12 @@
 ## Next writing target
 
 **Part III, Chapter 17 — Cognitive Flexibility and Metacognition.** Develop shifting, perspective changes, set-switching, cognitive rigidity, error monitoring, confidence calibration, metacognitive illusions, self-explanation, and learning-to-learn strategies. Include graduated exercises, worked examples, complete answer keys, case studies, and a clear distinction between task practice and broad transfer.
+
+
+| 2026-12-18 | `BOOK/manuscript/17-cognitive-flexibility-and-metacognition.md` | [09a13895e96878da788059b98314ef3043e694ea](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/09a13895e96878da788059b98314ef3043e694ea) | Drafted Chapter 17 Sections 17.1–17.26: cognitive flexibility, mental sets, switch costs, perseveration, NOTICE–NAME–TEST–UPDATE, perspective-taking, metacognitive knowledge/regulation, confidence and calibration, self-explanation, error analysis, six practical exercises, worked examples, scoring, adaptations, case study, review answers, glossary, and evidence qualifications. |
+| 2026-12-18 | `RESEARCH/references.md` | [4e88db4f952d0a5f733bf9ae7d5c662704bdc62e](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/4e88db4f952d0a5f733bf9ae7d5c662704bdc62e) | Added verified cognitive-flexibility and metacognition references 72–76, including a 2024 measurement review, confidence synthesis, two monitoring meta-analyses, and a self-control/metacognition review. |
+| 2026-12-18 | `BOOK/CONTENTS.md` | [8d598dcd4907349f99f2a34fa6423a7a0dbacfca](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/8d598dcd4907349f99f2a34fa6423a7a0dbacfca) and [b8c6d53b2b4a42f0d44841633183b6e9c83b1e4a](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/b8c6d53b2b4a42f0d44841633183b6e9c83b1e4a) | Linked Chapter 17, marked it drafted, and added its chapter-to-reference mapping. |
+
+## Next writing target
+
+**Part IV, Chapter 18 — Before You Begin.** Build the programme's operational foundation: readiness and safety, a realistic time budget, materials, accessibility and adaptation rules, baseline administration, scoring conventions, missed-day policy, progression rules, and a reproducible learner record. Clarify that the programme is educational rather than diagnostic, and that repeated scores are affected by practice, fatigue, sleep, context, and measurement error.
