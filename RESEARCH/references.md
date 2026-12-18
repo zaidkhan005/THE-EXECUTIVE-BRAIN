@@ -469,3 +469,52 @@
 - **Limitations:** Meta-analytic associations do not establish that deliberately changing any one appraisal will reliably change an emotion in a particular individual or context.
 - **Evidence classification:** Large meta-analytic synthesis of appraisal–emotion associations.
 - **Verified:** 2026-12-17. PubMed PMID 39404856 and DOI metadata checked.
+
+
+### Cognitive flexibility and metacognition — Chapter 17
+
+**72. Hohl, K. K., & Dolcos, S. (2024).** Measuring cognitive flexibility: A brief review of neuropsychological, self-report, and neuroscientific approaches. *Frontiers in Human Neuroscience, 18*, 1331960. https://doi.org/10.3389/fnhum.2024.1331960
+
+- **Source type:** Mini-review.
+- **Claims used in Chapter 17:** Cognitive flexibility has been defined and measured through task performance, self-report, and neuroscientific approaches; the field lacks a single unified conceptualisation and operationalisation.
+- **Scope:** Review of conceptual and measurement approaches, including neuropsychological tasks, questionnaires, and brain-based methods.
+- **Limitations:** A brief review, not a quantitative estimate of intervention effects; it does not validate the chapter's original rule-switching exercise as a standardised test.
+- **Evidence classification:** Scholarly synthesis documenting construct and measurement heterogeneity.
+- **Verified:** 2026-12-18. Publisher full text and DOI metadata checked.
+
+**73. Fleming, S. M. (2024).** Metacognition and confidence: A review and synthesis. *Annual Review of Psychology, 75*, 241–268. https://doi.org/10.1146/annurev-psych-022423-032425
+
+- **Source type:** Annual review.
+- **Claims used in Chapter 17:** Confidence judgments are inferences about one's own decisions or performance and can diverge from actual accuracy; confidence and uncertainty can be studied at computational, psychological, and neural levels.
+- **Scope:** Review of metacognitive confidence, uncertainty, self-models, and associated mechanisms.
+- **Limitations:** A theoretical and empirical synthesis; it does not imply that a simple confidence diary measures a stable general metacognitive ability.
+- **Evidence classification:** Contemporary scholarly synthesis.
+- **Verified:** 2026-12-18. PubMed PMID 37722748 and Annual Reviews DOI record checked.
+
+**74. Dignath, C., van Ewijk, R., Perels, F., & Fabriz, S. (2023).** Let learners monitor the learning content and their learning behavior! A meta-analysis on the effectiveness of tools to foster monitoring. *Educational Psychology Review, 35*, Article 62. https://doi.org/10.1007/s10648-023-09718-4
+
+- **Source type:** Meta-analysis.
+- **Claims used in Chapter 17:** Across 32 intervention studies (3,492 participants; 109 effect sizes), monitoring tools showed a moderate average effect on academic achievement (d = 0.42) and smaller effects on self-regulated learning (d = 0.19) and motivation (d = 0.17). Effects depended on tool design and implementation.
+- **Scope:** Learning journals, portfolios, rubrics, and other tools intended to foster monitoring in educational contexts.
+- **Limitations:** Interventions and outcomes varied; the pooled result does not guarantee benefit from every journal or worksheet. Descriptive moderator findings should not be treated as definitive causal comparisons.
+- **Evidence classification:** Meta-analytic evidence that structured monitoring tools can support learning, with implementation-dependent effects.
+- **Verified:** 2026-12-18. Springer full text, ERIC record EJ1379416, and DOI metadata checked.
+
+**75. *Meta-analysis of interventions for monitoring accuracy in problem solving.* (2024).** *Educational Psychology Review*. https://doi.org/10.1007/s10648-024-09936-4
+
+- **Source type:** Meta-analysis.
+- **Claims used in Chapter 17:** Across 35 studies, interventions had a small positive average effect on monitoring accuracy (g = 0.25); intervention type moderated findings, with whole-task, metacognitive-knowledge, and external-standard approaches showing benefits in the synthesis.
+- **Scope:** Interventions intended to improve learners' accuracy when judging their problem-solving performance.
+- **Limitations:** Effects varied by age, setting, and judgment type; laboratory effects were larger than classroom effects in exploratory analyses. This does not establish the effectiveness of every self-rating scale.
+- **Evidence classification:** Meta-analytic evidence of a small average effect with meaningful heterogeneity.
+- **Verified:** 2026-12-18. Springer article record and DOI metadata checked.
+
+**76. Hennecke, M., & Kulkarni, P. (2024).** Metacognitive knowledge about self-control. *Current Opinion in Psychology, 59*, 101861. https://doi.org/10.1016/j.copsyc.2024.101861
+
+- **Source type:** Scholarly review.
+- **Claims used in Chapter 17:** Metacognitive knowledge may contribute to self-control by helping people understand and anticipate the conditions under which regulation succeeds or fails.
+- **Scope:** Review of metacognitive knowledge as it relates to self-control.
+- **Limitations:** A conceptual review; it does not establish that the exercises in this chapter improve self-control in every learner or context.
+- **Evidence classification:** Emerging conceptual synthesis.
+- **Verified:** 2026-12-18. PubMed PMID 39153413 and DOI metadata checked.
+
