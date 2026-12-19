@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–16 drafted as substantive educational manuscript files.
+- [x] Chapters 1–18 drafted as substantive educational manuscript files.
 - [x] Scientific reference verification policy and references 1–71 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapter 17 drafted; Chapters 18–33 remain.
+- [x] Chapter 17 drafted; Chapter 18 drafted; Chapters 19–33 remain.
 - [ ] Complete day-by-day eight-week exercises and answer keys written.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -36,7 +36,8 @@
 | 10 | Nutrition, Hydration, and Stimulants | Drafted | Pending | Pending |\n| 11 | Environment, Habits, and Self-Regulation | Drafted | Pending | Pending |
 | 12 | Mathematics for Mental Agility | Drafted | Pending | Pending |
 | 13 | Logic and Critical Thinking | Drafted | Pending | Pending |
-| 14 | Working-Memory Practice | Drafted | Pending | Pending |\n| 15 | Attention Practice | Drafted | Pending | Pending |\n| 16 | Emotional Control and Decision-Making | Drafted | Pending | Pending |\n| 17 | Cognitive Flexibility and Metacognition | Not started | Pending | Pending |
+| 14 | Working-Memory Practice | Drafted | Pending | Pending |\n| 15 | Attention Practice | Drafted | Pending | Pending |\n| 16 | Emotional Control and Decision-Making | Drafted | Pending | Pending |\n| 17 | Cognitive Flexibility and Metacognition | Drafted | Pending | Pending |
+| 18 | Before You Begin | Drafted | Pending | Pending |
 | 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
@@ -71,7 +72,7 @@
 
 ## Next writing target
 
-**Part IV, Chapter 18 — Before You Begin.** Specify readiness, safety, time budget, materials, accessibility, baseline administration, scoring, missed-day policy, and progression rules before the daily programme begins.
+**Part IV, Chapter 19 — Week 1: Build the Baseline.** Write the seven daily lesson sheets with exact mathematics, logic, working-memory, attention, and emotional-control exercises; specify materials, timings, steps, progression, scoring, worked examples, adaptations, and complete answer keys. Keep the daily workload realistic and include the first weekly review.
 
 ## Rules for every scheduled writing session
 
@@ -161,3 +162,8 @@
 ## Next writing target
 
 **Part IV, Chapter 18 — Before You Begin.** Build the programme's operational foundation: readiness and safety, a realistic time budget, materials, accessibility and adaptation rules, baseline administration, scoring conventions, missed-day policy, progression rules, and a reproducible learner record. Clarify that the programme is educational rather than diagnostic, and that repeated scores are affected by practice, fatigue, sleep, context, and measurement error.
+
+
+| 2026-12-19 | `BOOK/manuscript/18-before-you-begin.md` | [c73f792a6690137a4f2956fcd043b92766a4af3b](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/c73f792a6690137a4f2956fcd043b92766a4af3b) | Drafted Chapter 18 Sections 18.1–18.22: programme purpose and limits, readiness and safety, materials, standard/reduced schedules, baseline use, standardised conditions, scoring, progression, missed-day and fatigue rules, practice effects, privacy, preparation exercise, review answer key, and glossary. |
+| 2026-12-19 | `BOOK/CONTENTS.md` | Pending | Linked Chapter 18 and corrected Part IV status. |
+| 2026-12-19 | `CURRICULUM/eight-week-programme.md` | Pending | Added operational preparation guidance and Chapter 18 link. |
