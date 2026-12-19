@@ -34,7 +34,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 
 ## Part IV — The Complete Eight-Week Programme
 
-18. **Before You Begin** — readiness, baseline assessment, equipment, time budget, accessibility, and adjustment rules.
+18. **[Before You Begin](manuscript/18-before-you-begin.md)** — educational scope and safety, readiness, materials, standard and reduced time budgets, baseline administration, scoring, adaptations, progression, missed-day policy, measurement limits, learner records, and preparation exercise. **Status: Drafted; fact-check and edit pending.**
 19. **Week 1: Build the Baseline** — introductory mathematics, logic, memory, attention, and emotional-control exercises.
 20. **Week 2: Establish Consistency** — slightly longer tasks, reliable routines, and early review.
 21. **Week 3: Strengthen Attention** — sustained work, distraction management, and more demanding recall.
@@ -66,6 +66,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 | 15 — Attention Practice | Drafted | Pending | Pending |
 | 16 — Emotional Control and Decision-Making | Drafted | Pending | Pending |
 | 17 — Cognitive Flexibility and Metacognition | Drafted | Pending | Pending |
+| 18 — Before You Begin | Drafted | Pending | Pending |
 | 18–33 | Programme, daily lessons, troubleshooting, cases, maintenance, glossary, appendices, references | Framework or not started | Pending | Pending |
 
-The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
+The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Chapter 18 is the current Part IV starting point; Chapters 19–27 remain to be written as detailed weekly units and daily lesson sheets. Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
