@@ -62,3 +62,15 @@ Every daily lesson must contain:
 ## Links to detailed lessons
 
 Daily lessons should be added as files under `CURRICULUM/weeks/` or in the relevant chapter files. Each link should be added here as soon as its file exists.
+
+
+## Programme preparation and operating rules
+
+Read [Chapter 18 — Before You Begin](../BOOK/manuscript/18-before-you-begin.md) before starting Week 1. It defines the educational (non-diagnostic) scope, readiness and safety checks, materials, standard and reduced daily time budgets, baseline administration, scoring conventions, accessibility adaptations, progression, missed-day policy, and daily record.
+
+The default daily allocation is approximately 42–52 minutes including review; a reduced 25–30-minute version is available when necessary. Do not double sessions after a missed day or reduce sleep to make room for practice. Baseline and repeated scores are descriptive educational observations, not clinical measurements or proof of general cognitive enhancement.
+
+## Detailed programme files
+
+- [Chapter 18 — Before You Begin](../BOOK/manuscript/18-before-you-begin.md)
+- Week 1 daily lessons: to be added under `CURRICULUM/weeks/`.
