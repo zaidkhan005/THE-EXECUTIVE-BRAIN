@@ -8,7 +8,7 @@
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
 - [x] Chapters 1–18 drafted as substantive educational manuscript files.
-- [x] Scientific reference verification policy and references 1–71 recorded.
+- [x] Scientific reference verification policy and references 1–76 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
 - [x] Chapter 17 drafted; Chapter 18 drafted; Chapters 19–33 remain.
