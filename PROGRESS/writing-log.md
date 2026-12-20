@@ -7,12 +7,12 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–18 drafted as substantive educational manuscript files.
+- [x] Chapters 1–19 drafted as substantive educational manuscript files (Chapter 19 is the Week 1 curriculum unit).
 - [x] Scientific reference verification policy and references 1–76 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
 - [x] Chapter 17 drafted; Chapter 18 drafted; Chapters 19–33 remain.
-- [ ] Complete day-by-day eight-week exercises and answer keys written.
+- [ ] Complete day-by-day eight-week exercises and answer keys written; Week 1 is drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
 - [ ] Full bibliography and claim-to-source checks completed.
@@ -37,8 +37,8 @@
 | 12 | Mathematics for Mental Agility | Drafted | Pending | Pending |
 | 13 | Logic and Critical Thinking | Drafted | Pending | Pending |
 | 14 | Working-Memory Practice | Drafted | Pending | Pending |\n| 15 | Attention Practice | Drafted | Pending | Pending |\n| 16 | Emotional Control and Decision-Making | Drafted | Pending | Pending |\n| 17 | Cognitive Flexibility and Metacognition | Drafted | Pending | Pending |
-| 18 | Before You Begin | Drafted | Pending | Pending |
-| 18–27 | Programme preparation, eight weekly units, daily lesson sheets | Framework only | Pending | Pending |
+| 18 | Before You Begin | Drafted | Pending | Pending |\n| 19 | Week 1 — Build the Baseline | Drafted | Pending | Pending |
+| 20–27 | Weeks 2–8, daily lesson sheets and answer keys | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
 ## Installment log
@@ -167,3 +167,4 @@
 | 2026-12-19 | `BOOK/manuscript/18-before-you-begin.md` | [c73f792a6690137a4f2956fcd043b92766a4af3b](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/c73f792a6690137a4f2956fcd043b92766a4af3b) | Drafted Chapter 18 Sections 18.1–18.22: programme purpose and limits, readiness and safety, materials, standard/reduced schedules, baseline use, standardised conditions, scoring, progression, missed-day and fatigue rules, practice effects, privacy, preparation exercise, review answer key, and glossary. |
 | 2026-12-19 | `BOOK/CONTENTS.md` | Pending | Linked Chapter 18 and corrected Part IV status. |
 | 2026-12-19 | `CURRICULUM/eight-week-programme.md` | Pending | Added operational preparation guidance and Chapter 18 link. |
+\n\n| 2026-12-20 | `CURRICULUM/weeks/week-01-build-the-baseline.md` | [d7bf25b94a8d08bf62c39dfc1098e0c3978df66a](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/d7bf25b94a8d08bf62c39dfc1098e0c3978df66a) | Drafted Chapter 19 / Week 1: seven daily lessons in all five domains, exact tasks and scoring, worked examples, accessibility adaptations, consolidated answer key, weekly review, learner record, and evidence limitations. |\n| 2026-12-20 | `BOOK/CONTENTS.md` | [1196de89a8796176efaf6011efe2faa8d57df6a3](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/1196de89a8796176efaf6011efe2faa8d57df6a3) | Linked and marked Week 1 drafted; corrected remaining programme chapter ledger. |\n
