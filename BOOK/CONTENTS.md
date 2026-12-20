@@ -35,7 +35,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 ## Part IV — The Complete Eight-Week Programme
 
 18. **[Before You Begin](manuscript/18-before-you-begin.md)** — educational scope and safety, readiness, materials, standard and reduced time budgets, baseline administration, scoring, adaptations, progression, missed-day policy, measurement limits, learner records, and preparation exercise. **Status: Drafted; fact-check and edit pending.**
-19. **Week 1: Build the Baseline** — introductory mathematics, logic, memory, attention, and emotional-control exercises.
+19. **[Week 1: Build the Baseline](../CURRICULUM/weeks/week-01-build-the-baseline.md)** — seven daily lessons covering mathematics, logic, working memory, attention, and emotional regulation; weekly review, scoring, adaptations, and complete answer key. **Status: Drafted; fact-check and edit pending.**
 20. **Week 2: Establish Consistency** — slightly longer tasks, reliable routines, and early review.
 21. **Week 3: Strengthen Attention** — sustained work, distraction management, and more demanding recall.
 22. **Week 4: Build Reliable Foundations** — mixed practice, a midpoint assessment, and adjustments.
@@ -66,7 +66,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 | 15 — Attention Practice | Drafted | Pending | Pending |
 | 16 — Emotional Control and Decision-Making | Drafted | Pending | Pending |
 | 17 — Cognitive Flexibility and Metacognition | Drafted | Pending | Pending |
-| 18 — Before You Begin | Drafted | Pending | Pending |
-| 18–33 | Programme, daily lessons, troubleshooting, cases, maintenance, glossary, appendices, references | Framework or not started | Pending | Pending |
+| 18 — Before You Begin | Drafted | Pending | Pending |\n| 19 — Week 1: Build the Baseline | Drafted | Pending | Pending |
+| 20–27 | Remaining weekly units, daily lesson sheets, answer keys | Framework or not started | Pending | Pending |\n| 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
-The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Chapter 18 is the current Part IV starting point; Chapters 19–27 remain to be written as detailed weekly units and daily lesson sheets. Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
+The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PROGRESS/writing-log.md). Chapter 19 (Week 1) is drafted; Chapters 20–27 remain to be written as detailed weekly units and daily lesson sheets. Each chapter should be marked separately as **Not started**, **Drafted**, **Fact-checked**, and **Edited**. A chapter is not complete merely because an outline exists.
