@@ -7,12 +7,12 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–19 drafted as substantive educational manuscript files (Chapter 19 is the Week 1 curriculum unit).
+- [x] Chapters 1–20 drafted as substantive educational manuscript files (Chapters 19–20 are the Week 1 and Week 2 curriculum units).
 - [x] Scientific reference verification policy and references 1–76 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapter 17 drafted; Chapter 18 drafted; Chapters 19–33 remain.
-- [ ] Complete day-by-day eight-week exercises and answer keys written; Week 1 is drafted.
+- [x] Chapters 17–18 drafted; Chapters 19–20 drafted; Chapters 21–33 remain.
+- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–2 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
 - [ ] Full bibliography and claim-to-source checks completed.
@@ -43,7 +43,8 @@
 | 17 | Cognitive Flexibility and Metacognition | Drafted | Pending | Pending |
 | 18 | Before You Begin | Drafted | Pending | Pending |
 | 19 | Week 1 — Build the Baseline | Drafted | Pending | Pending |
-| 20–27 | Weeks 2–8, daily lesson sheets and answer keys | Framework only | Pending | Pending |
+| 20 | Week 2 — Establish Consistency | Drafted | Pending | Pending |
+| 21–27 | Weeks 3–8, daily lesson sheets and answer keys | Framework only | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
 ## Installment log
@@ -176,3 +177,12 @@
 
 | 2026-12-20 | `CURRICULUM/weeks/week-01-build-the-baseline.md` | [d7bf25b94a8d08bf62c39dfc1098e0c3978df66a](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/d7bf25b94a8d08bf62c39dfc1098e0c3978df66a) | Drafted Chapter 19 / Week 1: seven daily lessons in all five domains, exact tasks and scoring, worked examples, accessibility adaptations, consolidated answer key, weekly review, learner record, and evidence limitations. |
 | 2026-12-20 | `BOOK/CONTENTS.md` | [1196de89a8796176efaf6011efe2faa8d57df6a3](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/1196de89a8796176efaf6011efe2faa8d57df6a3) | Linked and marked Week 1 drafted; corrected remaining programme chapter ledger. |
+
+
+| 2026-12-21 | `CURRICULUM/weeks/week-02-establish-consistency.md` | [8df281072f6b212c564179a8ae0d36726f85940c](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/8df281072f6b212c564179a8ae0d36726f85940c) | Drafted Chapter 20 / Week 2: seven daily lessons across mathematics, logic, working memory, attention, and emotional regulation; exact tasks, worked examples, scoring, adaptations, weekly assessment, learner record, and consolidated answer key. |
+| 2026-12-21 | `CURRICULUM/weeks/week-02-establish-consistency.md` | [e247aa532f2f5de20344c8c0aa4eead0935e0364](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/e247aa532f2f5de20344c8c0aa4eead0935e0364) | Corrected and verified the Day 3 conditional target-search answer key. |
+| 2026-12-21 | `BOOK/CONTENTS.md` | [b468114413b1cb2eed59b86122fd134282f49c25](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/b468114413b1cb2eed59b86122fd134282f49c25) | Linked Week 2, marked it drafted, and advanced the remaining chapter ledger. |
+
+## Next writing target
+
+**Part IV, Chapter 21 — Week 3: Strengthen Attention.** Write seven complete daily lessons with controlled progression in sustained attention, distraction management, attention recovery, mathematics, logic, working memory, and emotional regulation. Include exact materials, setup, timing, worked examples, scoring, adaptations, a weekly assessment, and complete answer keys. Increase only selected task demands and preserve a reduced schedule.
