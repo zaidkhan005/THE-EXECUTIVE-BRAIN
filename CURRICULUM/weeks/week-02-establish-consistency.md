@@ -198,7 +198,7 @@ Record sessions completed, partly completed, and missed. Compare only like task 
 
 **Day 2:** Mathematics = 18, 15, 3/4, 12 and 18, 250 g. Logic: divisible by 4 is sufficient but not necessary for evenness; being a square is not necessary for being a positive integer. Working memory = 7. Reading answers: definitions clarify the claim; one observation can suggest a hypothesis; ask what else explains it and what would count against it.
 
-**Day 3:** Mathematics = 18, 88, 220, 20%, 16⅔%. Logic: (a) valid; (b) invalid; (c) invalid. Working-memory sorts = 1, 3, 5, 6, 8 and 2, 4, 7, 9. Attention: the qualifying AB pairs occur at the first, fourth, sixth? Verify by indexing the sequence ABACABBAACABADAB: pairs AB begin at positions 1, 5, 6? The sequence must be checked character by character; use the printed string and award based on positions rather than a memorised count. Emotional answer should distinguish fact from prediction.
+**Day 3:** Mathematics = 18, 88, 220, 20%, 16⅔%. Logic: (a) valid; (b) invalid; (c) invalid. Working-memory sorts = 1, 3, 5, 6, 8 and 2, 4, 7, 9. Attention: four qualifying AB pairs begin at positions 1, 5, 11, and 15. Emotional answer should distinguish fact from prediction.
 
 **Day 4:** Mathematics = 154. Logic counterexample = a student studies two hours but does not get a high mark; this challenges “every.” Working-memory final three = moon, bottle, violet; candle, basket, train. Attention recovery is individually recorded; there is no universal target time.
 
