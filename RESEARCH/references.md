@@ -518,3 +518,8 @@
 - **Evidence classification:** Emerging conceptual synthesis.
 - **Verified:** 2026-12-18. PubMed PMID 39153413 and DOI metadata checked.
 
+
+
+## Additional reference — Week 3 (2026-12-22)
+
+77. Ng, Hoi Ching, Wai-lap Lance Wong, and Christian S. Chan. “The Effectiveness of an Online Attention Training Program in Improving Attention and Reducing Boredom.” *Motivation and Emotion* 48 (2024): 758–775. https://doi.org/10.1007/s11031-024-10081-2. Quasi-experimental study of 73 adults (32 intervention, 41 no-intervention control); four weekly online sessions and experience sampling. The authors reported increased self-rated everyday attention and reduced boredom in the intervention group. Interpret cautiously: non-random allocation, small and demographically narrow sample, self-report attention measure, and a multi-component intervention limit causal attribution and generalisation. This study does not validate the present seven-day curriculum.
