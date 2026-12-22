@@ -186,3 +186,12 @@
 ## Next writing target
 
 **Part IV, Chapter 21 — Week 3: Strengthen Attention.** Write seven complete daily lessons with controlled progression in sustained attention, distraction management, attention recovery, mathematics, logic, working memory, and emotional regulation. Include exact materials, setup, timing, worked examples, scoring, adaptations, a weekly assessment, and complete answer keys. Increase only selected task demands and preserve a reduced schedule.
+
+
+| 2026-12-22 | `CURRICULUM/weeks/week-03-strengthen-attention.md` | [e7aebbb15b8f9ff5abcdfd25556f0f9e4184d256](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/e7aebbb15b8f9ff5abcdfd25556f0f9e4184d256) | Drafted Chapter 21 / Week 3: seven daily lessons across all five domains, sustained-attention and target-search practice, interruption recovery, reading checkpoints, complete worked answers, weekly review, scoring, adaptations, and evidence limitations. |
+| 2026-12-22 | `RESEARCH/references.md` | [ea656b74131ef058ccc2aed01a914a71a0c27387](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/ea656b74131ef058ccc2aed01a914a71a0c27387) | Added reference 77: Ng, Wong, and Chan (2024), verified from the publisher record; quasi-experimental design and generalisability limitations recorded. |
+| 2026-12-22 | `BOOK/CONTENTS.md` | [5d945c6bbe837aefc3e46dd3bde5743a1a90200d](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/5d945c6bbe837aefc3e46dd3bde5743a1a90200d) | Linked and marked Week 3 drafted; advanced the next target to Chapter 22. |
+
+## Next writing target
+
+**Part IV, Chapter 22 — Week 4: Build Reliable Foundations.** Produce seven complete daily lessons across all five domains and a midpoint assessment comparing baseline and current performance without treating raw score changes as proof of broad cognitive improvement. Include parallel-form or alternate-item precautions, score interpretation, a learner review, progression decisions, full worked answer keys, accessibility adaptations, and clear stopping/reduction rules.
