@@ -535,3 +535,15 @@
 - **Limitations:** No meta-analysis was conducted because of heterogeneity. Twelve of 24 randomized-trial publications were judged high risk of bias and 12 had some concerns; none were rated low risk overall. Samples, durations, interventions, and outcomes varied, and generalisation to students or everyday functioning is uncertain.
 - **Evidence classification:** Recent systematic synthesis; useful for characterising uncertainty and heterogeneity, not for claiming a reliable effect size or guaranteed transfer.
 - **Verified:** 2026-12-23. Publisher full text, publication date, authors, sample description, DOI, and risk-of-bias summary checked.
+
+
+### Working-memory transfer and reasoning-demand evidence — Week 5
+
+**79. Fu, J., Zhou, Y., Yuan, M., & Cai, Y. (2026).** The asymmetry of working memory training transfer: A systematic review and meta-analysis. *Psychonomic Bulletin & Review, 33*, Article 227. https://doi.org/10.3758/s13423-026-02994-5
+
+- **Source type:** Systematic review and three-level meta-analysis of 55 studies, 208 effect sizes, and 3,492 participants.
+- **Claims used in Week 5:** Updating training transferred modestly to span tasks (g = 0.176, p < .001), while span training did not reliably transfer to updating tasks (g = 0.048, p = .453). The paper proposes resource-demand explanations for this asymmetry.
+- **Scope:** Working-memory training transfer, particularly the contrast between updating and span paradigms; includes analyses of non-working-memory outcomes.
+- **Limitations:** Effects are small, task families and samples vary, and mechanisms and practical significance remain uncertain. Findings do not validate the original exercises in this curriculum or establish general intelligence gains.
+- **Evidence classification:** Recent meta-analytic evidence refining transfer hypotheses; interpret as emerging and bounded rather than proof of broad transfer.
+- **Verified:** 2026-12-23. PubMed record, full-text article, publication date, author list, sample size, reported estimates, and DOI checked.
