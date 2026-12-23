@@ -38,7 +38,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 19. **[Week 1: Build the Baseline](../CURRICULUM/weeks/week-01-build-the-baseline.md)** — seven daily lessons covering mathematics, logic, working memory, attention, and emotional regulation; weekly review, scoring, adaptations, and complete answer key. **Status: Drafted; fact-check and edit pending.**
 20. **[Week 2: Establish Consistency](../CURRICULUM/weeks/week-02-establish-consistency.md)** — seven daily lessons across all five domains; routine formation, fractions and ratios, conditional reasoning, working-memory updating, attention recovery, emotional regulation, weekly review, scoring, adaptations, and consolidated answer key. **Status: Drafted; fact-check and edit pending.**
 21. **[Week 3: Strengthen Attention](../CURRICULUM/weeks/week-03-strengthen-attention.md)** — seven daily lessons across five domains; sustained attention, target selection, interruption recovery, comprehension checks, scoring, weekly review, and complete answer key. **Status: Drafted; fact-check and edit pending.**
-22. **Week 4: Build Reliable Foundations** — mixed practice, a midpoint assessment, and adjustments.
+22. **[Week 4: Build Reliable Foundations](../CURRICULUM/weeks/week-04-build-reliable-foundations.md)** — seven complete daily lessons across five domains, midpoint assessment, scoring, adjustment rules, case study, and answer keys. **Status: Drafted; fact-check and edit pending.**
 23. **Week 5: Increase Reasoning Demand** — unfamiliar problems, argument analysis, and multi-step mental work.
 24. **Week 6: Integrate the Skills** — combine memory, reasoning, attention, and emotional regulation.
 25. **Week 7: Apply Skills to Real Work** — apply methods to study, planning, decisions, and authentic problems.
@@ -69,6 +69,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 | 18 — Before You Begin | Drafted | Pending | Pending |\n| 19 — Week 1: Build the Baseline | Drafted | Pending | Pending |
 | 20 — Week 2: Establish Consistency | Drafted | Pending | Pending |
 | 21 — Week 3: Strengthen Attention | Drafted | Pending | Pending |
+| 22 — Week 4: Build Reliable Foundations | Drafted | Pending | Pending |
 | 20 — Week 2: Establish Consistency | Drafted | Pending | Pending |
 | 21–27 | Weeks 3–8 and integrated daily lesson sheets / answer keys | Framework or not started | Pending | Pending |\n| 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
@@ -79,4 +80,4 @@ The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PRO
 
 **Chapter 21 — Week 3: Strengthen Attention** is drafted in [the Week 3 curriculum file](../CURRICULUM/weeks/week-03-strengthen-attention.md). It contains seven daily lessons across mathematics, logic, working memory, attention, and emotional regulation; each exercise includes setup, steps, time, scoring, progression or adaptation, and answers where applicable. The unit includes a weekly review and cautious evidence interpretation.
 
-**Next:** Chapter 22 — Week 4: Build Reliable Foundations, including a midpoint assessment and a decision procedure for maintaining, reducing, or selectively increasing task demands.
+**Latest continuation:** Chapter 22 — Week 4: Build Reliable Foundations is drafted in [the Week 4 curriculum file](../CURRICULUM/weeks/week-04-build-reliable-foundations.md). It includes seven daily lessons, a two-part midpoint assessment, domain-specific interpretation, a conservative adjustment procedure, and answer keys. **Next:** Chapter 23 — Week 5: Increase Reasoning Demand.
