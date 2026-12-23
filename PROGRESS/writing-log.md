@@ -7,12 +7,12 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–20 drafted as substantive educational manuscript files (Chapters 19–20 are the Week 1 and Week 2 curriculum units).
-- [x] Scientific reference verification policy and references 1–76 recorded.
+- [x] Chapters 1–22 drafted as substantive educational manuscript files (Chapters 19–22 are the Week 1–4 curriculum units).
+- [x] Scientific reference verification policy and references 1–78 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapters 17–18 drafted; Chapters 19–20 drafted; Chapters 21–33 remain.
-- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–2 are drafted.
+- [x] Chapters 17–18 drafted; Chapters 19–22 drafted; Chapters 23–33 remain.
+- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–4 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
 - [ ] Full bibliography and claim-to-source checks completed.
@@ -44,7 +44,9 @@
 | 18 | Before You Begin | Drafted | Pending | Pending |
 | 19 | Week 1 — Build the Baseline | Drafted | Pending | Pending |
 | 20 | Week 2 — Establish Consistency | Drafted | Pending | Pending |
-| 21–27 | Weeks 3–8, daily lesson sheets and answer keys | Framework only | Pending | Pending |
+| 21 | Week 3 — Strengthen Attention | Drafted | Pending | Pending |
+| 22 | Week 4 — Build Reliable Foundations | Drafted | Pending | Pending |
+| 23–27 | Weeks 5–8 and integrated daily lesson sheets / answer keys | Framework or not started | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
 ## Installment log
@@ -195,3 +197,12 @@
 ## Next writing target
 
 **Part IV, Chapter 22 — Week 4: Build Reliable Foundations.** Produce seven complete daily lessons across all five domains and a midpoint assessment comparing baseline and current performance without treating raw score changes as proof of broad cognitive improvement. Include parallel-form or alternate-item precautions, score interpretation, a learner review, progression decisions, full worked answer keys, accessibility adaptations, and clear stopping/reduction rules.
+
+
+| 2026-12-23 | `CURRICULUM/weeks/week-04-build-reliable-foundations.md` | [33eaefdc42c330b802c5f0a8546e47594722c65b](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/33eaefdc42c330b802c5f0a8546e47594722c65b) | Drafted Chapter 22: seven complete days across five domains, midpoint assessment, worked answers, cautious interpretation and adjustment procedure. |
+| 2026-12-23 | `RESEARCH/references.md` | [01573b3d282cb0f808929efc87ebed5620eff351](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/01573b3d282cb0f808929efc87ebed5620eff351) | Added reference 78: Neves-Teles et al. (2026), systematic review; limitations and risk-of-bias profile recorded. |
+| 2026-12-23 | `BOOK/CONTENTS.md` | [9a8e9eef6d0ce0cf329b0f8a5e44c0c9f51afa2a](https://github.com/zaidkhan005/THE-EXECUTIVE-BRAIN/commit/9a8e9eef6d0ce0cf329b0f8a5e44c0c9f51afa2a) | Linked Week 4 and updated continuation target. |
+
+## Next writing target
+
+**Part IV, Chapter 23 — Week 5: Increase Reasoning Demand.** Develop seven complete daily lessons with unfamiliar multi-step mathematics, argument evaluation, conditional/probabilistic reasoning, working-memory integration, attention under complexity, emotional regulation during difficult work, complete answer keys, and a weekly assessment. Increase one cognitive demand at a time and avoid claims of far transfer.
