@@ -523,3 +523,15 @@
 ## Additional reference — Week 3 (2026-12-22)
 
 77. Ng, Hoi Ching, Wai-lap Lance Wong, and Christian S. Chan. “The Effectiveness of an Online Attention Training Program in Improving Attention and Reducing Boredom.” *Motivation and Emotion* 48 (2024): 758–775. https://doi.org/10.1007/s11031-024-10081-2. Quasi-experimental study of 73 adults (32 intervention, 41 no-intervention control); four weekly online sessions and experience sampling. The authors reported increased self-rated everyday attention and reduced boredom in the intervention group. Interpret cautiously: non-random allocation, small and demographically narrow sample, self-report attention measure, and a multi-component intervention limit causal attribution and generalisation. This study does not validate the present seven-day curriculum.
+
+
+### Executive-function training and limits of cognitive/neural transfer
+
+**78. Neves-Teles, T., Schmidt Lourenço, A. P., Zanon, C., et al. (2026).** Cognitive and neural outcomes of executive function training in healthy adults: A systematic review. *Brain Imaging and Behavior, 20*, Article 153. https://doi.org/10.1007/s11682-026-01225-8
+
+- **Source type:** Systematic review of 26 publications (24 randomized-trial publications and two quasi-experimental studies), representing 24 independent samples and 1,303 participants.
+- **Claims used in Chapter 22:** Cognitive improvements were most consistently reported for working memory and inhibitory control, but transfer varied and several trials reported null findings. Functional neural measures showed more consistent changes than structural measures; brain–behaviour associations were heterogeneous.
+- **Scope:** Healthy adults; literature search finalised 27 January 2025; published 24 November 2026.
+- **Limitations:** No meta-analysis was conducted because of heterogeneity. Twelve of 24 randomized-trial publications were judged high risk of bias and 12 had some concerns; none were rated low risk overall. Samples, durations, interventions, and outcomes varied, and generalisation to students or everyday functioning is uncertain.
+- **Evidence classification:** Recent systematic synthesis; useful for characterising uncertainty and heterogeneity, not for claiming a reliable effect size or guaranteed transfer.
+- **Verified:** 2026-12-23. Publisher full text, publication date, authors, sample description, DOI, and risk-of-bias summary checked.
