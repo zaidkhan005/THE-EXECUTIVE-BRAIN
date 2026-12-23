@@ -7,12 +7,12 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–22 drafted as substantive educational manuscript files (Chapters 19–22 are the Week 1–4 curriculum units).
-- [x] Scientific reference verification policy and references 1–78 recorded.
+- [x] Chapters 1–23 drafted as substantive educational manuscript files (Chapters 19–23 are the Week 1–5 curriculum units).
+- [x] Scientific reference verification policy and references 1–79 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapters 17–18 drafted; Chapters 19–22 drafted; Chapters 23–33 remain.
-- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–4 are drafted.
+- [x] Chapters 17–18 drafted; Chapters 19–23 drafted; Chapters 24–33 remain.
+- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–5 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
 - [ ] Full bibliography and claim-to-source checks completed.
@@ -46,6 +46,7 @@
 | 20 | Week 2 — Establish Consistency | Drafted | Pending | Pending |
 | 21 | Week 3 — Strengthen Attention | Drafted | Pending | Pending |
 | 22 | Week 4 — Build Reliable Foundations | Drafted | Pending | Pending |
+| 23 | Week 5 — Increase Reasoning Demand | Drafted | Pending | Pending |
 | 23–27 | Weeks 5–8 and integrated daily lesson sheets / answer keys | Framework or not started | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
@@ -206,3 +207,12 @@
 ## Next writing target
 
 **Part IV, Chapter 23 — Week 5: Increase Reasoning Demand.** Develop seven complete daily lessons with unfamiliar multi-step mathematics, argument evaluation, conditional/probabilistic reasoning, working-memory integration, attention under complexity, emotional regulation during difficult work, complete answer keys, and a weekly assessment. Increase one cognitive demand at a time and avoid claims of far transfer.
+
+
+## Latest installment — Chapter 23 (2026-12-23)
+
+- Added `CURRICULUM/weeks/week-05-increase-reasoning-demand.md`: seven complete daily lessons (Days 29–35), five daily domains, multi-stage mathematics, conditional reasoning, counterexamples, updating and manipulation tasks, selective-attention work, emotional-regulation planning, two-part weekly assessment, consolidated worked answers, scoring guidance, case study, and glossary.
+- Added reference 79 (Fu et al., 2026) after checking the journal/PubMed records and DOI; the reference note explicitly limits interpretation to small, task-family-dependent transfer and does not imply broad cognitive enhancement.
+- Updated the master contents and this progress ledger. Week 5 is drafted; fact-checking and editorial review remain pending.
+- **Next writing target:** Chapter 24 — Week 6: Integrate the Skills.
+- **Commit sequence:** curriculum file `c5c5699381db596263cc2a113c3913028dae64c7`; references and contents committed sequentially immediately before this log update.
