@@ -225,4 +225,4 @@
 - Used the already-verified 2026 Neves-Teles et al. systematic review (reference 78) and Fu et al. meta-analysis (reference 79); no new bibliography entry was required.
 - Updated the master contents and chapter ledger. Week 6 is drafted; fact-checking and editorial review remain pending.
 - **Next writing target:** Chapter 25 — Week 7: Apply Skills to Real Work.
-- **Curriculum file commit:** `699e3aac28ed935b37bfb75c5df367fb5c6796b1`.
+- **Curriculum file commit:** `699e3aac28ed935b37bfb75c5df367fb5c6796b1` (subsequently updated to cross-reference references 78–79 in the evidence note).
