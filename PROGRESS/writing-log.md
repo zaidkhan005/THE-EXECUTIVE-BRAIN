@@ -7,12 +7,12 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–23 drafted as substantive educational manuscript files (Chapters 19–23 are the Week 1–5 curriculum units).
+- [x] Chapters 1–24 drafted as substantive educational manuscript files (Chapters 19–24 are the Week 1–6 curriculum units).
 - [x] Scientific reference verification policy and references 1–79 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapters 17–18 drafted; Chapters 19–23 drafted; Chapters 24–33 remain.
-- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–5 are drafted.
+- [x] Chapters 17–18 drafted; Chapters 19–24 drafted; Chapters 25–33 remain.
+- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–6 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
 - [ ] Full bibliography and claim-to-source checks completed.
@@ -46,7 +46,7 @@
 | 20 | Week 2 — Establish Consistency | Drafted | Pending | Pending |
 | 21 | Week 3 — Strengthen Attention | Drafted | Pending | Pending |
 | 22 | Week 4 — Build Reliable Foundations | Drafted | Pending | Pending |
-| 23 | Week 5 — Increase Reasoning Demand | Drafted | Pending | Pending |
+| 23 | Week 5 — Increase Reasoning Demand | Drafted | Pending | Pending |\n| 24 | Week 6 — Integrate the Skills | Drafted | Pending | Pending |
 | 23–27 | Weeks 5–8 and integrated daily lesson sheets / answer keys | Framework or not started | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
@@ -216,3 +216,13 @@
 - Updated the master contents and this progress ledger. Week 5 is drafted; fact-checking and editorial review remain pending.
 - **Next writing target:** Chapter 24 — Week 6: Integrate the Skills.
 - **Commit sequence:** curriculum file `c5c5699381db596263cc2a113c3913028dae64c7`; references and contents committed sequentially immediately before this log update.
+
+
+## Latest installment — Chapter 24 (2026-12-24)
+
+- Added `CURRICULUM/weeks/week-06-integrate-the-skills.md`: seven complete lessons (Days 36–42) built around the sequence Orient → Represent → Work → Monitor → Decide → Review. The unit links multi-step mathematics, evidence evaluation and decision rules, working-memory updating, careful reading and verification, and proportionate emotional regulation.
+- Included a 36-point weekly integration assessment with domain-specific scoring and complete answer key, a worked student-planning case, learner record, progression rules, adaptations, safety guidance, and explicit limits on claims about transfer.
+- Used the already-verified 2026 Neves-Teles et al. systematic review (reference 78) and Fu et al. meta-analysis (reference 79); no new bibliography entry was required.
+- Updated the master contents and chapter ledger. Week 6 is drafted; fact-checking and editorial review remain pending.
+- **Next writing target:** Chapter 25 — Week 7: Apply Skills to Real Work.
+- **Curriculum file commit:** `699e3aac28ed935b37bfb75c5df367fb5c6796b1`.
