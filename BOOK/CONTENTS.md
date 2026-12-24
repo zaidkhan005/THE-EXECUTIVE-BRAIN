@@ -40,7 +40,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 21. **[Week 3: Strengthen Attention](../CURRICULUM/weeks/week-03-strengthen-attention.md)** — seven daily lessons across five domains; sustained attention, target selection, interruption recovery, comprehension checks, scoring, weekly review, and complete answer key. **Status: Drafted; fact-check and edit pending.**
 22. **[Week 4: Build Reliable Foundations](../CURRICULUM/weeks/week-04-build-reliable-foundations.md)** — seven complete daily lessons across five domains, midpoint assessment, scoring, adjustment rules, case study, and answer keys. **Status: Drafted; fact-check and edit pending.**
 23. **[Week 5: Increase Reasoning Demand](../CURRICULUM/weeks/week-05-increase-reasoning-demand.md)** — seven daily lessons across mathematics, logic, working memory, attention, and emotional regulation; two-part weekly assessment, worked solutions, confidence calibration, case study, and evidence limits. **Status: Drafted; fact-check and edit pending.**
-24. **Week 6: Integrate the Skills** — combine memory, reasoning, attention, and emotional regulation.
+24. **[Week 6: Integrate the Skills](../CURRICULUM/weeks/week-06-integrate-the-skills.md)** — seven integrated daily lessons, multi-condition problems, external memory supports, decision rules, attention verification, emotional regulation, weekly assessment, answer keys, case study, and evidence limits. **Status: Drafted; fact-check and edit pending.**
 25. **Week 7: Apply Skills to Real Work** — apply methods to study, planning, decisions, and authentic problems.
 26. **Week 8: Consolidate and Assess** — final assessment, comparison with baseline, reflection, and next steps.
 27. **Daily Lesson Sheets and Complete Answer Keys** — every day specified with instructions, worked examples, scoring, and solutions.
@@ -70,7 +70,7 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 | 20 — Week 2: Establish Consistency | Drafted | Pending | Pending |
 | 21 — Week 3: Strengthen Attention | Drafted | Pending | Pending |
 | 22 — Week 4: Build Reliable Foundations | Drafted | Pending | Pending |
-| 23 — Week 5: Increase Reasoning Demand | Drafted | Pending | Pending |
+| 23 — Week 5: Increase Reasoning Demand | Drafted | Pending | Pending |\n| 24 — Week 6: Integrate the Skills | Drafted | Pending | Pending |
 | 20 — Week 2: Establish Consistency | Drafted | Pending | Pending |
 | 21–27 | Weeks 3–8 and integrated daily lesson sheets / answer keys | Framework or not started | Pending | Pending |\n| 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
@@ -81,4 +81,4 @@ The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PRO
 
 **Chapter 21 — Week 3: Strengthen Attention** is drafted in [the Week 3 curriculum file](../CURRICULUM/weeks/week-03-strengthen-attention.md). It contains seven daily lessons across mathematics, logic, working memory, attention, and emotional regulation; each exercise includes setup, steps, time, scoring, progression or adaptation, and answers where applicable. The unit includes a weekly review and cautious evidence interpretation.
 
-**Latest continuation:** Chapter 23 — Week 5: Increase Reasoning Demand is drafted in [the Week 5 curriculum file](../CURRICULUM/weeks/week-05-increase-reasoning-demand.md). It includes seven daily lessons, multi-stage mathematics, conditional logic and counterexamples, working-memory updating, selective attention, emotional regulation, a two-part assessment, complete answer keys, and cautious interpretation of transfer evidence. **Next:** Chapter 24 — Week 6: Integrate the Skills.
+**Latest continuation:** Chapter 24 — Week 6: Integrate the Skills is drafted in [the Week 6 curriculum file](../CURRICULUM/weeks/week-06-integrate-the-skills.md). It includes seven daily lessons (Days 36–42), linked mathematics and logic tasks, updating and sequence manipulation, close-reading and verification, emotional-regulation procedures, a 36-point weekly assessment with answer key, an integrated case study, learner record, and cautious evidence interpretation. **Next:** Chapter 25 — Week 7: Apply Skills to Real Work.
