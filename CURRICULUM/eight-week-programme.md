@@ -74,3 +74,6 @@ The default daily allocation is approximately 42–52 minutes including review; 
 
 - [Chapter 18 — Before You Begin](../BOOK/manuscript/18-before-you-begin.md)
 - Week 1 daily lessons: to be added under `CURRICULUM/weeks/`.
+
+
+- [Chapter 25 — Week 7: Apply Skills to Real Work](weeks/week-07-apply-skills-to-real-work.md) — Days 43–49, authentic academic planning, source evaluation, retrieval and spaced review, unfamiliar problems, interruption recovery, weekly assessment, complete worked answers, and evidence limitations.
