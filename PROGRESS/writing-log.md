@@ -226,3 +226,14 @@
 - Updated the master contents and chapter ledger. Week 6 is drafted; fact-checking and editorial review remain pending.
 - **Next writing target:** Chapter 25 — Week 7: Apply Skills to Real Work.
 - **Curriculum file commit:** `699e3aac28ed935b37bfb75c5df367fb5c6796b1` (subsequently updated to cross-reference references 78–79 in the evidence note).
+
+
+## Latest installment — Chapter 25 (2026-12-25)
+
+- Added `CURRICULUM/weeks/week-07-apply-skills-to-real-work.md` (54,853 characters): seven complete daily lessons (Days 43–49) that move the five-domain curriculum into authentic academic work.
+- Daily content covers finite-time planning, assignment deliverables, claim/evidence/limitation analysis, interpreting proportions and small datasets, retrieval and spaced review, source triage, multistage calculations, command-word checking, interruption recovery, and proportionate responses to feedback and uncertainty.
+- Included a 36-point weekly assessment with complete model answers and scoring, a realistic student case study, daily learner record, glossary, review answers, adaptation guidance, and explicit limits on what the exercises can establish.
+- Added reference 80: Ruitenburg et al. (2026), a three-level meta-analysis of retrieval, distributed, and interleaved practice in authentic classrooms. The evidence note records the average effects and moderators, while warning against treating pooled averages as guarantees or as validation of these original exercises.
+- Updated the master contents and the eight-week programme index. Week 7 is drafted; fact-checking and editorial review remain pending.
+- **Next writing target:** Chapter 26 — Week 8: Consolidate and Assess. It must include the final assessment, cautious comparison with baseline, learner reflection, completion criteria, and the bridge to the post-programme maintenance plan.
+- **Commit sequence:** Week 7 curriculum `14bcc6f295e4102dc26076c2d00ff78f9bdb7b5b`; reference register `5bf75cb2758d1951b9b27e4db336caf20d99dda5`; contents `89cfd71606649a33f6ef2a3acdbb17b9673962ac`; programme index `fe628a56062e5dfdeeb3a4ab417b7370305613e2`; this progress-log update follows sequentially.
