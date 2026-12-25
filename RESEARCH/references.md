@@ -547,3 +547,16 @@
 - **Limitations:** Effects are small, task families and samples vary, and mechanisms and practical significance remain uncertain. Findings do not validate the original exercises in this curriculum or establish general intelligence gains.
 - **Evidence classification:** Recent meta-analytic evidence refining transfer hypotheses; interpret as emerging and bounded rather than proof of broad transfer.
 - **Verified:** 2026-12-23. PubMed record, full-text article, publication date, author list, sample size, reported estimates, and DOI checked.
+
+
+
+### Learning strategies in authentic classrooms — Week 7
+
+**80. Ruitenburg, S. K., Goos, M., Lambert, G., Kirschner, P. A., Jarodzka, H., & Camp, G. (2026).** A meta-analysis of the effectiveness and boundary conditions of retrieval practice, distributed practice, and interleaved practice in authentic school classrooms. *Educational Psychology Review, 38*, Article 137. https://doi.org/10.1007/s10648-026-10225-5
+
+- **Source type:** Three-level meta-analysis of 233 effect sizes from 53 classroom studies published 2006–2024, including 7,303 primary- and secondary-school participants.
+- **Claims used in Chapter 25:** Average effects favoured retrieval practice (g = 0.37), distributed practice (g = 0.20), and interleaved practice (g = 0.40). The analysis identified moderators including knowledge type, post-test format, retention interval, comparison condition, and feedback.
+- **Scope:** Authentic primary- and secondary-school classroom studies; the review examined how the strategies performed under classroom conditions rather than only laboratory tasks.
+- **Limitations:** Eligible classroom evidence remains relatively limited; moderator cells were sparse, and the authors caution that underlying processes must be elicited for the strategies to work reliably. Pooled averages do not guarantee effects for every learner, subject, schedule, or task. These findings do not validate the original exercises in this book or establish broad executive-function or intelligence gains.
+- **Evidence classification:** Recent classroom meta-analysis supporting context-dependent use of established learning strategies, with meaningful boundary conditions.
+- **Verified:** 2026-12-25. Publisher article record checked for title, author list, publication date (29 October 2026), sample, effect estimates, volume/article number, and DOI.
