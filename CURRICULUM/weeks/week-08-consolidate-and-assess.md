@@ -939,4 +939,4 @@ Relevant sources are recorded in the scientific reference register: Neves-Teles 
 - [x] Completion criteria, learner record, reflection, and safety guidance.
 - [x] Evidence limitations and transition to continued practice.
 
-**Next:** Part V, Chapter 27 — Troubleshooting: missed days, boredom, fatigue, plateaus, anxiety, low motivation, inaccessible exercises, and adapting difficulty without turning practice into punishment.
+**Next:** Part IV, Chapter 27 — Daily Lesson Sheets and Complete Answer Keys: a consolidated, printable index of the 56 daily lessons, scoring records, answer-key navigation, and cross-week progression. Part V, Chapter 28 will then address troubleshooting.
