@@ -77,3 +77,5 @@ The default daily allocation is approximately 42–52 minutes including review; 
 
 
 - [Chapter 25 — Week 7: Apply Skills to Real Work](weeks/week-07-apply-skills-to-real-work.md) — Days 43–49, authentic academic planning, source evaluation, retrieval and spaced review, unfamiliar problems, interruption recovery, weekly assessment, complete worked answers, and evidence limitations.
+
+- [Chapter 26 — Week 8: Consolidate and Assess](weeks/week-08-consolidate-and-assess.md) — Days 50–56, five-domain daily consolidation, integrated academic case, 85-point final assessment, worked answer keys, baseline comparison, confidence calibration, completion criteria, and transition guidance.
