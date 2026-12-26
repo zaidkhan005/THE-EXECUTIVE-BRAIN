@@ -7,12 +7,12 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–24 drafted as substantive educational manuscript files (Chapters 19–24 are the Week 1–6 curriculum units).
+- [x] Chapters 1–26 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
 - [x] Scientific reference verification policy and references 1–79 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapters 17–18 drafted; Chapters 19–24 drafted; Chapters 25–33 remain.
-- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–6 are drafted.
+- [x] Chapters 17–18 drafted; Chapters 19–26 drafted; Chapters 27–33 remain.
+- [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–8 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
 - [ ] Full bibliography and claim-to-source checks completed.
@@ -237,3 +237,14 @@
 - Updated the master contents and the eight-week programme index. Week 7 is drafted; fact-checking and editorial review remain pending.
 - **Next writing target:** Chapter 26 — Week 8: Consolidate and Assess. It must include the final assessment, cautious comparison with baseline, learner reflection, completion criteria, and the bridge to the post-programme maintenance plan.
 - **Commit sequence:** Week 7 curriculum `14bcc6f295e4102dc26076c2d00ff78f9bdb7b5b`; reference register `5bf75cb2758d1951b9b27e4db336caf20d99dda5`; contents `89cfd71606649a33f6ef2a3acdbb17b9673962ac`; programme index `fe628a56062e5dfdeeb3a4ab417b7370305613e2`; this progress-log update follows sequentially.
+
+
+## Latest installment — Chapter 26 (2026-12-26)
+
+- Added `CURRICULUM/weeks/week-08-consolidate-and-assess.md` (52,513 characters after continuation correction): seven complete lessons (Days 50–56), each covering mathematics, logic, working memory, attention, and emotional regulation.
+- The unit includes a realistic constrained-revision case, an 85-point final assessment (50-point five-domain section plus 35-point integrated application section), worked answers, scoring rubrics, confidence calibration, comparison with baseline, and interpretation cautions.
+- Added completion criteria, final learner record, reflection questions, accessibility adaptations, safety guidance, and a transition to continued practice. It explicitly distinguishes task familiarity and near transfer from broad cognitive change and does not make IQ or prefrontal-cortex enhancement claims.
+- Used existing verified references 78–80 (Neves-Teles et al., 2026; Fu et al., 2026; Ruitenburg et al., 2026); no new reference entry was necessary.
+- Updated `BOOK/CONTENTS.md` and `CURRICULUM/eight-week-programme.md`. Weeks 1–8 are now drafted as separate daily curriculum units. Fact-checking and editorial review remain pending.
+- **Next writing target:** Chapter 27 — Daily Lesson Sheets and Complete Answer Keys: build a consolidated, printable index of all 56 lessons, assessment sheets, score records, answer-key navigation, and cross-week progression. After that, Chapter 28 — Troubleshooting.
+- **Commit sequence:** Week 8 curriculum `72940d5e79dd4ea3dbeea4a621accccd569aa073`; continuation alignment `b75cbe82342f17c43635c3dc6ece0c0130962109`; contents `0abfdbffaffb76eaa6e31db8a55528be472da687`; programme index `bc62c1b983f08c011995345a3d6c16b552d14025`; this progress-log update follows sequentially.
