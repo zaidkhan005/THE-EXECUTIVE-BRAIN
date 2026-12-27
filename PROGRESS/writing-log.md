@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–26 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
+- [x] Chapters 1–27 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
 - [x] Scientific reference verification policy and references 1–79 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapters 17–18 drafted; Chapters 19–26 drafted; Chapters 27–33 remain.
+- [x] Chapters 17–18 drafted; Chapters 19–26 drafted; Chapters 28–33 remain.
 - [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–8 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -47,7 +47,7 @@
 | 21 | Week 3 — Strengthen Attention | Drafted | Pending | Pending |
 | 22 | Week 4 — Build Reliable Foundations | Drafted | Pending | Pending |
 | 23 | Week 5 — Increase Reasoning Demand | Drafted | Pending | Pending |\n| 24 | Week 6 — Integrate the Skills | Drafted | Pending | Pending |
-| 23–27 | Weeks 5–8 and integrated daily lesson sheets / answer keys | Framework or not started | Pending | Pending |
+| 27 | Daily Lesson Sheets and Complete Answer Keys | Drafted | Pending | Pending |
 | 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
 
 ## Installment log
@@ -248,3 +248,14 @@
 - Updated `BOOK/CONTENTS.md` and `CURRICULUM/eight-week-programme.md`. Weeks 1–8 are now drafted as separate daily curriculum units. Fact-checking and editorial review remain pending.
 - **Next writing target:** Chapter 27 — Daily Lesson Sheets and Complete Answer Keys: build a consolidated, printable index of all 56 lessons, assessment sheets, score records, answer-key navigation, and cross-week progression. After that, Chapter 28 — Troubleshooting.
 - **Commit sequence:** Week 8 curriculum `72940d5e79dd4ea3dbeea4a621accccd569aa073`; continuation alignment `b75cbe82342f17c43635c3dc6ece0c0130962109`; contents `0abfdbffaffb76eaa6e31db8a55528be472da687`; programme index `bc62c1b983f08c011995345a3d6c16b552d14025`; this progress-log update follows sequentially.
+
+
+## Latest installment — Chapter 27 (2026-12-27)
+
+- Added `CURRICULUM/27-daily-lesson-sheets-and-answer-key-index.md`: a substantial printable operating workbook for all 56 programme days.
+- Includes the source-of-truth hierarchy and direct navigation to each weekly lesson file; a reusable five-domain daily record; raw-score and missing-data conventions; confidence calibration; weekly review; a 56-day completion register; answer-key navigation; a worked accuracy example; cautious baseline/midpoint/final comparison; difficulty-selection rules; reduced-session record; error-analysis sheet; a realistic uneven-profile case; safety record; end-of-programme summary; and review questions with complete answers.
+- The chapter intentionally avoids copying all 56 exercise texts and solutions into a second location. Each weekly file remains authoritative for exact prompts and answers, preventing conflicting duplicate versions.
+- No new scientific reference was added. The workbook uses the existing evidence framework and accurately distinguishes trained-task change, near transfer, far transfer, and practical application.
+- Updated `BOOK/CONTENTS.md` and `CURRICULUM/eight-week-programme.md`. Chapter 27 is drafted; fact-checking and editorial review remain pending.
+- **Next writing target:** Chapter 28 — Troubleshooting: missed sessions, fatigue, plateaus, boredom, anxiety, motivation, uneven performance, accessibility, and decisions to reduce, pause, or stop.
+- **Curriculum file commit:** `227be78614bffa066f6d858eee49b2ba64145a30`.
