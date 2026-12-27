@@ -79,3 +79,19 @@ The default daily allocation is approximately 42–52 minutes including review; 
 - [Chapter 25 — Week 7: Apply Skills to Real Work](weeks/week-07-apply-skills-to-real-work.md) — Days 43–49, authentic academic planning, source evaluation, retrieval and spaced review, unfamiliar problems, interruption recovery, weekly assessment, complete worked answers, and evidence limitations.
 
 - [Chapter 26 — Week 8: Consolidate and Assess](weeks/week-08-consolidate-and-assess.md) — Days 50–56, five-domain daily consolidation, integrated academic case, 85-point final assessment, worked answer keys, baseline comparison, confidence calibration, completion criteria, and transition guidance.
+
+
+## Printable lesson sheets and records
+
+- [Chapter 27 — Daily Lesson Sheets and Complete Answer Keys](27-daily-lesson-sheets-and-answer-key-index.md): 56-day register, daily five-domain record, weekly review, confidence calibration, error-analysis sheet, answer-key navigation, reduced-session form, and final learner summary.
+
+## Week-by-week lesson links
+
+- [Week 1 — Build the Baseline](weeks/week-01-build-the-baseline.md)
+- [Week 2 — Establish Consistency](weeks/week-02-establish-consistency.md)
+- [Week 3 — Strengthen Attention](weeks/week-03-strengthen-attention.md)
+- [Week 4 — Build Reliable Foundations](weeks/week-04-build-reliable-foundations.md)
+- [Week 5 — Increase Reasoning Demand](weeks/week-05-increase-reasoning-demand.md)
+- [Week 6 — Integrate the Skills](weeks/week-06-integrate-the-skills.md)
+- [Week 7 — Apply Skills to Real Work](weeks/week-07-apply-skills-to-real-work.md)
+- [Week 8 — Consolidate and Assess](weeks/week-08-consolidate-and-assess.md)
