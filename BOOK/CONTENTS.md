@@ -47,12 +47,12 @@ This is the master chapter map. Update status as each chapter is drafted, checke
 
 ## Part V — Reference and Continued Practice
 
-28. **Troubleshooting** — missed days, boredom, fatigue, plateaus, anxiety, low motivation, uneven results, and adapting difficulty.
-29. **Case Studies** — realistic student scenarios showing how to apply the methods without overclaiming results.
-30. **The Post-Programme Maintenance Plan** — sustainable weekly practice after week eight.
-31. **Glossary** — clear definitions of every important term.
-32. **Appendices** — worksheets, score sheets, planning templates, safety checklist, and exercise index.
-33. **Scientific References and Evidence Notes** — complete verified bibliography and evidence qualifications.
+28. **[Troubleshooting](manuscript/28-troubleshooting.md)** — missed days, fatigue, overload, boredom, plateaus, anxiety, procrastination, interruption recovery, accessibility, difficulty adjustment, and decisions to reduce, pause, or stop. **Status: Drafted; fact-check and edit pending.**
+29. **Case Studies** — realistic student scenarios showing how to apply the methods without overclaiming results. **Status: Not started.**
+30. **The Post-Programme Maintenance Plan** — sustainable weekly practice after week eight. **Status: Not started.**
+31. **Glossary** — clear definitions of every important term. **Status: Not started.**
+32. **Appendices** — worksheets, score sheets, planning templates, safety checklist, and exercise index. **Status: Not started.**
+33. **Scientific References and Evidence Notes** — complete verified bibliography and evidence qualifications. **Status: Reference register substantially populated; final reconciliation and fact-check pending.**
 
 ## Chapter status
 
@@ -88,4 +88,4 @@ The detailed writing ledger is maintained in [../PROGRESS/writing-log.md](../PRO
 
 **Chapter 27 — Daily Lesson Sheets and Complete Answer Keys** is drafted in [the printable lesson-sheet and answer-key system](../CURRICULUM/27-daily-lesson-sheets-and-answer-key-index.md). It provides a source-of-truth map for all eight weekly files, a 56-day completion register, reusable daily and weekly records, five-domain scoring conventions, confidence calibration, error analysis, reduced-session documentation, fair baseline/midpoint/final comparison, a worked scoring example, learner case study, safety record, end-of-programme summary, and review questions with answers. It intentionally preserves the weekly chapters as the source of exact exercise wording and solutions to prevent duplicated answer keys from drifting.
 
-**Next:** Chapter 28 — Troubleshooting.
+**Chapter 28 — Troubleshooting** is now drafted in [the troubleshooting chapter](manuscript/28-troubleshooting.md). It provides an operational decision sequence for continuing, reducing, pausing, or stopping; specific guidance on missed days, fatigue, boredom, plateaus, uneven scores, anxiety, procrastination, interruptions, accessibility, external memory supports, speed–accuracy trade-offs, workload, and when to seek support. It includes a two-week troubleshooting experiment, a student case study, a reusable record, review questions, and complete answers. **Next:** Chapter 29 — Case Studies.
