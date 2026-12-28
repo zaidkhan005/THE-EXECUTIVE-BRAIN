@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–27 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
-- [x] Scientific reference verification policy and references 1–79 recorded.
+- [x] Chapters 1–28 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
+- [x] Scientific reference verification policy and references 1–80 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapters 17–18 drafted; Chapters 19–26 drafted; Chapters 28–33 remain.
+- [x] Chapters 17–18 drafted; Chapters 19–27 drafted; Chapter 28 drafted; Chapters 29–33 remain.
 - [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–8 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -20,6 +20,8 @@
 - [ ] Final consolidated edition prepared.
 
 ## Chapter ledger
+
+**Current drafting count: 28 of 33 substantive chapters/units.** Chapters 1–28 are drafted; Chapters 29–33 remain. All drafted chapters still require independent fact-checking and editorial review.
 
 | Chapter | Title | Draft status | Fact-check | Editorial status |
 |---|---|---|---|---|
