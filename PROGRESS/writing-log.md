@@ -259,3 +259,13 @@
 - Updated `BOOK/CONTENTS.md` and `CURRICULUM/eight-week-programme.md`. Chapter 27 is drafted; fact-checking and editorial review remain pending.
 - **Next writing target:** Chapter 28 — Troubleshooting: missed sessions, fatigue, plateaus, boredom, anxiety, motivation, uneven performance, accessibility, and decisions to reduce, pause, or stop.
 - **Curriculum file commit:** `227be78614bffa066f6d858eee49b2ba64145a30`.
+
+
+## Latest installment — Chapter 28 (2026-12-28)
+
+- Added `BOOK/manuscript/28-troubleshooting.md` (33,297 characters): a complete troubleshooting chapter covering observation versus interpretation, a NOTICE → DESCRIBE → HYPOTHESISE → ADJUST → OBSERVE loop, continue/reduce/pause/stop decisions, missed sessions, fatigue and sleep, boredom, plateaus, uneven domain profiles, anxiety and self-criticism, procrastination, interruption recovery, accessibility, external memory supports, speed–accuracy trade-offs, and environmental constraints.
+- Included a two-week troubleshooting experiment with purpose, materials, setup, day-by-day procedure, example, measurement record, scoring guidance, common errors, and adaptations; a realistic student case; a reusable troubleshooting record; 10 review questions with complete answers; and guidance on when support beyond an educational book is appropriate.
+- Scientific framing uses existing verified reference 78 (Neves-Teles et al., 2026). The chapter does not add a new bibliography entry; it distinguishes measurement principles and practical strategies from unproven claims about general transfer. It explicitly states that the programme is not diagnostic or treatment.
+- Updated `BOOK/CONTENTS.md`: Chapter 28 marked drafted, Part V statuses clarified, and next target advanced to Chapter 29.
+- **Next writing target:** Chapter 29 — Case Studies. Build a set of realistic, varied student scenarios that integrate the book's methods across study planning, attention, memory supports, reasoning, emotional regulation, health constraints, accessibility, and changing workloads. Each case should include context, competing explanations, a worked decision process, realistic limits, and questions with complete model answers.
+- **Curriculum/manuscript commit:** `2f57aede8c0ae79a47acd42c91afb62b1a158926`; **contents commit:** `a61a1a2e3ec2617d2df74e17eb480de434fcc0a8`. This progress-log update follows sequentially.
