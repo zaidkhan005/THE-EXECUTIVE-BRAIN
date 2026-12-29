@@ -560,3 +560,24 @@
 - **Limitations:** Eligible classroom evidence remains relatively limited; moderator cells were sparse, and the authors caution that underlying processes must be elicited for the strategies to work reliably. Pooled averages do not guarantee effects for every learner, subject, schedule, or task. These findings do not validate the original exercises in this book or establish broad executive-function or intelligence gains.
 - **Evidence classification:** Recent classroom meta-analysis supporting context-dependent use of established learning strategies, with meaningful boundary conditions.
 - **Verified:** 2026-12-25. Publisher article record checked for title, author list, publication date (29 October 2026), sample, effect estimates, volume/article number, and DOI.
+
+
+### Applied student case studies and intervention evidence — Chapter 29
+
+**81. Rong, C., Peungposop, N., Prayai, N., & Suwanwong, C. (2026).** Effectiveness of self-regulated learning interventions on academic procrastination and academic performance among college students: A systematic review and meta-analysis. *Acta Innovations, 64*(1s), 1694–1714. https://doi.org/10.62441/actainnovations.vi.2981
+
+- **Source type:** Systematic review and meta-analysis.
+- **Claims used in Chapter 29:** The review included 49 studies, with 39 contributing to quantitative syntheses. It reported favourable average post-intervention outcomes for academic procrastination and academic performance.
+- **Scope:** Self-regulated-learning interventions among college students.
+- **Limitations:** Heterogeneity was high (I² reported as 94.40% for procrastination and 88.18% for academic performance); the authors noted influential studies and possible small-study effects for procrastination. The results do not establish a single best intervention or guarantee benefit for an individual student.
+- **Evidence classification:** Recent systematic review/meta-analysis with substantial heterogeneity; use as broad contextual evidence, not a prescription for a particular technique.
+- **Verified:** 2026-12-29. Publisher record checked for authors, title, journal, volume, pages, DOI, study counts, and reported heterogeneity.
+
+**82. Napolitano, N., Amaya, S., Rojas-Barahona, C. A., Castellanos, A., & Jiménez-Leal, W. (2026).** Interventions for executive functions in children and adolescents: A meta-analytic study on efficacy and moderators in clinical and non-clinical samples. *Collabra: Psychology, 12*(1), Article 162294. https://doi.org/10.1525/collabra.162294
+
+- **Source type:** Three-level meta-analysis of 178 studies and 655 effect sizes.
+- **Claims used in Chapter 29:** The authors reported moderate effects on executive-function outcomes and small, statistically significant average far-transfer effects on some domain-specific regulation and academic outcomes. Results varied by outcome and sample; the authors noted that regulation effects were significant only under passive control conditions, while academic effects remained significant against active controls and randomized designs.
+- **Scope:** Executive-function interventions in children and adolescents, including clinical and non-clinical samples.
+- **Limitations:** Study and outcome heterogeneity, small-study effects in several models, and likely modest inflation in some pooled estimates constrain interpretation. These findings should not be generalised automatically to adult students or to the original exercises in this book.
+- **Evidence classification:** Recent meta-analysis that adds nuance to transfer debates; far-transfer estimates remain small and context-dependent.
+- **Verified:** 2026-12-29. Publisher full text checked for author list, publication details, study counts, results, limitations, and DOI.
