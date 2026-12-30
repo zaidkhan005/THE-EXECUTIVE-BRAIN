@@ -7,11 +7,11 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–28 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
-- [x] Scientific reference verification policy and references 1–80 recorded.
+- [x] Chapters 1–30 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
+- [x] Scientific reference verification policy and references 1–83 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapters 17–18 drafted; Chapters 19–27 drafted; Chapter 28 drafted; Chapters 29–33 remain.
+- [x] Chapters 17–30 drafted; Chapters 31–33 remain.
 - [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–8 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
 - [ ] Glossary and appendices completed.
@@ -21,7 +21,7 @@
 
 ## Chapter ledger
 
-**Current drafting count: 28 of 33 substantive chapters/units.** Chapters 1–28 are drafted; Chapters 29–33 remain. All drafted chapters still require independent fact-checking and editorial review.
+**Current drafting count: 30 of 33 substantive chapters/units.** Chapters 1–30 are drafted; Chapters 31–33 remain. All drafted chapters still require independent fact-checking and editorial review.
 
 | Chapter | Title | Draft status | Fact-check | Editorial status |
 |---|---|---|---|---|
@@ -50,7 +50,7 @@
 | 22 | Week 4 — Build Reliable Foundations | Drafted | Pending | Pending |
 | 23 | Week 5 — Increase Reasoning Demand | Drafted | Pending | Pending |\n| 24 | Week 6 — Integrate the Skills | Drafted | Pending | Pending |
 | 27 | Daily Lesson Sheets and Complete Answer Keys | Drafted | Pending | Pending |
-| 28–33 | Troubleshooting, cases, maintenance, glossary, appendices, references | Not started | Pending | Pending |
+| 28 | Troubleshooting | Drafted | Pending | Pending |\n| 29 | Case Studies | Drafted | Pending | Pending |\n| 30 | Post-Programme Maintenance Plan | Drafted | Pending | Pending |\n| 31 | Glossary | Not started | Pending | Pending |\n| 32 | Appendices | Not started | Pending | Pending |\n| 33 | Scientific References and Evidence Notes | Register substantially populated; reconciliation pending | Pending | Pending |
 
 ## Installment log
 
@@ -282,3 +282,15 @@
 - Chapter 29's fictional cases are pedagogical composites, not clinical reports or empirical proof. The chapter explicitly distinguishes personal observations from causal evidence and avoids diagnosing students or promising general cognitive transfer.
 - **Next writing target:** Chapter 30 — The Post-Programme Maintenance Plan. Specify sustainable weekly and monthly routines after week eight, minimum viable practice, exercise selection and retirement, real-world transfer checks, review intervals, adaptation to academic calendars, recovery and safety, relapse/restart procedures, and complete printable maintenance records.
 - **Commit sequence:** case-study manuscript `40bc435a295b65fd3e0f7931a50a814158ade7c7`; research register `e015780548c397e7c9c8a6a80f795d0a3077ab86`; contents `2449d816fe71b34bc01ea221e37fb7e73a6e19cc`; this progress-log update follows sequentially.
+
+
+## Latest installment — Chapter 30 (2026-12-30)
+
+- Added `BOOK/manuscript/30-post-programme-maintenance-plan.md` (34,001 characters): a complete post-eight-week maintenance chapter with a four-level priority hierarchy, minimum viable week, foundation-only/standard/enrichment options, observable goal-setting, KEEP–MODIFY–RETIRE exercise selection, real-world transfer checks, monthly review, and a twelve-week planning cycle.
+- Added academic-calendar adaptations, recovery after missed weeks using RESTART, plateau interpretation, external memory supports, physical activity and sleep boundaries, emotional-regulation guidance, and clear educational/clinical support limits.
+- Included a worked fictional student case, reusable weekly maintenance sheet, monthly review form, decision tree, common maintenance errors, and 12 review questions with a complete answer key.
+- Added reference 83: Zhang, Chen, Mei, and Xu (2026), a systematic review/meta-analysis of 16 randomized trials (868 college students) on exercise and executive-function outcomes. The register records domain-specific pooled estimates, non-significant findings, scope, and heterogeneity/interpretation limits. Publisher metadata and DOI were checked on 2026-12-30.
+- Updated `BOOK/CONTENTS.md`; Chapter 30 is marked drafted, while fact-checking and editorial review remain pending. References 1–83 are now recorded.
+- The chapter explicitly states that the twelve-week maintenance cycle is a planning scaffold, not a validated intervention; it avoids claims of guaranteed far transfer or permanent cognitive enhancement and places sleep, health, and academic work ahead of optional drills.
+- **Next writing target:** Chapter 31 — Glossary. Build a comprehensive, alphabetised, self-contained glossary of neuroscience, executive-function, attention, memory, learning, reasoning, measurement, emotional-regulation, exercise, sleep, nutrition, and programme terms. Define abbreviations and distinguish easily confused concepts; cross-reference relevant chapters without requiring outside resources.
+- **Commit sequence:** Chapter 30 manuscript `fbe6389c10a4fc1507e0bb0727262f0bc0e725f6`; reference register `f26ebc9b358f86b98924fb9acdbeb73ba7dd8951`; contents `225eeb634f4fae07edf100ff8fdd205bc713da53`; this progress-log update follows sequentially.
