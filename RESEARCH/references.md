@@ -581,3 +581,15 @@
 - **Limitations:** Study and outcome heterogeneity, small-study effects in several models, and likely modest inflation in some pooled estimates constrain interpretation. These findings should not be generalised automatically to adult students or to the original exercises in this book.
 - **Evidence classification:** Recent meta-analysis that adds nuance to transfer debates; far-transfer estimates remain small and context-dependent.
 - **Verified:** 2026-12-29. Publisher full text checked for author list, publication details, study counts, results, limitations, and DOI.
+
+
+### Physical activity and executive-function outcomes in college students — Chapter 30
+
+**83. Zhang, W., Chen, K., Mei, J., & Xu, J. (2026).** Effects of exercise intervention on executive function in college students: A systematic review and meta-analysis of randomized controlled trials. *Frontiers in Public Health, 14*, Article 1876948. https://doi.org/10.3389/fpubh.2026.1876948
+
+- **Source type:** Systematic review and meta-analysis of randomized controlled trials.
+- **Claims used in Chapter 30:** The review included 16 randomized trials involving 868 college students. Pooled estimates favoured acute exercise for inhibitory control (Hedges' g = 0.52, 95% CI 0.08–0.95) and cognitive flexibility (g = 0.81, 95% CI 0.23–1.39), while the acute working-memory estimate was not statistically significant (g = 0.10, 95% CI −0.21–0.42). For longer-term interventions, pooled estimates favoured inhibitory control (g = 0.52, 95% CI 0.34–0.70) and working memory (g = 0.57, 95% CI 0.37–0.78); the cognitive-flexibility estimate was not statistically significant (g = 0.25, 95% CI −0.05–0.55).
+- **Scope:** Generally healthy college students; database search through 5 March 2026; acute and longer-term exercise interventions and three executive-function domains.
+- **Limitations:** Only 16 trials and 868 participants were included. Exercise protocols, doses, measurement paradigms, and scoring methods varied. The review's pooled task outcomes do not establish a universal exercise prescription, durable everyday transfer, or an individual benefit. Statistical significance in a pooled estimate is not a guarantee of meaningful change for a particular student.
+- **Evidence classification:** Recent population-specific meta-analysis; promising but bounded evidence for selected executive-function task outcomes.
+- **Verified:** 2026-12-30. Publisher full text checked for author names, publication date, journal/volume, article number, sample size, estimates, confidence intervals, and DOI.
