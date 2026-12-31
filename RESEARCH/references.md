@@ -593,3 +593,51 @@
 - **Limitations:** Only 16 trials and 868 participants were included. Exercise protocols, doses, measurement paradigms, and scoring methods varied. The review's pooled task outcomes do not establish a universal exercise prescription, durable everyday transfer, or an individual benefit. Statistical significance in a pooled estimate is not a guarantee of meaningful change for a particular student.
 - **Evidence classification:** Recent population-specific meta-analysis; promising but bounded evidence for selected executive-function task outcomes.
 - **Verified:** 2026-12-30. Publisher full text checked for author names, publication date, journal/volume, article number, sample size, estimates, confidence intervals, and DOI.
+
+
+### Executive-function terminology and construct boundaries — Chapter 31
+
+**84. Funayama, M. (2026).** Executive function: The evolution of the concept and its limitations. *Neuropsychology, 42*(3), 272–278. https://doi.org/10.20584/neuropsychology.17301
+
+- **Source type:** Conceptual and historical review.
+- **Claims used in Chapter 31:** Executive function has developed through several theoretical traditions, including working-memory, supervisory-attentional, unity/diversity, and developmental accounts. The construct has no universally accepted definition; test performance and everyday functioning may diverge.
+- **Scope:** Conceptual history and limitations of the executive-function construct.
+- **Limitations:** A review article, not a new intervention trial or a definitive resolution of competing models. The glossary therefore presents common usage and flags disagreement rather than treating one taxonomy as final.
+- **Evidence classification:** Conceptual review; useful for terminology and construct-boundary cautions.
+- **Verified:** 2026-12-31. J-STAGE publisher record checked for title, author, journal, volume, issue, pages, publication date, and DOI.
+
+**85. Cristofori, I., Cohen-Zimerman, S., & Grafman, J. (2019).** Executive functions. *Handbook of Clinical Neurology, 163*, 197–219. https://doi.org/10.1016/B978-0-12-804281-6.00011-2
+
+- **Source type:** Scholarly review chapter.
+- **Claims used in Chapter 31:** Executive functions include interrelated abilities such as working memory, inhibitory control, cognitive flexibility, planning, reasoning, and problem solving. Their neural support extends beyond frontal cortex to posterior and subcortical regions.
+- **Scope:** Clinical and cognitive-neuroscience overview of executive functions and their neural underpinnings.
+- **Limitations:** A broad review chapter; it does not establish one universally agreed definition or a one-to-one mapping between a cognitive ability and a brain region.
+- **Evidence classification:** Scholarly synthesis supporting a distributed-network account and careful construct definitions.
+- **Verified:** 2026-12-31. PubMed bibliographic record checked for authors, title, year, volume, pages, and DOI.
+
+**86. Pitta, A. P. (2026).** Executive functions in research and practice: A multimethod review of behavioral, subjective, and neurobiological assessment tools. *Frontiers in Psychology, 17*, Article 1713652. https://doi.org/10.3389/fpsyg.2026.1713652
+
+- **Source type:** Mini-review.
+- **Claims used in Chapter 31:** Executive-function assessment can involve behavioural tasks, subjective reports, and neurobiological measures; the methods provide different kinds of information and should not be treated as interchangeable.
+- **Scope:** Measurement approaches in executive-function research and practice.
+- **Limitations:** A mini-review, not a consensus standard or validation of the informal assessments in this book. The chapter uses it to reinforce multimethod caution, not to recommend a diagnostic battery.
+- **Evidence classification:** Recent methodological review; useful for assessment vocabulary and interpretation limits.
+- **Verified:** 2026-12-31. Publisher article page checked for author, title, publication date, volume, article number, and DOI.
+
+**87. National Library of Medicine. (n.d.).** Executive Function. *Medical Subject Headings (MeSH).* https://www.ncbi.nlm.nih.gov/mesh/68056344
+
+- **Source type:** Controlled-vocabulary descriptor maintained by the U.S. National Library of Medicine.
+- **Claims used in Chapter 31:** Provides a concise indexing definition and identifies domains commonly associated with executive function, including goal management, concept formation, cognitive flexibility, inhibition, and working memory.
+- **Scope:** Terminology and indexing, not a comprehensive scientific theory.
+- **Limitations:** A controlled-vocabulary definition is designed for consistent indexing and should not be treated as a complete account of disputed construct boundaries.
+- **Evidence classification:** Authoritative terminology resource.
+- **Verified:** 2026-12-31. NLM MeSH record checked.
+
+**88. American Speech-Language-Hearing Association. (n.d.).** Executive Function Deficits. *ASHA Practice Portal.* https://www.asha.org/practice-portal/clinical-topics/executive-function-deficits/
+
+- **Source type:** Professional clinical practice resource.
+- **Claims used in Chapter 31:** Describes executive function as an umbrella term covering interrelated processes such as initiation, inhibition, attention, organisation, goal setting, and completion; notes that executive functioning relies on distributed circuitry rather than the prefrontal cortex alone.
+- **Scope:** Clinical and educational overview, particularly communication and participation contexts.
+- **Limitations:** A professional practice overview, not a primary experiment or systematic review. It is used as a terminology cross-check, not as evidence that any particular exercise is effective.
+- **Evidence classification:** Professional terminology and practice resource.
+- **Verified:** 2026-12-31. ASHA practice portal page checked.
