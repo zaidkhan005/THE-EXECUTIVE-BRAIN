@@ -7,14 +7,14 @@
 ## Current state
 
 - [x] Repository initialized; reader guide, contents, and programme framework established.
-- [x] Chapters 1–30 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
-- [x] Scientific reference verification policy and references 1–83 recorded.
+- [x] Chapters 1–32 drafted as substantive educational manuscript files (Chapters 19–26 are the Week 1–8 curriculum units).
+- [x] Scientific reference verification policy and references 1–88 recorded.
 - [x] Chapter 6 includes a non-clinical baseline battery across mathematics, logic, working-memory observation, selective attention, and emotional response planning.
 - [ ] Chapters 1–6 independently fact-checked and edited.
-- [x] Chapters 17–30 drafted; Chapters 31–33 remain.
+- [x] Chapters 17–32 drafted; Chapter 33 remains.
 - [ ] Complete day-by-day eight-week exercises and answer keys written; Weeks 1–8 are drafted.
 - [ ] Diagnostic, weekly, midpoint, and final programme assessments completed and checked.
-- [ ] Glossary and appendices completed.
+- [ ] Glossary drafted; appendices drafted; fact-check pending.
 - [ ] Full bibliography and claim-to-source checks completed.
 - [ ] Scientific fact-check, accessibility review, and consistency review completed.
 - [ ] Final consolidated edition prepared.
@@ -50,7 +50,7 @@
 | 22 | Week 4 — Build Reliable Foundations | Drafted | Pending | Pending |
 | 23 | Week 5 — Increase Reasoning Demand | Drafted | Pending | Pending |\n| 24 | Week 6 — Integrate the Skills | Drafted | Pending | Pending |
 | 27 | Daily Lesson Sheets and Complete Answer Keys | Drafted | Pending | Pending |
-| 28 | Troubleshooting | Drafted | Pending | Pending |\n| 29 | Case Studies | Drafted | Pending | Pending |\n| 30 | Post-Programme Maintenance Plan | Drafted | Pending | Pending |\n| 31 | Glossary | Not started | Pending | Pending |\n| 32 | Appendices | Not started | Pending | Pending |\n| 33 | Scientific References and Evidence Notes | Register substantially populated; reconciliation pending | Pending | Pending |
+| 28 | Troubleshooting | Drafted | Pending | Pending |\n| 29 | Case Studies | Drafted | Pending | Pending |\n| 30 | Post-Programme Maintenance Plan | Drafted | Pending | Pending |\n| 31 | Glossary | Drafted | Pending | Pending |\n| 32 | Appendices | Drafted | Pending | Pending |\n| 33 | Scientific References and Evidence Notes | Register substantially populated; reconciliation pending | Pending | Pending |
 
 ## Installment log
 
@@ -306,3 +306,13 @@
 - Updated `BOOK/CONTENTS.md`: Chapter 31 is linked and marked drafted; the next target is Chapter 32. Drafting status remains distinct from fact-check and editorial status.
 - **Next writing target:** Chapter 32 — Appendices. Create practical, self-contained, printable materials: learner records, baseline and weekly assessment sheets, answer-record templates, study-planning forms, error-analysis and confidence-calibration sheets, exercise index, accessibility/adaptation checklist, safety and stop rules, and a source/evidence interpretation guide. Avoid duplicating the exact 56 daily exercise prompts; preserve each weekly curriculum file as the authoritative source.
 - **Commit sequence:** glossary manuscript `f541972fcf6736a14ca85d07c9cb180aaefaa963`; references `03ed4e55f77558821e079ae0a188343c26cb9cc7`; contents `88d45de89093e45db5a3e773604be058c88a4570`; this progress-log update follows sequentially.
+
+
+## Latest installment — Chapter 32 (2027-01-01)
+
+- Added `BOOK/manuscript/32-appendices.md`: a self-contained set of reusable, printable educational tools. It includes programme setup, baseline observation, daily session records, error analysis, weekly review, midpoint/final comparison, academic task planning, source-evaluation worksheet, accessibility and adaptation checklist, safety/pause record, 56-day exercise navigation, mathematical and logical checking sheets, confidence calibration, evidence-quality guide, programme completion record, worked examples, and ten self-check questions with complete answers.
+- The appendices distinguish missing data from a zero score, require adaptations to be recorded, and warn against treating informal records as clinical or intelligence tests. They preserve the weekly curriculum files as the authoritative location for exact prompts and answer keys rather than duplicating them.
+- No new scientific reference was added. The evidence guide points to existing reference 78 (Neves-Teles et al., 2026) and accurately describes the review's population, heterogeneity, and limits on transfer claims.
+- Updated `BOOK/CONTENTS.md` and this progress log. Chapter 32 is drafted; all scientific fact-checking and editorial review remain pending.
+- **Next writing target:** Chapter 33 — Scientific References and Evidence Notes. Reconcile the full reference register; verify each bibliographic record and DOI/stable URL; map major scientific claims to sources; classify established, context-dependent, emerging, uncertain, and unsupported claims; identify unsupported, duplicate, or out-of-scope references; and create a reproducible claim-to-source audit. Do not simply copy the reference list: perform the evidence reconciliation.
+- **Commit sequence:** appendices manuscript created first; contents and progress log updated sequentially after fetching their current blobs.
